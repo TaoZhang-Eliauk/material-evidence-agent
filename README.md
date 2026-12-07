@@ -57,7 +57,8 @@ V2 的改进来自三条约束：计算结果归为文献事实、强制抽取�
 ## 快速开始
 
 ```bash
-git clone <this-repo> && cd material-evidence-agent
+git clone https://github.com/TaoZhang-Eliauk/material-evidence-agent.git
+cd material-evidence-agent
 python -m venv .venv && source .venv/bin/activate    # Windows: .venv\Scripts\activate
 pip install httpx jsonschema
 
