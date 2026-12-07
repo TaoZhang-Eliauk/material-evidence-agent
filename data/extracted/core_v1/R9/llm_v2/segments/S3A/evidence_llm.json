@@ -1,0 +1,834 @@
+{
+  "document": {
+    "title": "Li-Rich and Halide-Deficient Argyrodite Fast Ion Conductors",
+    "doi": "10.1021/acs.chemmater.2c02343",
+    "sciverse_unique_id": "",
+    "source_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+    "source_sha256": "6c859150833d281c4cc4e7b3c6992a3fd75d4c63564d4eb51df40b2103e9b327"
+  },
+  "extraction": {
+    "extractor": "LLM structured extraction: qwen3.7-plus",
+    "created_at_utc": "2026-08-15T12:58:41.064072+00:00",
+    "scope": "Title through conclusions; references and administrative sections excluded",
+    "limitations": [
+      "Model output accepted only after JSON Schema and exact-quote validation",
+      "MinerU chunk page ranges are recorded; exact per-record PDF page mapping remains approximate",
+      "No material-expert review has been completed",
+      "0 model records were rejected by evidence validation"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "R9_S3A-LLM001",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "effect_of_composition_on_properties",
+      "object": {
+        "text": "Increasing the sulfide fraction in the iodide-deficient argyrodite also decreases the lattice softness - which should raise both the jump frequency (??) in the prefactor 0 and the activation energy barrier",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Increasing the sulfide fraction in the iodide-deficient argyrodite also decreases the lattice softness - which …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 134,
+        "line_end": 134,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM002",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "effect_on_conductivity",
+      "object": {
+        "text": "we expect their combination to not strongly affect the ionic conductivity",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Because these two factors work in opposition in the Arrhenius expression ... we expect their …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 134,
+        "line_end": 134,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM003",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "structural_data_source",
+      "object": {
+        "text": "Atomic coordinates, occupation factor and isotropic displacement parameter of representative Li6.4PS5.4I0.6 obtained from PND at 300 K",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": "PND",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Table 1. Atomic coordinates, occupation factor and isotropic displacement parameter of representative $\\mathrm { L …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 136,
+        "line_end": 136,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM004",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li_6PS_5I",
+        "material_state": "solid"
+      },
+      "predicate": "site_occupancy",
+      "object": {
+        "text": "Li ions only occupy 2 Li sites - Li1(T5) and Li2(T5a)",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "In classical $\\mathrm { L i } _ { 6 } \\mathrm { P S …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 139,
+        "line_end": 139,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM005",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "site_occupancy",
+      "object": {
+        "text": "exhibits a different Li-ion sublattice (occupation of 3 Li sites; Li1(T5), Li2(T5a) and Li3(T2))",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Importantly, $\\mathrm { L i } _ { 6 . 4 } \\mathrm { P …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 139,
+        "line_end": 139,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM006",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "mechanism_explanation",
+      "object": {
+        "text": "The population of this intermediate site lowers the activation energy for intracage jumps",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The population of this intermediate site lowers the activation energy for intracage jumps (red arrow) …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 139,
+        "line_end": 139,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM007",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "conductivity_comparison",
+      "object": {
+        "text": "significant increase in ionic conductivity - from 0.0033 mS∙cm-1 for Li6PS5I to 0.13 mS∙cm-1 for Li6.4PS5.4I0.6",
+        "value": 0.13,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS∙cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "Reference material: Li6PS5I with conductivity 0.0033 mS∙cm-1"
+        ]
+      },
+      "evidence": {
+        "quote": "Here, we also believe that this disordered Li-ion sublattice is responsible for the significant increase …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 139,
+        "line_end": 139,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM008",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "mechanism_explanation",
+      "object": {
+        "text": "additional Li-ions (x) that are stuffed into the lattice cannot be accommodated in the bipyramids. They are forced into the high energy Li3(T2) site.",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "x = 0.2, 0.4"
+        ]
+      },
+      "evidence": {
+        "quote": "Therefore, in $\\mathrm { L i } _ { 6 + \\mathrm { x } …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 141,
+        "line_end": 141,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM009",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy_calculated",
+      "object": {
+        "text": "Li6.4PS5.4I0.6 exhibits the lowest activation energy barrier (EBVSE: 0.206 eV)",
+        "value": 0.206,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "BVSE",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Li6.4PS5.4I0.6 exhibits the lowest activation energy barrier (EBVSE: 0.206 eV) compared to $\\mathrm { L …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 141,
+        "line_end": 141,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM010",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.2PS5.2I0.8",
+        "material_formula_normalized": "Li_{6.2}PS_{5.2}I_{0.8}",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy_calculated",
+      "object": {
+        "text": "EBVSE: 0.242 eV",
+        "value": 0.242,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "BVSE",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Li6.4PS5.4I0.6 exhibits the lowest activation energy barrier (EBVSE: 0.206 eV) compared to $\\mathrm { L …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 141,
+        "line_end": 141,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM011",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li_6PS_5I",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy_calculated",
+      "object": {
+        "text": "EBVSE: 0.290 eV",
+        "value": 0.29,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "BVSE",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Li6.4PS5.4I0.6 exhibits the lowest activation energy barrier (EBVSE: 0.206 eV) compared to $\\mathrm { L …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 141,
+        "line_end": 141,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM012",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy_measured",
+      "object": {
+        "text": "measured activation energy for Li6.4PS5.4I0.6 (0.40 : eV)",
+        "value": 0.4,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "measurement",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "We note that the measured activation energy for $\\mathrm { L i } _ { …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 141,
+        "line_end": 141,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM013",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li_6PS_5I",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy_measured",
+      "object": {
+        "text": "0.38 eV",
+        "value": 0.38,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "measurement",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "We note that the measured activation energy for $\\mathrm { L i } _ { …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 141,
+        "line_end": 141,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM014",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "mechanism_explanation",
+      "object": {
+        "text": "the positive effect of correlated migration ... on the overall activation energy is obviously compensated by an increase in lattice hardness",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Hence the positive effect of correlated migration (that is somewhat limited because of the low …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 141,
+        "line_end": 141,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM015",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li_6PS_5I",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "ionic conductivity is extremely low (0.0033 mS·cm-1)",
+        "value": 0.0033,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS·cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "the concentration of mobile Li-ions (??) is insignificant, and hence the ionic conductivity is extremely …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 143,
+        "line_end": 143,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM016",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+x(Cl/Br)1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}(Cl/Br)_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity_range",
+      "object": {
+        "text": "ionic conductivities in the Cl/Br-argyrodites change only somewhat as a function of halide content, ranging between 1.3 – 4.5 mS∙cm-1",
+        "value": null,
+        "lower": 1.3,
+        "upper": 4.5,
+        "uncertainty": null,
+        "unit_raw": "mS∙cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "As opposed to the striking Li-ion conductivity increase in the I-argyrodites, the ionic conductivities in …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 145,
+        "line_end": 145,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM017",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li_6PS_5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "site_occupancy",
+      "object": {
+        "text": "the Cl- occupies both 4a and 4c sites almost equally",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "In $\\mathrm { L i } _ { 6 } \\mathrm { P S } …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 145,
+        "line_end": 145,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM018",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li_6PS_5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "anion_disorder_fraction",
+      "object": {
+        "text": "S2-/Cl- site disorder significantly decreases with lowering Cl-content from ~50% for Li6PS5Cl",
+        "value": 50,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "%",
+        "unit_normalized": "%"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": 0.5,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "while the $\\mathrm { S } ^ { 2 - } / \\mathrm { C …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 145,
+        "line_end": 145,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM019",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.75PS5.75Cl0.25",
+        "material_formula_normalized": "Li_{6.75}PS_{5.75}Cl_{0.25}",
+        "material_state": "solid"
+      },
+      "predicate": "anion_disorder_fraction",
+      "object": {
+        "text": "~13% for Li6.75PS5.75Cl0.25",
+        "value": 13,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "%",
+        "unit_normalized": "%"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": 0.13,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "while the $\\mathrm { S } ^ { 2 - } / \\mathrm { C …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 145,
+        "line_end": 145,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM020",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xBr1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}Br_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "anion_disorder_fraction",
+      "object": {
+        "text": "S2-/Br- site disorder is maintained between 13% -18% over the 4c site and decreases from 84% to 15% over the 4a site",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "%",
+        "unit_normalized": "%"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "4c site: 13-18%",
+          "4a site: 84% to 15%"
+        ]
+      },
+      "evidence": {
+        "quote": "In Br-argyrodite, $\\mathbf { S } ^ { 2 - } / \\mathbf { B …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 145,
+        "line_end": 145,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM021",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.25PS5.75(Cl/Br)0.25",
+        "material_formula_normalized": "Li_{6.25}PS_{5.75}(Cl/Br)_{0.25}",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity_lower_bound",
+      "object": {
+        "text": "maintain a high conductivity of > 1 mS·cm-1",
+        "value": 1,
+        "lower": 1,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS·cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Since the halide-deficient Cl/Br-argyrodites $\\mathrm { L i } _ { 6 . 2 5 …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 150,
+        "line_end": 150,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM022",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.75PS5.75Cl0.25",
+        "material_formula_normalized": "Li_{6.75}PS_{5.75}Cl_{0.25}",
+        "material_state": "solid"
+      },
+      "predicate": "structural_data_source",
+      "object": {
+        "text": "Atomic coordinates, occupation factor and equivalent isotropic displacement parameters of Li6.75PS5.75Cl0.25 obtained from PND at 300 K",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": "PND",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Table 2. Atomic coordinates, occupation factor and equivalent isotropic displacement parameters of $\\mathrm { L …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 152,
+        "line_end": 152,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM023",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.75PS5.75Br0.25",
+        "material_formula_normalized": "Li_{6.75}PS_{5.75}Br_{0.25}",
+        "material_state": "solid"
+      },
+      "predicate": "structural_data_source",
+      "object": {
+        "text": "Atomic coordinates, occupation factor and equivalent isotropic displacement parameters of Li6.75PS5.75Br0.25 obtained from PND at 300 K",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": "PND",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Table 3. Atomic coordinates, occupation factor and equivalent isotropic displacement parameters of $\\mathrm { L …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 155,
+        "line_end": 155,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    }
+  ]
+}

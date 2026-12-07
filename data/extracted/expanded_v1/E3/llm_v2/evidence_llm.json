@@ -1,0 +1,1069 @@
+{
+  "document": {
+    "title": "Moisture-induced surface degradation mechanism of argyrodite Li6PS5Cl under dry-room conditions",
+    "doi": "10.1038/s41467-026-75537-0",
+    "sciverse_unique_id": "",
+    "source_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+    "source_sha256": "d0ab45e302566e16e5423f24aecb81ce48c5b4d36d5c9f548e7d7c2225edd147"
+  },
+  "extraction": {
+    "extractor": "LLM structured extraction: qwen3.7-plus",
+    "created_at_utc": "2026-08-15T14:58:30.961035+00:00",
+    "scope": "Title through conclusions; references and administrative sections excluded",
+    "limitations": [
+      "Model output accepted only after JSON Schema and exact-quote validation",
+      "MinerU chunk page ranges are recorded; exact per-record PDF page mapping remains approximate",
+      "No material-expert review has been completed",
+      "0 model records were rejected by evidence validation"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "E3-LLM001",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "has ionic conductivity",
+      "object": {
+        "text": "~10 mS cm^-1 at room temperature",
+        "value": 10,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS cm^-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": 298.15,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Argyrodite Li₆PS₅Cl (LPSC) possesses both high Li-ion conductivity $( \\sim 1 0 \\ \\mathrm { m S \\ c m ^ { - 1 } }$ at room temperature)",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 29,
+        "line_end": 29,
+        "section": "Abstract",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM002",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "has elastic modulus",
+      "object": {
+        "text": "28.0 ± 1.8 GPa",
+        "value": 28.0,
+        "lower": 26.2,
+        "upper": 29.8,
+        "uncertainty": 1.8,
+        "unit_raw": "GPa",
+        "unit_normalized": "GPa"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "experimental measurements",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "the experimental measurements indicate that $\\mathrm { L i _ { 6 } P S _ { 5 } C l } .$ , a prototypical argyrodite, has a low elastic modulus $( 2 8 . 0 \\pm 1 . 8 \\mathrm { G P a } )$",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 35,
+        "line_end": 35,
+        "section": "Introduction",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM003",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "has theoretical bulk modulus",
+      "object": {
+        "text": "28.7 GPa",
+        "value": 28.7,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "GPa",
+        "unit_normalized": "GPa"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "theoretical",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "corroborated by theoretical values of bulk modulus (28.7 GPa)",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 35,
+        "line_end": 35,
+        "section": "Introduction",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM004",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "has theoretical Young's modulus",
+      "object": {
+        "text": "22.1 GPa",
+        "value": 22.1,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "GPa",
+        "unit_normalized": "GPa"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "theoretical",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "and Young’s modulus (22.1 GPa)",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 35,
+        "line_end": 35,
+        "section": "Introduction",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM005",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "powder"
+      },
+      "predicate": "has initial ionic conductivity",
+      "object": {
+        "text": "3.13 mS cm^-1",
+        "value": 3.13,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS cm^-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "EIS",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "pristine sample"
+        ]
+      },
+      "evidence": {
+        "quote": "show a significant decrease in ionic conductivity, from 3.13 mS cm<sup>-1</sup> to 2.00 mS $\\mathrm { c m } ^ { - 1 }$",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 49,
+        "line_end": 49,
+        "section": "Surface degradation in the dry room",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM006",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "powder"
+      },
+      "predicate": "has final ionic conductivity after exposure",
+      "object": {
+        "text": "2.00 mS cm^-1",
+        "value": 2.0,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS cm^-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "EIS",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "after 3 days exposure to dry room (dew point –60 to –70 ℃)"
+        ]
+      },
+      "evidence": {
+        "quote": "from 3.13 mS cm<sup>-1</sup> to 2.00 mS $\\mathrm { c m } ^ { - 1 }$ (36.1 % reduction)",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 49,
+        "line_end": 49,
+        "section": "Surface degradation in the dry room",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM007",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "powder"
+      },
+      "predicate": "exhibits ionic conductivity reduction",
+      "object": {
+        "text": "36.1 % reduction",
+        "value": 36.1,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "%",
+        "unit_normalized": "%"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "EIS",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "after 3 days exposure to dry room (dew point –60 to –70 ℃)"
+        ]
+      },
+      "evidence": {
+        "quote": "(36.1 % reduction)",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 49,
+        "line_end": 49,
+        "section": "Surface degradation in the dry room",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM008",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "surface"
+      },
+      "predicate": "degradation mechanism involves",
+      "object": {
+        "text": "five-step sequence: (i) H2O adsorptions on S-rich surface, (ii) P–S bond weakening followed by thermodynamically favoured S-O substitutions, (iii) rotation of the O-substituted PS4 tetrahedra that drives O migration into subsurface layers, (iv) formation of an O-rich Li6PO5Cl-like surface, and (v) volume-shrinking phase separation into LiCl, Li3PO4, Li2SO4, LiOH, and Li2CO3",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "first-principles calculations and XPS",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "dry-room conditions"
+        ]
+      },
+      "evidence": {
+        "quote": "The combined analysis reveals a fivestep sequence: (i) $_ \\mathrm { H _ { 2 } O }$ adsorptions on S-rich surface, (ii) P–S bond weakening followed by thermodynamically favoured S-O substitutions, (iii) rotation of the O-substituted PS₄ tetrahedra that drives O migration into subsurface layers, (iv) formation of an O-rich Li₆PO₅Cl-like surface, and (v) volume-shrinking phase separation into LiCl, $\\mathrm { L i _ { 3 } P O _ { 4 } , L i _ { 2 } S O _ { 4 } , L i O H }$ , and $\\mathrm { L i } _ { 2 } \\mathrm { C O } _ { 3 }$ .",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 29,
+        "line_end": 29,
+        "section": "Abstract",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM009",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "slab model (001) surface"
+      },
+      "predicate": "has H2O adsorption energy",
+      "object": {
+        "text": "-2.347 eV",
+        "value": -2.347,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "DFT",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "(001) surface"
+        ]
+      },
+      "evidence": {
+        "quote": "Comparative analysis among (001), (110), and (111) surfaces demonstrated that the (001) surface exhibited the highest stability for water adsorption compared to both (110) and (111) surfaces (–2.347 vs. –1.226 vs. –0.736 eV)",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 79,
+        "line_end": 79,
+        "section": "$\\mathrm { H } _ { 2 } \\mathrm { O }$ adsorption on the LPSC surface",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM010",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "slab model (110) surface"
+      },
+      "predicate": "has H2O adsorption energy",
+      "object": {
+        "text": "-1.226 eV",
+        "value": -1.226,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "DFT",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "(110) surface"
+        ]
+      },
+      "evidence": {
+        "quote": "Comparative analysis among (001), (110), and (111) surfaces demonstrated that the (001) surface exhibited the highest stability for water adsorption compared to both (110) and (111) surfaces (–2.347 vs. –1.226 vs. –0.736 eV)",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 79,
+        "line_end": 79,
+        "section": "$\\mathrm { H } _ { 2 } \\mathrm { O }$ adsorption on the LPSC surface",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM011",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "slab model (111) surface"
+      },
+      "predicate": "has H2O adsorption energy",
+      "object": {
+        "text": "-0.736 eV",
+        "value": -0.736,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "DFT",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "(111) surface"
+        ]
+      },
+      "evidence": {
+        "quote": "Comparative analysis among (001), (110), and (111) surfaces demonstrated that the (001) surface exhibited the highest stability for water adsorption compared to both (110) and (111) surfaces (–2.347 vs. –1.226 vs. –0.736 eV)",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 79,
+        "line_end": 79,
+        "section": "$\\mathrm { H } _ { 2 } \\mathrm { O }$ adsorption on the LPSC surface",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM012",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "surface"
+      },
+      "predicate": "has S-O substitution energy at P-S bonding site",
+      "object": {
+        "text": "-2.915 eV O atom^-1",
+        "value": -2.915,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV O atom^-1",
+        "unit_normalized": "eV/atom"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "DFT",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "P-S bonding site (Wyckoff 16e)"
+        ]
+      },
+      "evidence": {
+        "quote": "Between them, the P–S bonding site $( - 2 . 9 1 5 \\ \\mathrm { e V } \\mathrm { O } \\ \\mathrm { a t o m } ^ { - 1 } )$ exhibits a lower energy value than the non-bonding site (–2.535 eV O atom-<sup>1</sup>)",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 87,
+        "line_end": 87,
+        "section": "$\\mathrm { H } _ { 2 } \\mathrm { O }$ adsorption on the LPSC surface",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM013",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "surface"
+      },
+      "predicate": "has S-O substitution energy at non-bonding site",
+      "object": {
+        "text": "-2.535 eV O atom^-1",
+        "value": -2.535,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV O atom^-1",
+        "unit_normalized": "eV/atom"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "DFT",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "non-bonding site (Wyckoff 4d)"
+        ]
+      },
+      "evidence": {
+        "quote": "than the non-bonding site (–2.535 eV O atom-<sup>1</sup>)",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 87,
+        "line_end": 87,
+        "section": "$\\mathrm { H } _ { 2 } \\mathrm { O }$ adsorption on the LPSC surface",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM014",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "surface with H2O adsorbed near P-S bonding site"
+      },
+      "predicate": "has P-S bond length",
+      "object": {
+        "text": "2.993 Å",
+        "value": 2.993,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "Å",
+        "unit_normalized": "Angstrom"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "DFT",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "adsorption near the P–S bonding site resulted in a significantly longer distance between P and S atoms (2.993 vs. 2.246 Å)",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 91,
+        "line_end": 91,
+        "section": "$\\mathrm { H } _ { 2 } \\mathrm { O }$ adsorption on the LPSC surface",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM015",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "surface with H2O adsorbed near non-bonding site"
+      },
+      "predicate": "has P-S bond length",
+      "object": {
+        "text": "2.246 Å",
+        "value": 2.246,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "Å",
+        "unit_normalized": "Angstrom"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "DFT",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "adsorption near the P–S bonding site resulted in a significantly longer distance between P and S atoms (2.993 vs. 2.246 Å)",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 91,
+        "line_end": 91,
+        "section": "$\\mathrm { H } _ { 2 } \\mathrm { O }$ adsorption on the LPSC surface",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM016",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "surface with H2O adsorbed near P-S bonding site"
+      },
+      "predicate": "has ICOHP value for P-S bond",
+      "object": {
+        "text": "-0.481 eV",
+        "value": -0.481,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "DFT",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "and a higher ICOHP value (–0.481 vs. –3.847 eV).",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 91,
+        "line_end": 91,
+        "section": "$\\mathrm { H } _ { 2 } \\mathrm { O }$ adsorption on the LPSC surface",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM017",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "surface with H2O adsorbed near non-bonding site"
+      },
+      "predicate": "has ICOHP value for P-S bond",
+      "object": {
+        "text": "-3.847 eV",
+        "value": -3.847,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "DFT",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "and a higher ICOHP value (–0.481 vs. –3.847 eV).",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 91,
+        "line_end": 91,
+        "section": "$\\mathrm { H } _ { 2 } \\mathrm { O }$ adsorption on the LPSC surface",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM018",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "O-substituted surface (LPSCO)"
+      },
+      "predicate": "has H2O adsorption energy",
+      "object": {
+        "text": "-1.766 eV",
+        "value": -1.766,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "DFT",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "In Fig. 2b, spontaneous surface adsorption $( E _ { a d s } \\mathrm { : - } 1 . 7 6 6 \\mathrm { ~ e V } )$ occurs",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 95,
+        "line_end": 95,
+        "section": "$\\mathrm { H } _ { 2 } \\mathrm { O }$ adsorption on the LPSC surface",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM019",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "bulk"
+      },
+      "predicate": "has space group",
+      "object": {
+        "text": "F43m",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "Materials Project database",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The cubic bulk structure of the LPSC was prepared from the Materials Project database<sup>50</sup> with a space group of $\\mathrm { F } 4 3 \\mathrm { m } ,$",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 165,
+        "line_end": 165,
+        "section": "Computational details",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM020",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "slab"
+      },
+      "predicate": "has DFT energy cutoff",
+      "object": {
+        "text": "520 eV",
+        "value": 520,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "DFT (VASP)",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "An energy cutoff of a plane-wave basis set was 520 eV.",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 165,
+        "line_end": 165,
+        "section": "Computational details",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM021",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "pellet"
+      },
+      "predicate": "was pressed at",
+      "object": {
+        "text": "300 MPa",
+        "value": 300,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "MPa",
+        "unit_normalized": "MPa"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "pelletizing",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "200 mg mass"
+        ]
+      },
+      "evidence": {
+        "quote": "pelletizing the solid electrolytes (200 mg at 300 MPa).",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 180,
+        "line_end": 180,
+        "section": "Material characterization",
+        "source_page_range": "21-37"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM022",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "surface"
+      },
+      "predicate": "has reaction energy for hydrolysis to LiCl, Li3PO4, LiOH, H2S",
+      "object": {
+        "text": "negative density functional theory (DFT)-computed reaction energies",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "DFT",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "Reaction (1): Li6PS5Cl + 6 H2O -> LiCl + Li3PO4 + 2 LiOH + 5 H2S"
+        ]
+      },
+      "evidence": {
+        "quote": "All three reactions exhibit negative density functional theory (DFT)-computed reaction energies $( E _ { r e a c t i o n } )$ confirming that they are thermodynamically favorable",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 67,
+        "line_end": 67,
+        "section": "Surface degradation in the dry room",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM023",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "LiOH",
+        "material_formula_normalized": "LiOH",
+        "material_state": "solid"
+      },
+      "predicate": "has reaction energy with CO2",
+      "object": {
+        "text": "-1.465 eV",
+        "value": -1.465,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "DFT",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "Reaction (2): 2 LiOH + CO2 -> Li2CO3 + H2O"
+        ]
+      },
+      "evidence": {
+        "quote": "yielding $\\mathrm { L i } _ { 2 } \\mathrm { C O } _ { 3 }$ with an $E _ { r e a c t i o n }$ of –1.465 eV.",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 67,
+        "line_end": 67,
+        "section": "Surface degradation in the dry room",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM024",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "surface"
+      },
+      "predicate": "has reaction energy with H2O and O2",
+      "object": {
+        "text": "-18.991 eV",
+        "value": -18.991,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "DFT",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "Reaction (3): Li6PS5Cl + 4 H2O + 2 O2 -> LiCl + Li3PO4 + Li2SO4 + 4 H2S"
+        ]
+      },
+      "evidence": {
+        "quote": "Notably, reaction (3), which includes $\\mathrm { O } _ { 2 }$ as a reactant, exhibits a significantly larger thermodynamic driving force $( E _ { r e a c t i o n } = - 1 8 . 9 9 1 ~ \\mathrm { e V } )$",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 67,
+        "line_end": 67,
+        "section": "Surface degradation in the dry room",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM025",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PO5Cl",
+        "material_formula_normalized": "Li6PO5Cl",
+        "material_state": "surface-like phase"
+      },
+      "predicate": "has reaction energy for hydrolysis",
+      "object": {
+        "text": "-2.033 eV",
+        "value": -2.033,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "DFT",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "Reaction (7): Li6PO5Cl + H2O -> LiCl + Li3PO4 + 2 LiOH"
+        ]
+      },
+      "evidence": {
+        "quote": "Furthermore, $\\mathrm { L i } _ { 6 } \\mathrm { P O } _ { 5 } \\mathrm { C l }$ is thermodynamically unstable against hydrolysis (equation (7)), with a negative DFT-computed reaction energy of –2.033 eV:",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 127,
+        "line_end": 127,
+        "section": "Further decomposition during the continuous exposure",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM026",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "LPSCO123 surface"
+      },
+      "predicate": "has surface formation energy",
+      "object": {
+        "text": "44.769 eV",
+        "value": 44.769,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "DFT",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Using this equation, the $\\mathrm { L P S C O } _ { 1 2 3 }$ surface exhibits significantly higher surface formation energy (44.769 eV) compared to the pristine LPSC surface (2.908 eV).",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 127,
+        "line_end": 127,
+        "section": "Further decomposition during the continuous exposure",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM027",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "pristine surface"
+      },
+      "predicate": "has surface formation energy",
+      "object": {
+        "text": "2.908 eV",
+        "value": 2.908,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "DFT",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "compared to the pristine LPSC surface (2.908 eV).",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 127,
+        "line_end": 127,
+        "section": "Further decomposition during the continuous exposure",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM028",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "surface"
+      },
+      "predicate": "degradation causes",
+      "object": {
+        "text": "36 % drop in ionic conductivity within three days",
+        "value": 36,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "%",
+        "unit_normalized": "%"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "due to porous, O-enriched layer failing to passivate"
+        ]
+      },
+      "evidence": {
+        "quote": "The resulting porous, O-enriched layer fails to passivate the electrolyte, causing a $36 \\%$ drop in ionic conductivity within three days.",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 29,
+        "line_end": 29,
+        "section": "Abstract",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "E3-LLM029",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "AIMD simulation"
+      },
+      "predicate": "was simulated at",
+      "object": {
+        "text": "500 K for 250 ps",
+        "value": 500,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "K",
+        "unit_normalized": "K"
+      },
+      "conditions": {
+        "temperature_K": 500,
+        "method": "AIMD",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "duration 250 ps"
+        ]
+      },
+      "evidence": {
+        "quote": "AIMD simulations were conducted at 500 K for 250 ps (Fig. 4c, Supplementary Fig. 18).",
+        "markdown_file": "data\\parsed\\mineru\\expanded_v1\\E3\\paper_full.md",
+        "line_start": 117,
+        "line_end": 117,
+        "section": "Further decomposition during the continuous exposure",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    }
+  ]
+}

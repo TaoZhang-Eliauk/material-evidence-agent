@@ -1,0 +1,3667 @@
+{
+  "document": {
+    "title": "Li-Rich and Halide-Deficient Argyrodite Fast Ion Conductors",
+    "doi": "10.1021/acs.chemmater.2c02343",
+    "sciverse_unique_id": "",
+    "source_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+    "source_sha256": "6c859150833d281c4cc4e7b3c6992a3fd75d4c63564d4eb51df40b2103e9b327"
+  },
+  "extraction": {
+    "extractor": "Segmented LLM structured extraction: qwen3.7-plus",
+    "created_at_utc": "2026-08-15T13:35:15.367555+00:00",
+    "scope": "Merged non-reference sections across independently validated source segments",
+    "limitations": [
+      "Only records passing JSON Schema and exact or LaTeX-rendered quote verification are included",
+      "Segment-local line labels, where used, were reversibly mapped to original Markdown lines before validation",
+      "No material-expert review has been completed"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "R9_S1A-LLM001",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+x(Cl/Br/I)1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}(Cl/Br/I)_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "composition_range",
+      "object": {
+        "text": "0 ≤ x ≤ 0.85",
+        "value": null,
+        "lower": 0,
+        "upper": 0.85,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "We report on a new family of halide-deficient and Li-rich argyrodite fast-ion conductors, $\\mathrm { …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 19,
+        "line_end": 19,
+        "section": "Abstract",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1A-LLM002",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6PS5X",
+        "material_formula_normalized": "Li_6PS_5X",
+        "material_state": "solid"
+      },
+      "predicate": "effect_of_aliovalent_substitution",
+      "object": {
+        "text": "aliovalent anion substitution induces higher Li-ion concentration and Li site disorder, and creates S2-/I- anion site disorder on the 4a site",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "high-resolution powder neutron diffraction and electrochemical impedance spectroscopy",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Exploration of the influence of aliovalent anion substitution in Li6PS5X (X = Cl, Br, I) …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 19,
+        "line_end": 19,
+        "section": "Abstract",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1A-LLM003",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "0.13 mS∙cm-1",
+        "value": 0.13,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS∙cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "electrochemical impedance spectroscopy",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "the resulting conductivity for $\\mathrm { L i } _ { 6 . 4 } …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 19,
+        "line_end": 19,
+        "section": "Abstract",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1A-LLM004",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li_6PS_5I",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "0.0033 mS∙cm-1",
+        "value": 0.0033,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS∙cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "electrochemical impedance spectroscopy",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "parent phase, Li6PS5I (0.0033 mS∙cm-1)",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 19,
+        "line_end": 19,
+        "section": "Abstract",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1A-LLM005",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "conductivity_increase_factor",
+      "object": {
+        "text": "almost a 100-fold increase over that of the parent phase, Li6PS5I",
+        "value": 100,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "fold",
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "represents almost a 100-fold increase over that of the parent phase, Li6PS5I (0.0033 mS∙cm-1)",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 19,
+        "line_end": 19,
+        "section": "Abstract",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1A-LLM006",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+x(Cl/Br)1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}(Cl/Br)_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity_threshold",
+      "object": {
+        "text": "> 1 mS·cm-1",
+        "value": 1,
+        "lower": 1,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS·cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "0 ≤ x ≤ 0.75"
+        ]
+      },
+      "evidence": {
+        "quote": "Overall, all Cl/Br-argyrodites $\\mathrm { L i } _ { 6 + \\mathrm { x …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 19,
+        "line_end": 19,
+        "section": "Abstract",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1A-LLM007",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+x(Cl/Br/I)1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}(Cl/Br/I)_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "mechanism_for_high_conductivity",
+      "object": {
+        "text": "importance of attaining a disordered Li-ion sublattice and sulfur/halogen anion site disorder (anionic charge homogeneity) in argyrodites, where Li-ions occupy high energy sites and activate concerted ion migration that drives the ionic conductivity",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Our findings highlight the importance of attaining a disordered Li-ion sublattice and sulfur/halogen anion site …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 19,
+        "line_end": 19,
+        "section": "Abstract",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1A-LLM008",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li_6PS_5I",
+        "material_state": "solid"
+      },
+      "predicate": "anion_site_disorder_status",
+      "object": {
+        "text": "does not exhibit any S2-/I- site disorder due to an ionic radii mismatch",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": 0,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "$\\mathrm { L i } _ { 6 } \\mathrm { P S } _ …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 25,
+        "line_end": 25,
+        "section": "Abstract",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1A-LLM009",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li_6PS_5I",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity_relative_magnitude",
+      "object": {
+        "text": "exhibits many orders-of-magnitude lower ionic conductivity",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "orders-of-magnitude",
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "exhibits many orders-of-magnitude lower ionic conductivity",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 25,
+        "line_end": 25,
+        "section": "Abstract",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1A-LLM010",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "conductivity_increase_orders_of_magnitude",
+      "object": {
+        "text": "increases by almost 2 orders of magnitude for Li6.4PS5.4I0.6 vs that of Li6PS5I",
+        "value": 2,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "orders of magnitude",
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Consequently, the ionic conductivity of the I-argyrodites increases by almost 2 orders of magnitude for …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 27,
+        "line_end": 27,
+        "section": "Abstract",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1A-LLM011",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.75PS5.75(Cl/Br)0.25",
+        "material_formula_normalized": "Li_{6.75}PS_{5.75}(Cl/Br)_{0.25}",
+        "material_state": "solid"
+      },
+      "predicate": "anion_site_disorder_fraction",
+      "object": {
+        "text": "~ 13% (4a, 4c)",
+        "value": 13,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "%",
+        "unit_normalized": "%"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "high resolution PND",
+        "anion_disorder_fraction": 0.13,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "our high resolution PND studies show that the $\\mathrm { S } ^ { 2 …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 27,
+        "line_end": 27,
+        "section": "Abstract",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1A-LLM012",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+x(Cl/Br)1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}(Cl/Br)_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity_threshold",
+      "object": {
+        "text": "> 1 mS∙cm-1",
+        "value": 1,
+        "lower": 1,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS∙cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "0 ≤ x ≤ 0.75"
+        ]
+      },
+      "evidence": {
+        "quote": "Even with such a low degree of anion site disorder, the ionic conductivities of all …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 27,
+        "line_end": 27,
+        "section": "Abstract",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1A-LLM013",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+x(Cl/Br)1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}(Cl/Br)_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "synthesis_method",
+      "object": {
+        "text": "mixing and heating of the precursors",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 823.15,
+        "method": "solid-state synthesis",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "550 °C for 10 hours",
+          "ramp rate 5 °C·min-1",
+          "sealed quartz tubes under vacuum"
+        ]
+      },
+      "evidence": {
+        "quote": "A simple synthesis approach based on mixing and heating of the precursors was used for …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 33,
+        "line_end": 33,
+        "section": "Materials Synthesis",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1A-LLM014",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "synthesis_method",
+      "object": {
+        "text": "ball milled at 500 rpm for 25 hours",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "rpm",
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "ball milling",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "x = 0.2, 0.4, 0.5"
+        ]
+      },
+      "evidence": {
+        "quote": "For $\\mathrm { L i _ { 6 + x } P S _ { …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 33,
+        "line_end": 33,
+        "section": "Materials Synthesis",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1A-LLM015",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "synthesis_temperature_range",
+      "object": {
+        "text": "450 - 550 °C for 10 hours",
+        "value": null,
+        "lower": 723.15,
+        "upper": 823.15,
+        "uncertainty": null,
+        "unit_raw": "°C",
+        "unit_normalized": "K"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "heating",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "ramp rate 5 °C·min-1",
+          "sealed quartz tube under vacuum"
+        ]
+      },
+      "evidence": {
+        "quote": "The pellets were heated to 450 - 550 °C for 10 hours with a ramp …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 33,
+        "line_end": 33,
+        "section": "Materials Synthesis",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1A-LLM016",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+x(Cl/Br/I)1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}(Cl/Br/I)_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "neutron_diffraction_measurement_temperature",
+      "object": {
+        "text": "300 K",
+        "value": 300,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "K",
+        "unit_normalized": "K"
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": "Time-of-flight (TOF) powder neutron diffraction",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The samples were measured at 300 K, using a single bank wave with center wavelength …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 39,
+        "line_end": 39,
+        "section": "X-ray/Neutron Powder Diffraction and Rietveld Analysis",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1A-LLM017",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+x(Cl/Br/I)1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}(Cl/Br/I)_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy_measurement_conditions",
+      "object": {
+        "text": "temperatures ranging from 30 to 60 °C",
+        "value": null,
+        "lower": 303.15,
+        "upper": 333.15,
+        "uncertainty": null,
+        "unit_raw": "°C",
+        "unit_normalized": "K"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "impedance analyzer (Bio-Logic)",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "~ 250 MPa pressure",
+          "35 MHz to 100 mHz",
+          "100 mV constant voltage"
+        ]
+      },
+      "evidence": {
+        "quote": "Impedance was measured from 35 MHz to 100 mHz with 100 mV constant voltage, at …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 45,
+        "line_end": 45,
+        "section": "Ionic Conductivity and Activation Energy Measurements",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM002",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "polycrystalline"
+      },
+      "predicate": "synthesis_range_and_purity",
+      "object": {
+        "text": "provides almost phase-pure polycrystalline materials in the given solid solution range except for a very minor Li2S impurity",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "targeted synthesis",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "0 <= x <= 0.4"
+        ]
+      },
+      "evidence": {
+        "quote": "Our X-ray diffraction study shows that the targeted synthesis of a series of halide-deficient and …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 51,
+        "line_end": 51,
+        "section": "Structural Evolution in the Series $\\mathbf { L i } _ { 6 + \\mathrm { x } } \\mathbf { P S } _ { 5 + \\mathrm { x } } ( \\mathbf { C l } / \\mathbf { B r } / \\mathbf { I } ) _ { 1 - \\mathrm { x } } \\left( \\mathbf { 0 } \\leq \\mathrm { x } \\leq \\mathbf { 0 } . 8 5 \\right)$",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM003",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+x(Cl/Br/I)1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}(Cl/Br/I)_{1-x}",
+        "material_state": "crystal"
+      },
+      "predicate": "crystal_structure",
+      "object": {
+        "text": "All argyrodites were indexed in the same cubic space group (F-43m)",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "X-ray diffraction",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "All argyrodites were indexed in the same cubic space group (F-43m).",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 51,
+        "line_end": 51,
+        "section": "Structural Evolution in the Series $\\mathbf { L i } _ { 6 + \\mathrm { x } } \\mathbf { P S } _ { 5 + \\mathrm { x } } ( \\mathbf { C l } / \\mathbf { B r } / \\mathbf { I } ) _ { 1 - \\mathrm { x } } \\left( \\mathbf { 0 } \\leq \\mathrm { x } \\leq \\mathbf { 0 } . 8 5 \\right)$",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM004",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "crystal"
+      },
+      "predicate": "structural_stability_explanation",
+      "object": {
+        "text": "For the iodidephases, a higher halide content ... is needed compared to chloride and bromide, which could arise because the smaller unit cell with lower I-content could not accommodate the larger Ianion on 4a site",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "For the iodidephases, a higher halide content $( \\mathrm { L i } _ { …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 51,
+        "line_end": 51,
+        "section": "Structural Evolution in the Series $\\mathbf { L i } _ { 6 + \\mathrm { x } } \\mathbf { P S } _ { 5 + \\mathrm { x } } ( \\mathbf { C l } / \\mathbf { B r } / \\mathbf { I } ) _ { 1 - \\mathrm { x } } \\left( \\mathbf { 0 } \\leq \\mathrm { x } \\leq \\mathbf { 0 } . 8 5 \\right)$",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM005",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "polycrystalline"
+      },
+      "predicate": "synthesis_condition_requirement",
+      "object": {
+        "text": "The I-phases also require high-energy ball milling to pre-mix the precursors; otherwise, synthesis leads to phase separation and lower sample purity",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "high-energy ball milling",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The I-phases also require high-energy ball milling to pre-mix the precursors; otherwise, synthesis leads to …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 51,
+        "line_end": 51,
+        "section": "Structural Evolution in the Series $\\mathbf { L i } _ { 6 + \\mathrm { x } } \\mathbf { P S } _ { 5 + \\mathrm { x } } ( \\mathbf { C l } / \\mathbf { B r } / \\mathbf { I } ) _ { 1 - \\mathrm { x } } \\left( \\mathbf { 0 } \\leq \\mathrm { x } \\leq \\mathbf { 0 } . 8 5 \\right)$",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM006",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li_6PS_5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "4.5 mS∙cm-1",
+        "value": 4.5,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS∙cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": 298.15,
+        "method": "EIS",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "room temperature"
+        ]
+      },
+      "evidence": {
+        "quote": "The ionic conductivity decreases from 4.5 mS∙cm-1 (Li6PS5Cl) to 1.3 mS∙cm-1 $( \\mathrm { L …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM007",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.75PS5.75Cl0.25",
+        "material_formula_normalized": "Li_{6.75}PS_{5.75}Cl_{0.25}",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "1.3 mS∙cm-1",
+        "value": 1.3,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS∙cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": 298.15,
+        "method": "EIS",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "room temperature"
+        ]
+      },
+      "evidence": {
+        "quote": "The ionic conductivity decreases from 4.5 mS∙cm-1 (Li6PS5Cl) to 1.3 mS∙cm-1 $( \\mathrm { L …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM008",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li_6PS_5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy",
+      "object": {
+        "text": "0.37 eV",
+        "value": 0.37,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "Arrhenius plots",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "as the activation energy increases from 0.37 eV to 0.46 eV (Figure 2b).",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM009",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.75PS5.75Cl0.25",
+        "material_formula_normalized": "Li_{6.75}PS_{5.75}Cl_{0.25}",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy",
+      "object": {
+        "text": "0.46 eV",
+        "value": 0.46,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "Arrhenius plots",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "as the activation energy increases from 0.37 eV to 0.46 eV (Figure 2b).",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM010",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Br",
+        "material_formula_normalized": "Li_6PS_5Br",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "2.1 mS·cm-1",
+        "value": 2.1,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS·cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": 298.15,
+        "method": "EIS",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "room temperature"
+        ]
+      },
+      "evidence": {
+        "quote": "while the ionic conductivity remains almost constant from $\\mathrm { L i } _ { …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM011",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.5PS5.5Br0.5",
+        "material_formula_normalized": "Li_{6.5}PS_{5.5}Br_{0.5}",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "2.6 mS·cm-1",
+        "value": 2.6,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS·cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": 298.15,
+        "method": "EIS",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "room temperature"
+        ]
+      },
+      "evidence": {
+        "quote": "while the ionic conductivity remains almost constant from $\\mathrm { L i } _ { …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM012",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.75PS5.75Br0.25",
+        "material_formula_normalized": "Li_{6.75}PS_{5.75}Br_{0.25}",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "1.4 mS∙cm-1",
+        "value": 1.4,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS∙cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": 298.15,
+        "method": "EIS",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "room temperature"
+        ]
+      },
+      "evidence": {
+        "quote": "and then decreases to 1.4 mS∙cm-1 (Li6.75PS5.75Br0.25)",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM013",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Br",
+        "material_formula_normalized": "Li_6PS_5Br",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy",
+      "object": {
+        "text": "0.31 eV",
+        "value": 0.31,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "Arrhenius plots",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "the corresponding activation energy steadily increases from 0.31 eV to 0.44 eV over this range …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM014",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.75PS5.75Br0.25",
+        "material_formula_normalized": "Li_{6.75}PS_{5.75}Br_{0.25}",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy",
+      "object": {
+        "text": "0.44 eV",
+        "value": 0.44,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "Arrhenius plots",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "the corresponding activation energy steadily increases from 0.31 eV to 0.44 eV over this range …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM015",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li_6PS_5I",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "0.0033 mS∙cm-1",
+        "value": 0.0033,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS∙cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": 298.15,
+        "method": "EIS",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "room temperature"
+        ]
+      },
+      "evidence": {
+        "quote": "Most importantly, the values of $\\sigma _ { \\mathrm { i } }$ for $\\mathrm …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM016",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "0.13 mS·cm-1",
+        "value": 0.13,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS·cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": 298.15,
+        "method": "EIS",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "room temperature"
+        ]
+      },
+      "evidence": {
+        "quote": "Most importantly, the values of $\\sigma _ { \\mathrm { i } }$ for $\\mathrm …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM017",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy_range",
+      "object": {
+        "text": "0.38 eV - 0.40 eV",
+        "value": null,
+        "lower": 0.38,
+        "upper": 0.4,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "Arrhenius plots",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "0 <= x <= 0.4"
+        ]
+      },
+      "evidence": {
+        "quote": "while the activation energy remains almost constant (0.38 eV - 0.40 eV; Figure 2f).",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM001",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xCl1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}Cl_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity_trend_vs_activation_energy",
+      "object": {
+        "text": "increasing the Li-ion diffusion activation energy will decrease the Li-ion conductivity",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Typically, increasing the Li-ion diffusion activation energy will decrease the Li-ion conductivity, in line with …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 69,
+        "line_end": 69,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM002",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xBr1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}Br_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy_and_conductivity_trend",
+      "object": {
+        "text": "while the activation energy goes up as the halide content is lowered, the corresponding Li-ion conductivity follows no trend",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The Br-argyrodites do not adopt this behavior, however: while the activation energy goes up as …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 69,
+        "line_end": 69,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM005",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.85PS5.85Br0.15",
+        "material_formula_normalized": "Li_{6.85}PS_{5.85}Br_{0.15}",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "0.62 mS∙cm-1",
+        "value": 0.62,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS∙cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "at the margin of the cubic-orthorhombic phase transition"
+        ]
+      },
+      "evidence": {
+        "quote": "and 0.62 mS∙cm-1 and 0.47(1) eV respectively.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 93,
+        "line_end": 93,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM006",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.85PS5.85Br0.15",
+        "material_formula_normalized": "Li_{6.85}PS_{5.85}Br_{0.15}",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy",
+      "object": {
+        "text": "0.47(1) eV",
+        "value": 0.47,
+        "lower": null,
+        "upper": null,
+        "uncertainty": 0.01,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "at the margin of the cubic-orthorhombic phase transition"
+        ]
+      },
+      "evidence": {
+        "quote": "and 0.62 mS∙cm-1 and 0.47(1) eV respectively.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 93,
+        "line_end": 93,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM008",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+x(Cl/Br/I)1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}(Cl/Br/I)_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "role_of_prefactor",
+      "object": {
+        "text": "the prefactor (σ0) in the Arrhenius equation must play a major role",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "This demonstrates that the prefactor (0) in the Arrhenius equation ... must play a major …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 95,
+        "line_end": 95,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM009",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.5PS5.75(Cl/Br/I)0.25",
+        "material_formula_normalized": "Li_{6.5}PS_{5.75}(Cl/Br/I)_{0.25}",
+        "material_state": "solid"
+      },
+      "predicate": "prefactor_trend",
+      "object": {
+        "text": "The σ0 of all three halides increases with lower halide content up to the composition Li6.5PS5.75(Cl/Br/I)0.25",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The σ0 of all three halides increases with lower halide content up to the composition …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 95,
+        "line_end": 95,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM010",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xCl1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}Cl_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "prefactor_change_magnitude",
+      "object": {
+        "text": "changes by less than an order of magnitude",
+        "value": 1,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "order of magnitude",
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The 0 value of the Clargyrodites changes by less than an order of magnitude",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 95,
+        "line_end": 95,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM011",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xBr1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}Br_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "prefactor_change_magnitude",
+      "object": {
+        "text": "grows by almost 2 orders of magnitude",
+        "value": 2,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "orders of magnitude",
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "For both Br/I-argyrodites, 0 grows by almost 2 orders of magnitude.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 95,
+        "line_end": 95,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM012",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "prefactor_change_magnitude",
+      "object": {
+        "text": "grows by almost 2 orders of magnitude",
+        "value": 2,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "orders of magnitude",
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "For both Br/I-argyrodites, 0 grows by almost 2 orders of magnitude.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 95,
+        "line_end": 95,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM014",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xBr1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}Br_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "meyer_neldel_energy",
+      "object": {
+        "text": "29.09 meV",
+        "value": 29.09,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "meV",
+        "unit_normalized": "meV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "reciprocal of the slope of ln σ0 vs Ea",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "29.09 meV for Br-argyrodites",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 97,
+        "line_end": 97,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM015",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "meyer_neldel_energy",
+      "object": {
+        "text": "7.59 meV",
+        "value": 7.59,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "meV",
+        "unit_normalized": "meV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "reciprocal of the slope of ln σ0 vs Ea",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "and 7.59 meV for I-argyrodites",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 97,
+        "line_end": 97,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM016",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xCl1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}Cl_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "conductor_type_classification",
+      "object": {
+        "text": "Cl-argyrodites can be designated as type 1 conductors",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "Δ0 is larger than kB T"
+        ]
+      },
+      "evidence": {
+        "quote": "Considering kB T = 26 ... at room temperature (300 K), Cl-argyrodites can be designated …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 97,
+        "line_end": 97,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM017",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xBr1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}Br_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "conductor_type_classification",
+      "object": {
+        "text": "Br-argyrodites as type 3",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "Δ0 is close to kB T"
+        ]
+      },
+      "evidence": {
+        "quote": "Br-argyrodites as type 3",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 97,
+        "line_end": 97,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM018",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "conductor_type_classification",
+      "object": {
+        "text": "I-argyrodites as type 2",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "Δ0 is smaller than kB T"
+        ]
+      },
+      "evidence": {
+        "quote": "and I-argyrodites as type 2.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 97,
+        "line_end": 97,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM001",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.75PS5.75Cl0.25",
+        "material_formula_normalized": "Li6.75PS5.75Cl0.25",
+        "material_state": "solid"
+      },
+      "predicate": "characterized_by",
+      "object": {
+        "text": "high resolution PND Rietveld refinements",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "PND",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Figure 3a-c shows representative Rietveld refinements against the PND patterns of $\\mathrm { L i …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 101,
+        "line_end": 101,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM002",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.75PS5.75Br0.25",
+        "material_formula_normalized": "Li6.75PS5.75Br0.25",
+        "material_state": "solid"
+      },
+      "predicate": "characterized_by",
+      "object": {
+        "text": "high resolution PND Rietveld refinements",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "PND",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Figure 3a-c shows representative Rietveld refinements against the PND patterns of ... Li6.75PS5.75Br0.25",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 101,
+        "line_end": 101,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM003",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "characterized_by",
+      "object": {
+        "text": "high resolution PND Rietveld refinements",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "PND",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Figure 3a-c shows representative Rietveld refinements against the PND patterns of ... $\\mathrm { L …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 101,
+        "line_end": 101,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM004",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "contains_impurity",
+      "object": {
+        "text": "2.26 wt% Li2S",
+        "value": 2.26,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "wt%",
+        "unit_normalized": "wt%"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "2.26 wt% Li2S in $\\mathrm { L i } _ { 6 . 4 } …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 111,
+        "line_end": 111,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM005",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+x(Cl/Br/I)1-x",
+        "material_formula_normalized": "Li6+xPS5+x(Cl/Br/I)1-x",
+        "material_state": "solid solution"
+      },
+      "predicate": "measured_property",
+      "object": {
+        "text": "lattice parameter vs refined halide content (xR) from powder neutron diffraction at 300 K",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": "powder neutron diffraction",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "(d) lattice parameter of the solid solution $\\mathrm { L i } _ { 6 …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 111,
+        "line_end": 111,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM006",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+x(Cl/Br)1-x",
+        "material_formula_normalized": "Li6+xPS5+x(Cl/Br)1-x",
+        "material_state": "solid"
+      },
+      "predicate": "structural_trend",
+      "object": {
+        "text": "Lowering the Cl- content causes the lattice parameter to increase",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Lowering the Cl- content causes the lattice parameter to increase",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 113,
+        "line_end": 113,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM007",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+x(Br/I)1-x",
+        "material_formula_normalized": "Li6+xPS5+x(Br/I)1-x",
+        "material_state": "solid"
+      },
+      "predicate": "structural_trend",
+      "object": {
+        "text": "lowering the Br-/I- content leads to a shrinkage in the lattice parameter as a result of the ionic radii difference between S2- (1.84 Å) and Cl- (1.81 Å) / Br- (1.96 Å) / I- (2.20 Å)",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "Å",
+        "unit_normalized": "Angstrom"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "Ionic radii: S2- 1.84 Å, Cl- 1.81 Å, Br- 1.96 Å, I- 2.20 Å"
+        ]
+      },
+      "evidence": {
+        "quote": "whereas lowering the Br-/I- content leads to a shrinkage in the lattice parameter as a …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 113,
+        "line_end": 115,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM008",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "crystal_structure",
+      "object": {
+        "text": "cubic space group F-43m",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "PND refinement",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "It adopts the same cubic space group F-43m as the parent argyrodite Li6PS5I.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 130,
+        "line_end": 130,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM009",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "lattice_parameter",
+      "object": {
+        "text": "10.0999(2) Å",
+        "value": 10.0999,
+        "lower": null,
+        "upper": null,
+        "uncertainty": 0.0002,
+        "unit_raw": "Å",
+        "unit_normalized": "Angstrom"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "PND refinement",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "giving rise to only a slightly smaller lattice parameter (10.0999(2) $\\mathring { \\mathrm { ~ …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 130,
+        "line_end": 130,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM010",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "lattice_parameter",
+      "object": {
+        "text": "10.14083(3) Å",
+        "value": 10.14083,
+        "lower": null,
+        "upper": null,
+        "uncertainty": 3e-05,
+        "unit_raw": "Å",
+        "unit_normalized": "Angstrom"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "vs 10.14083(3) $\\mathring { \\mathrm { ~ A ~ } } )$",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 130,
+        "line_end": 130,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM011",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "diffusion_parameter_change",
+      "object": {
+        "text": "Li-ion jump distance is therefore only 4% shorter, which is unlikely to significantly affect the prefactor",
+        "value": 4,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "%",
+        "unit_normalized": "percent"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The Li-ion jump distance ?? is therefore only 4% shorter, which is unlikely to significantly …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 130,
+        "line_end": 130,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM012",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "site_occupancy",
+      "object": {
+        "text": "no S2-/I site disorder on the 4c site (which is fully occupied by S2- as in the parent phase)",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "PND refinement",
+        "anion_disorder_fraction": 0,
+        "lithium_vacancies": null,
+        "other": [
+          "Site: 4c"
+        ]
+      },
+      "evidence": {
+        "quote": "There is no $\\mathbf { S } ^ { 2 - } / \\mathrm { …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 132,
+        "line_end": 132,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM013",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "site_occupancy",
+      "object": {
+        "text": "the 4a site is fully disordered with about 50/50 I-/S2- occupation",
+        "value": 0.5,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "fraction",
+        "unit_normalized": "fraction"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "PND refinement",
+        "anion_disorder_fraction": 0.5,
+        "lithium_vacancies": null,
+        "other": [
+          "Site: 4a",
+          "Species: I-, S2-"
+        ]
+      },
+      "evidence": {
+        "quote": "but the 4a site is fully disordered with about $5 0 / 5 0 ~ …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 132,
+        "line_end": 132,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM014",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "structural_explanation",
+      "object": {
+        "text": "The I- preferentially half-occupies 4a owing to the larger volume of this Wyckoff site (58 Å3; vs 39 Å3 for the 4c site)",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "Å3",
+        "unit_normalized": "cubic_angstrom"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "4a volume: 58 Å3",
+          "4c volume: 39 Å3"
+        ]
+      },
+      "evidence": {
+        "quote": "The I- preferentially half-occupies 4a owing to the larger volume of this Wyckoff site (58 …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 132,
+        "line_end": 132,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM015",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "mechanism_hypothesis",
+      "object": {
+        "text": "Disorder on the 4a site will lead to more homogeneous anion charge distribution... and thus may help induce long-range Li-ion migration",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Disorder on the 4a site will lead to more homogeneous anion charge distribution, and thus …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 132,
+        "line_end": 132,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM016",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "structural_hypothesis",
+      "object": {
+        "text": "the large difference in I-/S2- radius will either drive local segregation into 4a iodide-rich and sulfide rich nanodomains or it may lead to homogeneous distribution of the two anions",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "the large difference in $\\mathrm { I } ^ { } / \\mathrm { S …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 132,
+        "line_end": 132,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM017",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "diffusion_mechanism_hypothesis",
+      "object": {
+        "text": "Li ions could more easily diffuse between the 4a and 4c cages without changing the bonding environment",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "Condition: configurations where S2- occupies the 4a site"
+        ]
+      },
+      "evidence": {
+        "quote": "Thus, Li ions could more easily diffuse between the 4a and 4c cages without changing …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 132,
+        "line_end": 132,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM018",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "crystal_structure_sites",
+      "object": {
+        "text": "I-/S2- site disorder over 4a sites and three Li sites (Li1 (T5) and Li2 (T5a), turquoise, and Li3 (T2), dark green)",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "Rietveld refinement against neutron diffraction data",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Figure 4. (a) Crystal structure of $\\mathrm { L i } _ { 6 . …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 126,
+        "line_end": 126,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM019",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li6+xPS5+xI1-x",
+        "material_state": "solid"
+      },
+      "predicate": "simulated_property",
+      "object": {
+        "text": "BVSE models of Li-ion migration barriers of Li6+xPS5+xI1-x (x = 0, 0.2, 0.4)",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "BVSE models",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "x = 0, 0.2, 0.4"
+        ]
+      },
+      "evidence": {
+        "quote": "(d) BVSE models of Li-ion migration barriers of $\\mathrm { L i } _ { …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 126,
+        "line_end": 126,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM001",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "effect_of_composition_on_properties",
+      "object": {
+        "text": "Increasing the sulfide fraction in the iodide-deficient argyrodite also decreases the lattice softness - which should raise both the jump frequency (??) in the prefactor 0 and the activation energy barrier",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Increasing the sulfide fraction in the iodide-deficient argyrodite also decreases the lattice softness - which …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 134,
+        "line_end": 134,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM002",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "effect_on_conductivity",
+      "object": {
+        "text": "we expect their combination to not strongly affect the ionic conductivity",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Because these two factors work in opposition in the Arrhenius expression ... we expect their …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 134,
+        "line_end": 134,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM003",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "structural_data_source",
+      "object": {
+        "text": "Atomic coordinates, occupation factor and isotropic displacement parameter of representative Li6.4PS5.4I0.6 obtained from PND at 300 K",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": "PND",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Table 1. Atomic coordinates, occupation factor and isotropic displacement parameter of representative $\\mathrm { L …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 136,
+        "line_end": 136,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM004",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li_6PS_5I",
+        "material_state": "solid"
+      },
+      "predicate": "site_occupancy",
+      "object": {
+        "text": "Li ions only occupy 2 Li sites - Li1(T5) and Li2(T5a)",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "In classical $\\mathrm { L i } _ { 6 } \\mathrm { P S …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 139,
+        "line_end": 139,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM005",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "site_occupancy",
+      "object": {
+        "text": "exhibits a different Li-ion sublattice (occupation of 3 Li sites; Li1(T5), Li2(T5a) and Li3(T2))",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Importantly, $\\mathrm { L i } _ { 6 . 4 } \\mathrm { P …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 139,
+        "line_end": 139,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM006",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "mechanism_explanation",
+      "object": {
+        "text": "The population of this intermediate site lowers the activation energy for intracage jumps",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The population of this intermediate site lowers the activation energy for intracage jumps (red arrow) …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 139,
+        "line_end": 139,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM007",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "conductivity_comparison",
+      "object": {
+        "text": "significant increase in ionic conductivity - from 0.0033 mS∙cm-1 for Li6PS5I to 0.13 mS∙cm-1 for Li6.4PS5.4I0.6",
+        "value": 0.13,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS∙cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "Reference material: Li6PS5I with conductivity 0.0033 mS∙cm-1"
+        ]
+      },
+      "evidence": {
+        "quote": "Here, we also believe that this disordered Li-ion sublattice is responsible for the significant increase …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 139,
+        "line_end": 139,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM008",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "mechanism_explanation",
+      "object": {
+        "text": "additional Li-ions (x) that are stuffed into the lattice cannot be accommodated in the bipyramids. They are forced into the high energy Li3(T2) site.",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "x = 0.2, 0.4"
+        ]
+      },
+      "evidence": {
+        "quote": "Therefore, in $\\mathrm { L i } _ { 6 + \\mathrm { x } …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 141,
+        "line_end": 141,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM009",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy_calculated",
+      "object": {
+        "text": "Li6.4PS5.4I0.6 exhibits the lowest activation energy barrier (EBVSE: 0.206 eV)",
+        "value": 0.206,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "BVSE",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Li6.4PS5.4I0.6 exhibits the lowest activation energy barrier (EBVSE: 0.206 eV) compared to $\\mathrm { L …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 141,
+        "line_end": 141,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM010",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.2PS5.2I0.8",
+        "material_formula_normalized": "Li_{6.2}PS_{5.2}I_{0.8}",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy_calculated",
+      "object": {
+        "text": "EBVSE: 0.242 eV",
+        "value": 0.242,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "BVSE",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Li6.4PS5.4I0.6 exhibits the lowest activation energy barrier (EBVSE: 0.206 eV) compared to $\\mathrm { L …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 141,
+        "line_end": 141,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM011",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li_6PS_5I",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy_calculated",
+      "object": {
+        "text": "EBVSE: 0.290 eV",
+        "value": 0.29,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "BVSE",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Li6.4PS5.4I0.6 exhibits the lowest activation energy barrier (EBVSE: 0.206 eV) compared to $\\mathrm { L …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 141,
+        "line_end": 141,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM012",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy_measured",
+      "object": {
+        "text": "measured activation energy for Li6.4PS5.4I0.6 (0.40 : eV)",
+        "value": 0.4,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "measurement",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "We note that the measured activation energy for $\\mathrm { L i } _ { …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 141,
+        "line_end": 141,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM013",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li_6PS_5I",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy_measured",
+      "object": {
+        "text": "0.38 eV",
+        "value": 0.38,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "measurement",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "We note that the measured activation energy for $\\mathrm { L i } _ { …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 141,
+        "line_end": 141,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM014",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "mechanism_explanation",
+      "object": {
+        "text": "the positive effect of correlated migration ... on the overall activation energy is obviously compensated by an increase in lattice hardness",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Hence the positive effect of correlated migration (that is somewhat limited because of the low …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 141,
+        "line_end": 141,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM015",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li_6PS_5I",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "ionic conductivity is extremely low (0.0033 mS·cm-1)",
+        "value": 0.0033,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS·cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "the concentration of mobile Li-ions (??) is insignificant, and hence the ionic conductivity is extremely …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 143,
+        "line_end": 143,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM016",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+x(Cl/Br)1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}(Cl/Br)_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity_range",
+      "object": {
+        "text": "ionic conductivities in the Cl/Br-argyrodites change only somewhat as a function of halide content, ranging between 1.3 – 4.5 mS∙cm-1",
+        "value": null,
+        "lower": 1.3,
+        "upper": 4.5,
+        "uncertainty": null,
+        "unit_raw": "mS∙cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "As opposed to the striking Li-ion conductivity increase in the I-argyrodites, the ionic conductivities in …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 145,
+        "line_end": 145,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM017",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li_6PS_5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "site_occupancy",
+      "object": {
+        "text": "the Cl- occupies both 4a and 4c sites almost equally",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "In $\\mathrm { L i } _ { 6 } \\mathrm { P S } …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 145,
+        "line_end": 145,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM018",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li_6PS_5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "anion_disorder_fraction",
+      "object": {
+        "text": "S2-/Cl- site disorder significantly decreases with lowering Cl-content from ~50% for Li6PS5Cl",
+        "value": 50,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "%",
+        "unit_normalized": "%"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": 0.5,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "while the $\\mathrm { S } ^ { 2 - } / \\mathrm { C …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 145,
+        "line_end": 145,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM019",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.75PS5.75Cl0.25",
+        "material_formula_normalized": "Li_{6.75}PS_{5.75}Cl_{0.25}",
+        "material_state": "solid"
+      },
+      "predicate": "anion_disorder_fraction",
+      "object": {
+        "text": "~13% for Li6.75PS5.75Cl0.25",
+        "value": 13,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "%",
+        "unit_normalized": "%"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": 0.13,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "while the $\\mathrm { S } ^ { 2 - } / \\mathrm { C …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 145,
+        "line_end": 145,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM020",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xBr1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}Br_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "anion_disorder_fraction",
+      "object": {
+        "text": "S2-/Br- site disorder is maintained between 13% -18% over the 4c site and decreases from 84% to 15% over the 4a site",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "%",
+        "unit_normalized": "%"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "4c site: 13-18%",
+          "4a site: 84% to 15%"
+        ]
+      },
+      "evidence": {
+        "quote": "In Br-argyrodite, $\\mathbf { S } ^ { 2 - } / \\mathbf { B …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 145,
+        "line_end": 145,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM021",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.25PS5.75(Cl/Br)0.25",
+        "material_formula_normalized": "Li_{6.25}PS_{5.75}(Cl/Br)_{0.25}",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity_lower_bound",
+      "object": {
+        "text": "maintain a high conductivity of > 1 mS·cm-1",
+        "value": 1,
+        "lower": 1,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS·cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Since the halide-deficient Cl/Br-argyrodites $\\mathrm { L i } _ { 6 . 2 5 …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 150,
+        "line_end": 150,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM022",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.75PS5.75Cl0.25",
+        "material_formula_normalized": "Li_{6.75}PS_{5.75}Cl_{0.25}",
+        "material_state": "solid"
+      },
+      "predicate": "structural_data_source",
+      "object": {
+        "text": "Atomic coordinates, occupation factor and equivalent isotropic displacement parameters of Li6.75PS5.75Cl0.25 obtained from PND at 300 K",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": "PND",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Table 2. Atomic coordinates, occupation factor and equivalent isotropic displacement parameters of $\\mathrm { L …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 152,
+        "line_end": 152,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3A-LLM023",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.75PS5.75Br0.25",
+        "material_formula_normalized": "Li_{6.75}PS_{5.75}Br_{0.25}",
+        "material_state": "solid"
+      },
+      "predicate": "structural_data_source",
+      "object": {
+        "text": "Atomic coordinates, occupation factor and equivalent isotropic displacement parameters of Li6.75PS5.75Br0.25 obtained from PND at 300 K",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": "PND",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Table 3. Atomic coordinates, occupation factor and equivalent isotropic displacement parameters of $\\mathrm { L …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 155,
+        "line_end": 155,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM001",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li_{6+x}PS_{5+x}(Cl/Br/I)_{1-x}",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}(Cl/Br/I)_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "composition_range",
+      "object": {
+        "text": "0 ≤ x ≤ 0.85",
+        "value": null,
+        "lower": 0,
+        "upper": 0.85,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "This new family of halide-deficient and Li-rich argyrodites $\\mathrm { L i } _ { …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM002",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li_{6+x}PS_{5+x}(Cl/Br/I)_{1-x}",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}(Cl/Br/I)_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "interpretation_of_conductivity_mechanism",
+      "object": {
+        "text": "it is not always the case that lower activation energy leads to higher ionic conductivity",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "High resolution neutron powder diffraction studies combined with electrochemical impedance measurements",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "High resolution neutron powder diffraction studies combined with electrochemical impedance measurements reveals the underlying contributions …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM003",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "conductivity_increase_magnitude",
+      "object": {
+        "text": "nearly 2 orders of magnitude",
+        "value": 2,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "orders of magnitude",
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "compared to the parent stoichiometric phase"
+        ]
+      },
+      "evidence": {
+        "quote": "A significant increase in Li-ion conductivity of nearly 2 orders of magnitude in I-argyrodites was …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM004",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "site_disorder_observation",
+      "object": {
+        "text": "no $S ^ { 2 - } / \\Gamma$ site disorder was exhibited on the 4c site",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": 0,
+        "lithium_vacancies": null,
+        "other": [
+          "site: 4c"
+        ]
+      },
+      "evidence": {
+        "quote": "While no $S ^ { 2 - } / \\Gamma$ site disorder was exhibited on …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM005",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "site_disorder_observation",
+      "object": {
+        "text": "full $S ^ { 2 - } / \\mathrm { I } ^ { - }$ site disorder over the 4a site",
+        "value": 1,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "fraction",
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": 1,
+        "lithium_vacancies": null,
+        "other": [
+          "site: 4a"
+        ]
+      },
+      "evidence": {
+        "quote": "we observe full $S ^ { 2 - } / \\mathrm { I } ^ …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM006",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "structural_feature",
+      "object": {
+        "text": "formation of a disordered Li-ion sublattice",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "and formation of a disordered Li-ion sublattice.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM007",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "proposed_mechanism_for_conductivity",
+      "object": {
+        "text": "Li-ions populate high-energy Li3(48h) sites - activates concerted ion migration and lead to an increased Li-ion carrier concentration and hence ionic conductivity",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "site: Li3(48h)"
+        ]
+      },
+      "evidence": {
+        "quote": "We propose that the latter - where Li-ions populate high-energy Li3(48h) sites - activates concerted …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM008",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "hypothesized_effect_on_diffusion",
+      "object": {
+        "text": "increased $S ^ { 2 - } / \\mathrm { I } ^ { - }$ site disorder over the 4a site also likely enhances Li-ion diffusion",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The increased $S ^ { 2 - } / \\mathrm { I } ^ { …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM009",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Cl-argyrodites",
+        "material_formula_normalized": "Cl-argyrodites",
+        "material_state": "solid"
+      },
+      "predicate": "conductivity_trend",
+      "object": {
+        "text": "ionic conductivity decreases slightly with lowering the Cl-content",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "For Cl-argyrodites, the ionic conductivity decreases slightly with lowering the Cl-content",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM010",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Br-argyrodites",
+        "material_formula_normalized": "Br-argyrodites",
+        "material_state": "solid"
+      },
+      "predicate": "conductivity_trend",
+      "object": {
+        "text": "ionic conductivity for the Br-argyrodites remains almost constant with varying Brcontent",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "whereas the ionic conductivity for the Br-argyrodites remains almost constant with varying Brcontent.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM011",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Cl/Br-argyrodites",
+        "material_formula_normalized": "Cl/Br-argyrodites",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity_lower_bound",
+      "object": {
+        "text": "> 1 mS∙cm-1",
+        "value": 1,
+        "lower": 1,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS∙cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "sulfur/halogen site disorder is low"
+        ]
+      },
+      "evidence": {
+        "quote": "Overall, in Cl/Br-argyrodites, even though the sulfur/halogen site disorder is low, all materials still exhibit …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM012",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li_6SbS_5I",
+        "material_formula_normalized": "Li_6SbS_5I",
+        "material_state": "solid"
+      },
+      "predicate": "proposed_strategy_for_improvement",
+      "object": {
+        "text": "anion substitution could be applied to other I-argyrodites including $\\mathrm { L i _ { 6 } S b S _ { 5 } I \\left( L i _ { 6 + x } S b S _ { 5 + x } I _ { 1 - x } \\ o r \\mathrm { L i _ { 6 + x + y } M ^ { 4 + } } _ { y } S b _ { 1 - y } S _ { 5 + x } I _ { 1 - x } \\right) }$ to further improve ionic conductivity",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Rather than only altering the cation substitution, anion substitution could be applied to other I-argyrodites …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM013",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Cl/Br-argyrodites",
+        "material_formula_normalized": "Cl/Br-argyrodites",
+        "material_state": "solid"
+      },
+      "predicate": "proposed_strategy_for_improvement",
+      "object": {
+        "text": "further increasing sulfur/halogen site disorder, potentially together with increasing Li-ion carrier concentration, could be applied to further increase the ionic conductivity of the halide-rich systems",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "As for Cl/Br-argyrodites, further increasing sulfur/halogen site disorder, potentially together with increasing Li-ion carrier concentration, …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    }
+  ]
+}

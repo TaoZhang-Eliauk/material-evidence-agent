@@ -1,0 +1,29 @@
+{
+  "paper_id": "R14_S1",
+  "created_at_utc": "2026-08-14T13:35:11.171381+00:00",
+  "endpoint": "https://<your-bailian-workspace>.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+  "model": "qwen3.7-plus",
+  "system_prompt_file": "prompts\\material_extraction_system_v2.txt",
+  "system_prompt_sha256": "d005cd9ffb930c3b87328b803f25e1cb0255999cb49e56a37fd74cc03f07108e",
+  "request_body_sha256": "6f1f9c724ae41dd530d47f91f115ebde3d58e7e31364c0a9878129e1e3203236",
+  "source_sha256": "5ce5f1a34b98a827867b63f2d85664c1b11aa610cb8c82a02215912f35fe08a9",
+  "api_key_logged": false,
+  "status": "done",
+  "duration_seconds": 87.004,
+  "response_id": "chatcmpl-172945e2-6cd9-9e01-a5ca-c28684a8f982",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 9234,
+    "total_tokens": 14294,
+    "completion_tokens": 5060,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 9234
+    }
+  },
+  "record_count": 14,
+  "rejected_record_count": 0,
+  "rejected_records": [],
+  "schema_valid": true,
+  "all_quotes_verified": true
+}

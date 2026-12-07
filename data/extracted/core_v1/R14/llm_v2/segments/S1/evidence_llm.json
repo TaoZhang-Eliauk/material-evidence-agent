@@ -1,0 +1,547 @@
+{
+  "document": {
+    "title": "Effects of Disorder on the Energy Landscape and Motional Mechanisms Involved in Lithium Ion Dynamics and Transport in Solid Electrolytes: Li5.5PS4.5Cl1.5 Argyrodite as a Case Study",
+    "doi": "10.48550/arxiv.2503.13142",
+    "sciverse_unique_id": "",
+    "source_file": "data\\parsed\\mineru\\core_v1\\R14\\paper_full.md",
+    "source_sha256": "b3b165b56f1f24c854cb095d1a45d4fdae19f850a5cbc96a1946ed76335360c9"
+  },
+  "extraction": {
+    "extractor": "LLM structured extraction: qwen3.7-plus",
+    "created_at_utc": "2026-08-14T13:36:38.180393+00:00",
+    "scope": "Title through conclusions; references and administrative sections excluded",
+    "limitations": [
+      "Model output accepted only after JSON Schema and exact-quote validation",
+      "MinerU chunk page ranges are recorded; exact per-record PDF page mapping remains approximate",
+      "No material-expert review has been completed",
+      "0 model records were rejected by evidence validation"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "R14_S1-LLM001",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "disordered"
+      },
+      "predicate": "dc conductivity",
+      "object": {
+        "text": "0.76 mS cm-1",
+        "value": 0.76,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": 298,
+        "method": "electrochemical impedance spectroscopy",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "prepared by ball milling",
+          "room temperature"
+        ]
+      },
+      "evidence": {
+        "quote": "The dc conductivity of a disordered sample prepared by ball milling amounts to $0 . …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R14\\paper_full.md",
+        "line_start": 13,
+        "line_end": 13,
+        "section": "Abstract",
+        "source_page_range": "1-18"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R14_S1-LLM002",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "disordered"
+      },
+      "predicate": "activation energy of dc conductivity",
+      "object": {
+        "text": "0.35 eV",
+        "value": 0.35,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "electrochemical impedance spectroscopy",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "ball-milled disordered"
+        ]
+      },
+      "evidence": {
+        "quote": "the activation energy of the dc conductivity is smaller for ball-milled disordered $\\\\mathrm { L …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R14\\paper_full.md",
+        "line_start": 13,
+        "line_end": 13,
+        "section": "Abstract",
+        "source_page_range": "1-18"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R14_S1-LLM003",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "crystalline"
+      },
+      "predicate": "activation energy of dc conductivity",
+      "object": {
+        "text": "0.38 eV",
+        "value": 0.38,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "electrochemical impedance spectroscopy",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "crystalline compounds"
+        ]
+      },
+      "evidence": {
+        "quote": "than for both crystalline compounds $( E _ { \\\\mathrm { d c } } …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R14\\paper_full.md",
+        "line_start": 13,
+        "line_end": 13,
+        "section": "Abstract",
+        "source_page_range": "1-18"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R14_S1-LLM004",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "disordered"
+      },
+      "predicate": "mean activation energy of lithium ion jumps",
+      "object": {
+        "text": "0.43 eV",
+        "value": 0.43,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "7Li NMR field-cycling relaxometry",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "ball-milled",
+          "temperature-independent Gaussian-like distribution"
+        ]
+      },
+      "evidence": {
+        "quote": "7Li NMR field-cycling relaxometry shows that the lithium ion jumps in ball-milled $\\\\mathrm { L …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R14\\paper_full.md",
+        "line_start": 13,
+        "line_end": 13,
+        "section": "Abstract",
+        "source_page_range": "1-18"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R14_S1-LLM005",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "disordered and crystalline"
+      },
+      "predicate": "energy landscape shape and exploration",
+      "object": {
+        "text": "strongly differ",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "Based on different relations between the activation energies for the conductivity, diffusivity and jumps"
+        ]
+      },
+      "evidence": {
+        "quote": "Based on different relations between the activation energies for the conductivity, diffusivity and jumps, we …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R14\\paper_full.md",
+        "line_start": 13,
+        "line_end": 13,
+        "section": "Abstract",
+        "source_page_range": "1-18"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R14_S1-LLM006",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "disordered and crystalline"
+      },
+      "predicate": "types of anion lattice disorder",
+      "object": {
+        "text": "distinct types of anion lattice disorder",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "pointed to by significant differences in the preexponential factor of the dc conductivity, the Haven ratio and the single-particle correlation factor"
+        ]
+      },
+      "evidence": {
+        "quote": "Moreover, significant differences in the preexponential factor of the dc conductivity, the Haven ratio and …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R14\\paper_full.md",
+        "line_start": 13,
+        "line_end": 13,
+        "section": "Abstract",
+        "source_page_range": "1-18"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R14_S1-LLM007",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "crystalline"
+      },
+      "predicate": "ionic conductivity",
+      "object": {
+        "text": "9.4 mScm−1",
+        "value": 9.4,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mScm−1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": 298,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "cold pressed pellet"
+        ]
+      },
+      "evidence": {
+        "quote": "$\\\\mathrm { L i } _ { 5 . 5 } \\\\mathrm { P S …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R14\\paper_full.md",
+        "line_start": 23,
+        "line_end": 23,
+        "section": "1. Introduction",
+        "source_page_range": "1-18"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R14_S1-LLM008",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "crystalline"
+      },
+      "predicate": "ionic conductivity",
+      "object": {
+        "text": "12 mScm−1",
+        "value": 12,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mScm−1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": 298,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "enhanced by heat treatment"
+        ]
+      },
+      "evidence": {
+        "quote": "which could be further enhanced to 12 mScm−1 by heat treatment",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R14\\paper_full.md",
+        "line_start": 23,
+        "line_end": 23,
+        "section": "1. Introduction",
+        "source_page_range": "1-18"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R14_S1-LLM009",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "disordered"
+      },
+      "predicate": "synthesis method",
+      "object": {
+        "text": "high energy planetary ball mill",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "ball milling",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "Pulverisette 7, Fritsch",
+          "850 rpm",
+          "99 cycles (5 min milling, 15 min rest)",
+          "ZrO2 pot and balls"
+        ]
+      },
+      "evidence": {
+        "quote": "The $\\\\mathrm { L i } _ { 5 . 5 } \\\\mathrm { P …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R14\\paper_full.md",
+        "line_start": 81,
+        "line_end": 81,
+        "section": "3.1. Sample preparation",
+        "source_page_range": "1-18"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R14_S1-LLM010",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "disordered"
+      },
+      "predicate": "structural characterization",
+      "object": {
+        "text": "nanocrystallites (average size 20 – 30 nm) in an amorphous matrix",
+        "value": null,
+        "lower": 20,
+        "upper": 30,
+        "uncertainty": null,
+        "unit_raw": "nm",
+        "unit_normalized": "nm"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "X-ray diffraction",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "broad Bragg peaks",
+          "amorphous background"
+        ]
+      },
+      "evidence": {
+        "quote": "The pattern exhibits broad Bragg peaks as well as an amorphous background, suggesting the existence …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R14\\paper_full.md",
+        "line_start": 89,
+        "line_end": 89,
+        "section": "3.2. X-ray diffraction measurements",
+        "source_page_range": "1-18"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R14_S1-LLM011",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "disordered"
+      },
+      "predicate": "impurity phase",
+      "object": {
+        "text": "small amount of a Y-Li3PS4 impurity phase",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "X-ray diffraction",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Furthermore, a small amount of a $\\\\mathsf { Y } { \\\\mathrm { - L …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R14\\paper_full.md",
+        "line_start": 89,
+        "line_end": 89,
+        "section": "3.2. X-ray diffraction measurements",
+        "source_page_range": "1-18"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R14_S1-LLM012",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "disordered"
+      },
+      "predicate": "pellet fabrication pressure",
+      "object": {
+        "text": "84.9 MPa",
+        "value": 84.9,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "MPa",
+        "unit_normalized": "MPa"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "hydraulic press",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "10 min",
+          "3 mm diameter"
+        ]
+      },
+      "evidence": {
+        "quote": "EIS measurements were carried out by pressing the BM $\\\\mathrm { L i } _ …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R14\\paper_full.md",
+        "line_start": 93,
+        "line_end": 93,
+        "section": "3.3. Electrochemical impedance spectroscopy",
+        "source_page_range": "1-18"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R14_S1-LLM013",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "disordered"
+      },
+      "predicate": "EIS measurement conditions",
+      "object": {
+        "text": "10 mVRMS, 1 MHz to 0.1 Hz, 153 K to 293 K in 20 K steps",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "electrochemical impedance spectroscopy",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "Alpha-AK impedance analyzer",
+          "Novocontrol Quatro Cryosystem"
+        ]
+      },
+      "evidence": {
+        "quote": "The impedance measurements were carried out using an Alpha-AK impedance analyzer (Novocontrol, Montabaur, Germany) with …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R14\\paper_full.md",
+        "line_start": 93,
+        "line_end": 93,
+        "section": "3.3. Electrochemical impedance spectroscopy",
+        "source_page_range": "1-18"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R14_S1-LLM014",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "crystalline"
+      },
+      "predicate": "heat treatment condition",
+      "object": {
+        "text": "823 K for 10 min",
+        "value": 823,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "K",
+        "unit_normalized": "K"
+      },
+      "conditions": {
+        "temperature_K": 823,
+        "method": "heat treatment",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "subsequent heat treatment",
+          "10 min duration"
+        ]
+      },
+      "evidence": {
+        "quote": "Further, heat treated (HT) $\\\\mathrm { L i } _ { 5 . 5 } …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R14\\paper_full.md",
+        "line_start": 83,
+        "line_end": 83,
+        "section": "3.1. Sample preparation",
+        "source_page_range": "1-18"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    }
+  ]
+}

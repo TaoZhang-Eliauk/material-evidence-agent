@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/schemas/material_evidence_record.schema.json",
+  "title": "Material literature evidence record",
+  "type": "object",
+  "required": ["document", "extraction", "records"],
+  "properties": {
+    "document": {
+      "type": "object",
+      "required": ["title", "doi", "source_file", "source_sha256"],
+      "properties": {
+        "title": {"type": "string"},
+        "doi": {"type": "string"},
+        "sciverse_unique_id": {"type": "string"},
+        "source_file": {"type": "string"},
+        "source_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"}
+      },
+      "additionalProperties": false
+    },
+    "extraction": {
+      "type": "object",
+      "required": ["extractor", "created_at_utc", "scope", "limitations"],
+      "properties": {
+        "extractor": {"type": "string"},
+        "created_at_utc": {"type": "string", "format": "date-time"},
+        "scope": {"type": "string"},
+        "limitations": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    },
+    "records": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/evidence_record"}
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "evidence_record": {
+      "type": "object",
+      "required": [
+        "record_id", "claim_class", "subject", "predicate", "object",
+        "conditions", "evidence", "verification_status"
+      ],
+      "properties": {
+        "record_id": {"type": "string"},
+        "claim_class": {
+          "enum": ["literature_fact", "author_interpretation", "author_hypothesis", "cross_document_inference"]
+        },
+        "subject": {
+          "type": "object",
+          "required": ["material_formula_normalized", "material_state"],
+          "properties": {
+            "material_formula_raw": {"type": "string"},
+            "material_formula_normalized": {"type": "string"},
+            "material_state": {"type": "string"}
+          },
+          "additionalProperties": false
+        },
+        "predicate": {"type": "string"},
+        "object": {
+          "type": "object",
+          "properties": {
+            "text": {"type": "string"},
+            "value": {"type": ["number", "null"]},
+            "lower": {"type": ["number", "null"]},
+            "upper": {"type": ["number", "null"]},
+            "uncertainty": {"type": ["number", "null"]},
+            "unit_raw": {"type": ["string", "null"]},
+            "unit_normalized": {"type": ["string", "null"]}
+          },
+          "additionalProperties": false
+        },
+        "conditions": {
+          "type": "object",
+          "properties": {
+            "temperature_K": {"type": ["number", "null"]},
+            "method": {"type": ["string", "null"]},
+            "anion_disorder_fraction": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+            "lithium_vacancies": {"type": ["string", "null"]},
+            "other": {"type": "array", "items": {"type": "string"}}
+          },
+          "additionalProperties": false
+        },
+        "evidence": {
+          "type": "object",
+          "required": ["quote", "markdown_file", "line_start", "line_end", "section", "source_page_range"],
+          "properties": {
+            "quote": {"type": "string", "minLength": 1},
+            "markdown_file": {"type": "string"},
+            "line_start": {"type": "integer", "minimum": 1},
+            "line_end": {"type": "integer", "minimum": 1},
+            "section": {"type": "string"},
+            "source_page_range": {"type": "string"}
+          },
+          "additionalProperties": false
+        },
+        "verification_status": {
+          "enum": ["rule_extracted_pending_review", "llm_extracted_quote_verified", "manually_verified", "cross_document_verified", "rejected"]
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

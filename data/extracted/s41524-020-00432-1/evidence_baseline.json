@@ -1,0 +1,240 @@
+{
+  "document": {
+    "title": "Diffusion of Lithium Ions in Lithium-Argyrodite Solid-State Electrolytes from Equilibrium and Nonequilibrium Molecular Dynamics Simulations",
+    "doi": "10.1038/s41524-020-00432-1",
+    "sciverse_unique_id": "",
+    "source_file": "data\\pdf\\pilot\\s41524-020-00432-1_arxiv.pdf",
+    "source_sha256": "4d49bf2a57abf0bd8022f5392049a5f3e3e02a35a1fe9620cb35b282ad3310f4"
+  },
+  "extraction": {
+    "extractor": "deterministic pilot baseline v1",
+    "created_at_utc": "2026-08-05T15:30:11.446225+00:00",
+    "scope": "selected composition-disorder-conductivity claims from one pilot paper",
+    "limitations": [
+      "Not exhaustive",
+      "Markdown line and MinerU chunk ranges are recorded; exact PDF page mapping is pending",
+      "All records require manual verification before use as final evidence",
+      "Chemical formula normalization is limited to explicitly configured pilot cases"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "F001",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5PS4Cl2",
+        "material_formula_normalized": "Li5PS4Cl2",
+        "material_state": "simulated crystalline phase"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "0.35 ± 0.05 S cm^-1 at 300 K",
+        "value": 0.35,
+        "lower": null,
+        "upper": null,
+        "uncertainty": 0.05,
+        "unit_raw": "S cm^-1",
+        "unit_normalized": "S/cm"
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": "EMD simulation",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "For solid-state electrolytes that have low conductivity at room temperature $( \\sim 1 0 ^ { - 3 } \\ \\mathrm { S \\ c m ^ { - 1 } }$ or lower) it is computationally expensive to directly calculate a precise value for the conductivity at room temperature. To solve this issue it is common to calculate the conductivity of the material at higher temperatures and extrapolate the data to room temperature to give an estimate of the conductivity. 15, 41 An Arrhenius plot of the values of the conductivity calculated from the EMD simulations of the Li ion in $\\mathrm { L i } _ { 5 } \\mathrm { P S } _ { 4 } \\mathrm { C l } _ { 2 }$ from the MSDs at different temperatures is shown in figure 3 (red data points). Furthermore, to demonstrate how extrapolated results compare with the values that are directly determined, the predicted results obtained from extrapolation of the higher temperature data (600 and 800K) are shown. Based on the MSD calculations, $\\mathrm { L i } _ { 5 } \\mathrm { P S } _ { 4 } \\mathrm { C l } _ { 2 }$ has an ionic conductivity of $0 . 3 5 \\pm 0 . 0 5 \\mathrm { ~ S ~ c m ^ { - 1 } }$ at 300 K. figure 3 shows that by considering error bars at 600 and 800 K, the calculated conductivity using extrapolation has a large statistical error, giving a result of between 0.17 and 0.37 S $\\mathrm { c m ^ { - 1 } }$ at 300 K. This is in agreement with the directly calculated value. Although the statistical errors for the higher temperature results are small compared to the values, the relative errors at lower temperatures are large due to the extrapolation, as can be seen from figure 3.",
+        "markdown_file": "data\\parsed\\mineru\\s41524-020-00432-1\\paper_full.md",
+        "line_start": 173,
+        "line_end": 173,
+        "section": "3.1. Ionic Conductivity of $\\mathbf { L i 5 P S 4 C l } _ { 2 }$",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "rule_extracted_pending_review"
+    },
+    {
+      "record_id": "F002",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "ordered/pure simulated structure"
+      },
+      "predicate": "predicted_ionic_conductivity_range",
+      "object": {
+        "text": "10^-5 to 10^-4 S cm^-1 at 300 K",
+        "value": null,
+        "lower": 1e-05,
+        "upper": 0.0001,
+        "uncertainty": null,
+        "unit_raw": "S cm^-1",
+        "unit_normalized": "S/cm"
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": "NEMD at 600/800 K with Arrhenius extrapolation",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "We can distinguish between two types of motion in this system. One where a set of 6 Li ions move in an octahedral region about an S2 sulfur atom and another where the Li ion moves (jumps) between these octahedral regions (or cages). If the timescale for the jumps is longer than the simulation time, then a diffusion coefficient cannot be determined from the simulation. Using EMD simulations of $\\mathrm { L i _ { 6 } P S _ { 5 } C l _ { \\ell } }$ , no jumps between cages were observed in 10 independent trajectories of 100 ps at 300 and 450 K and very few jumps were observed for some of the trajectories at 600 K. This suggests a very low diffusion coefficient of the material at 300 K (less than ${ \\sim } 1 0 ^ { - 4 } \\mathrm { S } \\ \\mathrm { c m } ^ { - 1 } )$ and demonstrates the difficulty of measuring the value of the conductivity through EMD simulations. 43 However, it was possible to obtain the conductivity values using NEMD simulations at both 600 K and 800 K, where jumps could be observed, and the conductivity at 300 K was estimated using extrapolation of these results, assuming Arrhenius behavior. In figure 7, the red unfilled squares show the calculated conductivities at 600 and 800K (the error bars are smaller than the symbols), and the lines show the bounds of predictions for the conductivity of pure $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ at lower temperatures. As can be seen from figure 7, the conductivity of the pure $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ is predicted to be $1 0 ^ { - 5 } -$ $1 0 ^ { - 4 } ~ \\mathrm { S ~ c m ^ { - 1 } }$ . The simulation time required to obtain similar precision for the conductivity of $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ using the EMD method at 600 and 800 K was prohibitive, and we were not even able to estimate a mean and standard error because jumps did not occur. An alternative would be to consider higher temperatures but the extrapolation errors would be greater than if this was necessary, and it could lead to a disruption of the structure and non-Arrhenius behavior for the diffusion coefficient. Therefore the NEMD approach is more appropriate in this case.",
+        "markdown_file": "data\\parsed\\mineru\\s41524-020-00432-1\\paper_full.md",
+        "line_start": 208,
+        "line_end": 208,
+        "section": "3.3.1. Pure $\\mathbf { L i 6 P S 5 C l }$",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "rule_extracted_pending_review"
+    },
+    {
+      "record_id": "F003",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "S/Cl-disordered simulated structure"
+      },
+      "predicate": "anion_site_exchange_fraction",
+      "object": {
+        "text": "25% of Cl on 4a sites exchanged with S2 on 4c sites",
+        "value": 0.25,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "fraction",
+        "unit_normalized": "1"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "structural model",
+        "anion_disorder_fraction": 0.25,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "It has been proposed that the high conductivity of $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ observed in some experiments could be due to disorder of Cl and S atoms. 28, 44, 48 To test and understand this, we consider a model of the structure with disorder, based on the experimentally observed structure. In the structure, 25% of the Cl ions that are occupying 4a sites in $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ are exchanged with S2 ions which are occupying 4c sites. Data from EMD simulations were then used to determine the conductivity of the disordered structure at 600 K and 800 K. The results are shown in figure 7 as filled blue squares (the error bars are smaller than the symbols). Assuming Arrhenius behavior, the results are extrapolated to lower temperatures as shown by the blue lines in figure 7. Experimental results for the conductivity of the disordered structure are shown in figure 7 as squares and triangles24, 44-45, 47 and a reported computational value26 is shown as a plus sign (+). Considering the error bars, our calculated value for the conductivity of disordered structure agrees with the recent experimental reports of Yu et al. 44 According to our results, the conductivity of the disordered structure is approximately two orders of magnitude higher than the pure structure. Therefore it is clear that this apparently small change in the structure which involves swapping 4 of the 104 atoms, results in a very significant change in the conductivity. This indicates that slight defects in the pure crystal could lead to very different experimental conductivities.",
+        "markdown_file": "data\\parsed\\mineru\\s41524-020-00432-1\\paper_full.md",
+        "line_start": 224,
+        "line_end": 224,
+        "section": "3.3.2. S-Cl disorder in Li6PS5Cl",
+        "source_page_range": "21-32"
+      },
+      "verification_status": "rule_extracted_pending_review"
+    },
+    {
+      "record_id": "I001",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "S/Cl-disordered versus ordered simulated structures"
+      },
+      "predicate": "disorder_conductivity_effect",
+      "object": {
+        "text": "The disordered structure is approximately two orders of magnitude more conductive than the pure structure",
+        "value": 2.0,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "orders of magnitude",
+        "unit_normalized": "log10 ratio"
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": "EMD/NEMD plus Arrhenius extrapolation",
+        "anion_disorder_fraction": 0.25,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "It has been proposed that the high conductivity of $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ observed in some experiments could be due to disorder of Cl and S atoms. 28, 44, 48 To test and understand this, we consider a model of the structure with disorder, based on the experimentally observed structure. In the structure, 25% of the Cl ions that are occupying 4a sites in $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ are exchanged with S2 ions which are occupying 4c sites. Data from EMD simulations were then used to determine the conductivity of the disordered structure at 600 K and 800 K. The results are shown in figure 7 as filled blue squares (the error bars are smaller than the symbols). Assuming Arrhenius behavior, the results are extrapolated to lower temperatures as shown by the blue lines in figure 7. Experimental results for the conductivity of the disordered structure are shown in figure 7 as squares and triangles24, 44-45, 47 and a reported computational value26 is shown as a plus sign (+). Considering the error bars, our calculated value for the conductivity of disordered structure agrees with the recent experimental reports of Yu et al. 44 According to our results, the conductivity of the disordered structure is approximately two orders of magnitude higher than the pure structure. Therefore it is clear that this apparently small change in the structure which involves swapping 4 of the 104 atoms, results in a very significant change in the conductivity. This indicates that slight defects in the pure crystal could lead to very different experimental conductivities.",
+        "markdown_file": "data\\parsed\\mineru\\s41524-020-00432-1\\paper_full.md",
+        "line_start": 224,
+        "line_end": 224,
+        "section": "3.3.2. S-Cl disorder in Li6PS5Cl",
+        "source_page_range": "21-32"
+      },
+      "verification_status": "rule_extracted_pending_review"
+    },
+    {
+      "record_id": "F004",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.75PS4.75Cl1.25",
+        "material_formula_normalized": "Li5.75PS4.75Cl1.25",
+        "material_state": "S/Cl-disordered structure with Li vacancies"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "0.09 ± 0.03 S cm^-1 at 300 K",
+        "value": 0.09,
+        "lower": null,
+        "upper": null,
+        "uncertainty": 0.03,
+        "unit_raw": "S cm^-1",
+        "unit_normalized": "S/cm"
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": "simulation",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": "two Li removed from an eight-unit-cell supercell",
+        "other": [
+          "two S2 ions replaced by Cl"
+        ]
+      },
+      "evidence": {
+        "quote": "It has been proposed that Li vacancies can be present in samples of L $\\mathrm { i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ which would be expected to increase their Li ion conductivity. 48 In a study considering this, 48 the experimentally synthesized sample was suggested to have experimental formula $\\mathrm { L i } _ { 5 . 6 } \\mathrm { P S } _ { 4 . 8 } \\mathrm { C l } _ { 1 . 2 }$ after annealing. We note that the charges are not balanced in the proposed empirical formula, $\\mathrm { L i } _ { 5 . 6 } \\mathrm { P S } _ { 4 . 8 } \\mathrm { C l } _ { 1 . 2 }$ . However, a similar formula with charge balance is $\\mathrm { L i } _ { 5 . 8 } \\mathrm { P S } _ { 4 . 8 } \\mathrm { C l } _ { 1 . 2 }$ . To study the effect of the combination of a Li-vacancy, extra Cl ions and fewer S2 $\\mathrm { i o n s ^ { 4 7 } }$ on the ion conductivity of the $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ , we remove two Li ions from the $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ supercell (8 unit cells) and replace two S2 ions with Cl ions49 giving a new structure of $\\mathrm { L i } _ { 5 . 7 5 } \\mathrm { P S } _ { 4 . 7 5 } \\mathrm { C l } _ { 1 . 2 5 }$ , which is similar to the empirical formula given in the literature $( \\mathrm { L i } _ { 5 . 8 } \\mathrm { P S } _ { 4 . 8 } \\mathrm { C l } _ { 1 . 2 } )$ . The ionic conductivity of this structure at 300 K was calculated to be $0 . 0 9 \\pm$ $0 . 0 3 \\mathrm { S c m ^ { - 1 } }$ , which is several magnitudes higher than the pristine $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ solid electrolyte (6 $\\times 1 0 ^ { - 5 } - 3 { \\times } 1 0 ^ { - 4 } \\mathrm { ~ S ~ c m ^ { - 1 } } )$ and higher than the estimated value for $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ with disorder of the S2 and Cl atoms only $( 6 \\times 1 0 ^ { - 3 } - 1 \\times 1 0 ^ { - 1 } \\mathrm { S \\ c m ^ { - 1 } ) }$ . The estimated value for the ionic conductivity is also higher than that reported in ref.48 $( 1 . 1 { \\times } 1 0 ^ { - 3 } \\mathrm { S } \\ \\mathrm { c m } ^ { - 1 } )$ , but the sensitivity to vacancies and disorder means that these would not be expected to agree due to the difference in empirical formulas. Clearly, Li vacancies and substitution of an S ion with a Cl ion significantly changes the diffusion in the structure. Table 2 presents a summary of conductivities of the different type $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ structures (pure, disordered and structures having both disorder and Li vacancies) from experimental and computational reports.",
+        "markdown_file": "data\\parsed\\mineru\\s41524-020-00432-1\\paper_full.md",
+        "line_start": 235,
+        "line_end": 235,
+        "section": "3.3.3. Effect of Li vacancies in S-Cl disordered Li6PS5Cl",
+        "source_page_range": "21-32"
+      },
+      "verification_status": "rule_extracted_pending_review"
+    },
+    {
+      "record_id": "H001",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "experimentally synthesized samples"
+      },
+      "predicate": "reported_conductivity_variation_causes",
+      "object": {
+        "text": "Experimental differences may arise from annealing-driven S/Cl disorder, crystallinity, excess chlorine, Li vacancies, or impurities",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": "interpretation of prior experimental literature",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "annealing temperature",
+          "crystallinity",
+          "excess chlorine",
+          "Li vacancy",
+          "impurities"
+        ]
+      },
+      "evidence": {
+        "quote": "The experimental results differ by a factor of two, and it was proposed in the literature that this could be due to the annealing temperature of the samples which causes different degrees of Cl and S disorder, 47 the level of the crystallinity, 24, 48 existence of extra chlorine in the synthesized structure, Li vacancy in the structure, 48 and existence of impurities44 of the synthesized samples. The effects of some of these factors are considered in the sections below.",
+        "markdown_file": "data\\parsed\\mineru\\s41524-020-00432-1\\paper_full.md",
+        "line_start": 220,
+        "line_end": 220,
+        "section": "3.3.1. Pure $\\mathbf { L i 6 P S 5 C l }$",
+        "source_page_range": "21-32"
+      },
+      "verification_status": "rule_extracted_pending_review"
+    }
+  ]
+}

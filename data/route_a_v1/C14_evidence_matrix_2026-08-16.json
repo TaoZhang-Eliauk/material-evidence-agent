@@ -1,0 +1,40 @@
+{
+  "candidate_id": "C14",
+  "claim": "NMC811 morphology may modify catholyte-dependent high-SOC calendar-aging outcomes.",
+  "direct_precedent_rule": "A direct precedent must report both PC811 and SC811, both LPSCl and LIC-LPSCl, a common high-SOC calendar-aging protocol, and both chemical plus mechanical/contact outputs.",
+  "evidence_records": [
+    {
+      "record_id": "C14-E01",
+      "doi": "10.1039/D4MH01211A",
+      "url": "https://doi.org/10.1039/D4MH01211A",
+      "morphology_axis": false,
+      "catholyte_axis": true,
+      "common_high_soc_hold": true,
+      "chemical_output": true,
+      "mechanical_output": true,
+      "key_result": "At 180 h high-SOC hold, LPSCl retained 73.1% versus 25.8% for LIC-LPSCl in LNO-coated NMC811; LIC-LPSCl showed sulfur-rich decomposition and cracking."
+    },
+    {
+      "record_id": "C14-E02",
+      "doi": "10.1016/j.ensm.2026.105009",
+      "url": "https://doi.org/10.1016/j.ensm.2026.105009",
+      "morphology_axis": true,
+      "catholyte_axis": false,
+      "common_high_soc_hold": true,
+      "chemical_output": true,
+      "mechanical_output": true,
+      "key_result": "Systematic SC811 versus PC811 calendar-aging study in LPSCl; SC811 self-passivation and distinct CEI/microstructure were reported."
+    },
+    {
+      "record_id": "C14-E03",
+      "doi": "10.1039/D4MH01211A-SI",
+      "url": "https://www.rsc.org/suppdata/d4/mh/d4mh01211a/d4mh01211a1.pdf",
+      "morphology_axis": true,
+      "catholyte_axis": false,
+      "common_high_soc_hold": true,
+      "chemical_output": false,
+      "mechanical_output": false,
+      "key_result": "Preliminary substitution of PC811 by SC811 improved 180 h aging capacity retention and leakage current; mechanisms were deferred."
+    }
+  ]
+}

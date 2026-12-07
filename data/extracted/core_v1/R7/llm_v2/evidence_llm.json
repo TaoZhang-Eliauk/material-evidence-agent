@@ -1,0 +1,387 @@
+{
+  "document": {
+    "title": "Facile Synthesis toward the Optimal Structure-Conductivity Characteristics of the Argyrodite Li6PS5Cl Solid-State Electrolyte",
+    "doi": "10.1021/acsami.8b07476",
+    "sciverse_unique_id": "",
+    "source_file": "data\\parsed\\mineru\\core_v1\\R7\\paper_full.md",
+    "source_sha256": "7ba678d5c65654d21ba4835824d90d71d7223eaa3d30afffc14b74f7c083d846"
+  },
+  "extraction": {
+    "extractor": "LLM structured extraction: qwen3.7-plus",
+    "created_at_utc": "2026-08-14T13:11:35.877288+00:00",
+    "scope": "Title through conclusions; references and administrative sections excluded",
+    "limitations": [
+      "Model output accepted only after JSON Schema and exact-quote validation",
+      "MinerU chunk page ranges are recorded; exact per-record PDF page mapping remains approximate",
+      "No material-expert review has been completed",
+      "2 model records were rejected by evidence validation"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "R7-LLM001",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "synthesis_method",
+      "object": {
+        "text": "direct annealing of the mixed precursors at 550 °C for 10 h",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 823.15,
+        "method": "direct annealing",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "duration: 10 h"
+        ]
+      },
+      "evidence": {
+        "quote": "direct annealing of the mixed precursors at $5 5 0 ~ ^ { \\circ } \\mathrm { C }$ for 10 h",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R7\\paper_full.md",
+        "line_start": 11,
+        "line_end": 11,
+        "section": "Facile Synthesis toward the Optimal Structure-Conductivity Characteristics of the Argyrodite $\\mathsf { L i } _ { 6 } \\mathsf { P S } _ { 5 } \\mathsf { C I }$ Solid-State Electrolyte",
+        "source_page_range": "1-11"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R7-LLM002",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "up to 4.96 × 10^-3 S cm^-1",
+        "value": 0.00496,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "S cm^-1",
+        "unit_normalized": "S/cm"
+      },
+      "conditions": {
+        "temperature_K": 299.35,
+        "method": "AC impedance spectroscopy",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "resulting in argyrodite $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\bar { \\mathrm { C l } }$ with a high Li-ion conductivity of up to $4 . 9 6 \\times 1 0 ^ { - 3 } \\mathrm { ~ S ~ c m ^ { - 1 } }$ at $2 6 . 2 ~ ^ { \\circ } \\mathrm { C } .$",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R7\\paper_full.md",
+        "line_start": 11,
+        "line_end": 11,
+        "section": "Facile Synthesis toward the Optimal Structure-Conductivity Characteristics of the Argyrodite $\\mathsf { L i } _ { 6 } \\mathsf { P S } _ { 5 } \\mathsf { C I }$ Solid-State Electrolyte",
+        "source_page_range": "1-11"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R7-LLM003",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "comparison_to_traditional_method",
+      "object": {
+        "text": "higher conductivity and Li-ion mobility compared to materials prepared by the traditional mechanical milling route",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "AC impedance and NMR",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Both the temperature-dependent alternating current impedance conductivities and solid-state NMR spin−lattice relaxation rates demonstrate that the $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ prepared under these conditions results in a higher conductivity and Li-ion mobility compared to materials prepared by the traditional mechanical milling route.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R7\\paper_full.md",
+        "line_start": 11,
+        "line_end": 11,
+        "section": "Facile Synthesis toward the Optimal Structure-Conductivity Characteristics of the Argyrodite $\\mathsf { L i } _ { 6 } \\mathsf { P S } _ { 5 } \\mathsf { C I }$ Solid-State Electrolyte",
+        "source_page_range": "1-11"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R7-LLM005",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "crystal_structure",
+      "object": {
+        "text": "cubic F4̅3m structure",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "XRD",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "annealing temperature: 500 and 550 °C"
+        ]
+      },
+      "evidence": {
+        "quote": "For annealing temperatures of 500 and $5 5 0 ^ { \\circ } \\mathrm { C } ,$ the pure $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ phase is obtained, representing the cubic F4̅3m structure",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R7\\paper_full.md",
+        "line_start": 56,
+        "line_end": 56,
+        "section": "RESULTS AND DISCUSSION",
+        "source_page_range": "1-11"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R7-LLM006",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "site_occupancy",
+      "object": {
+        "text": "Cl occupancy on the 4c sites is slightly lower than for the sample annealed at 500 °C",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 823.15,
+        "method": "Rietveld refinement",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "annealing temperature: 550 °C"
+        ]
+      },
+      "evidence": {
+        "quote": "However, at an annealing temperature of $5 5 0 ~ ^ { \\circ } \\mathrm { C } ,$ the Cl occupancy on the 4c sites is slightly lower than for the sample annealed at $5 0 0 ~ ^ { \\circ } \\mathrm { C }$",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R7\\paper_full.md",
+        "line_start": 90,
+        "line_end": 90,
+        "section": "RESULTS AND DISCUSSION",
+        "source_page_range": "1-11"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R7-LLM007",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "activation_energy",
+      "object": {
+        "text": "0.33 eV",
+        "value": 0.33,
+        "lower": null,
+        "upper": null,
+        "uncertainty": 0.08,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "AC impedance spectroscopy",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "sample: SSM-Li6PS5Cl annealed at 550 °C"
+        ]
+      },
+      "evidence": {
+        "quote": "the activation energy for the conductivity deduced from the Arrhenius behavior is smaller for the $\\mathrm { S S M - L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ at 0.33(8)",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R7\\paper_full.md",
+        "line_start": 108,
+        "line_end": 108,
+        "section": "RESULTS AND DISCUSSION",
+        "source_page_range": "1-11"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R7-LLM008",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "5.99 × 10^-3 S cm^-1",
+        "value": 0.00599,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "S cm^-1",
+        "unit_normalized": "S/cm"
+      },
+      "conditions": {
+        "temperature_K": 305.15,
+        "method": "AC impedance spectroscopy",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "sample: SSM-Li6PS5Cl annealed at 550 °C"
+        ]
+      },
+      "evidence": {
+        "quote": "$\\mathrm { A t } 3 2 \\ { \\overset { \\circ } { \\mathrm { C } } } $ , the conductivity of $\\mathrm { S S M - L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ is $\\bar { 5 } . 9 9 \\times 1 0 ^ { - 3 } \\ \\mathrm { S \\ c m ^ { - 1 } }$",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R7\\paper_full.md",
+        "line_start": 108,
+        "line_end": 108,
+        "section": "RESULTS AND DISCUSSION",
+        "source_page_range": "1-11"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R7-LLM010",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "mechanism_of_conductivity",
+      "object": {
+        "text": "Li+ −Li+ jump distances that strongly determine the jump frequencies are determined by the Cl distribution over 4a and 4c sites",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Therefore, we propose that $\\mathrm { L i ^ { + } { - } L i ^ { + } }$ jump distances that strongly determine the jump frequencies are determined by the Cl distribution over 4a and 4c sites.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R7\\paper_full.md",
+        "line_start": 124,
+        "line_end": 124,
+        "section": "RESULTS AND DISCUSSION",
+        "source_page_range": "1-11"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R7-LLM011",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "80Li2S-20LiI/Li6PS5Cl/In",
+        "material_formula_normalized": "80Li2S-20LiI/Li6PS5Cl/In",
+        "material_state": "all-solid-state battery"
+      },
+      "predicate": "initial_discharge_capacity",
+      "object": {
+        "text": "662.6 mAh g^-1",
+        "value": 662.6,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mAh g^-1",
+        "unit_normalized": "mAh/g"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "galvanostatic cycling",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "current density: 0.128 mA cm^-2",
+          "voltage range: 0-3.0 V vs In"
+        ]
+      },
+      "evidence": {
+        "quote": "For the ${ \\mathrm { 8 0 L i } } _ { 2 } { \\mathrm { S - } }$ $2 0 \\mathrm { L i I / L i _ { 6 } P S _ { 5 } C l / I n }$ all-solid-state battery, the corresponding initial charge and discharge capacity are 828.0 and 662.6 mAh $\\mathbf { g } ^ { - 1 }$",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R7\\paper_full.md",
+        "line_start": 126,
+        "line_end": 126,
+        "section": "RESULTS AND DISCUSSION",
+        "source_page_range": "1-11"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R7-LLM012",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "jump_distance_difference",
+      "object": {
+        "text": "not more than 0.1 Å",
+        "value": 0.1,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "Å",
+        "unit_normalized": "Angstrom"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "Rietveld refinement",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "sample: SSM-Li6PS5Cl annealed at 550 °C"
+        ]
+      },
+      "evidence": {
+        "quote": "For the $\\mathrm { S S M - L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ annealed at $5 5 0 ~ ^ { \\circ } \\mathrm { C } ,$ the jump distances differ by values of not more than 0.1 Å",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R7\\paper_full.md",
+        "line_start": 90,
+        "line_end": 90,
+        "section": "RESULTS AND DISCUSSION",
+        "source_page_range": "1-11"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    }
+  ]
+}

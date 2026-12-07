@@ -1,0 +1,623 @@
+{
+  "document": {
+    "title": "Substitutional Disorder: Structure and Ion Dynamics of the Argyrodites Li6PS5Cl, Li6PS5Br and Li6PS5I",
+    "doi": "10.1039/c9cp00664h",
+    "sciverse_unique_id": "",
+    "source_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+    "source_sha256": "edd262122642535b2c1d8fbb86aee2684f7e5efda29033f4de6830addfbb30c8"
+  },
+  "extraction": {
+    "extractor": "LLM structured extraction: qwen3.7-plus",
+    "created_at_utc": "2026-08-15T13:34:40.029828+00:00",
+    "scope": "Title through conclusions; references and administrative sections excluded",
+    "limitations": [
+      "Model output accepted only after JSON Schema and exact-quote validation",
+      "MinerU chunk page ranges are recorded; exact per-record PDF page mapping remains approximate",
+      "No material-expert review has been completed",
+      "1 model records were rejected by evidence validation"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "R13_S8-LLM001",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "difference in conductivity values",
+      "object": {
+        "text": "three orders of magnitude",
+        "value": 3,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "orders of magnitude",
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "for $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { I }$ the values listed in Table 5 differ by three orders of magnitude.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 327,
+        "line_end": 327,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S8-LLM002",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "explanation for conductivity difference",
+      "object": {
+        "text": "intercage jump processes are less probable; these processes hinder the ions in long-range diffusion",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The difference can easily be explained by the fact that in $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { I }$ the intercage jump processes are less probable; these processes hinder the ions in long-range diffusion.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 327,
+        "line_end": 327,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S8-LLM003",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "NMR activation energy",
+      "object": {
+        "text": "0.273 eV",
+        "value": 0.273,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "NMR",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The decrease in $E _ { \\mathrm { a , N M R } } ,$ , which changes from 0.273 eV to 0.218 eV and further to 0.198 eV",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 332,
+        "line_end": 332,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S8-LLM004",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Br",
+        "material_formula_normalized": "Li6PS5Br",
+        "material_state": "solid"
+      },
+      "predicate": "NMR activation energy",
+      "object": {
+        "text": "0.218 eV",
+        "value": 0.218,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "NMR",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The decrease in $E _ { \\mathrm { a , N M R } } ,$ , which changes from 0.273 eV to 0.218 eV and further to 0.198 eV",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 332,
+        "line_end": 332,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S8-LLM005",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "NMR activation energy (R1)",
+      "object": {
+        "text": "0.198 eV",
+        "value": 0.198,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "NMR",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "R1 rates only"
+        ]
+      },
+      "evidence": {
+        "quote": "The decrease in $E _ { \\mathrm { a , N M R } } ,$ , which changes from 0.273 eV to 0.218 eV and further to 0.198 eV $\\left( R _ { 1 } \\operatorname { o f } \\operatorname { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathbf { I } \\right)$",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 332,
+        "line_end": 332,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S8-LLM006",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "change in attempt frequency relative to Li6PS5I",
+      "object": {
+        "text": "decreases by a factor of 80 when going from Li6PS5Cl to Li6PS5I",
+        "value": 80,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "factor",
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The attempt frequency ${ \\tau _ { 0 } } ^ { - 1 }$ decreases by a factor of 80 when going from $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ to $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { I } .$",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 332,
+        "line_end": 332,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S8-LLM007",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "reason for decrease in migration entropy",
+      "object": {
+        "text": "ordered anion sublattice",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "for $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { I }$ a decrease in migration entropy is reasonable because of the ordered anion sublattice.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 332,
+        "line_end": 332,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S8-LLM008",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6PS5X",
+        "material_formula_normalized": "Li6PS5X",
+        "material_state": "solid"
+      },
+      "predicate": "trend in NMR activation energy",
+      "object": {
+        "text": "reflects the increase in anion polarizability (I > Br > Cl), which should, apart from effects due to disorder, also lead to lower hopping barriers",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The decrease in $E _ { \\mathrm { a , N M R } }$ reflects the increase in anion polarizability $\\left( \\mathbf { I } \\ > \\ \\mathbf { B } \\mathbf { r } \\ > \\ \\mathbf { C } \\mathbf { l } \\right)$ , which should, apart from effects due to disorder, also lead to lower hopping barriers.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 332,
+        "line_end": 332,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S8-LLM009",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "DC conductivity activation energy below 400 K",
+      "object": {
+        "text": "0.273 eV",
+        "value": 0.273,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": 400,
+        "method": "DC conductivity",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "Below 400 K"
+        ]
+      },
+      "evidence": {
+        "quote": "Below 400 K the ionic conductivity $\\sigma _ { \\mathrm { D C } }$ (as well as ${ \\tau _ { \\sigma } } ^ { - 1 } )$ follows an Arrhenius law with an activation energy very similar to that of $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { B r }$ (0.273 eV).",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 334,
+        "line_end": 334,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S8-LLM010",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "DC conductivity activation energy characterizing kink",
+      "object": {
+        "text": "0.396 eV",
+        "value": 0.396,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "DC conductivity",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "$\\sigma _ { \\mathrm { D C } } T [ 1 / T )$ to be characterised by an activation energy (0.396 eV) much larger than that in the low-T range.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 334,
+        "line_end": 334,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S8-LLM011",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "origin of additional diffusion process",
+      "object": {
+        "text": "could stem from an ordered Li sublattice",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Such an additional process, which we assume could stem from an ordered Li sublattice in $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 336,
+        "line_end": 336,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S8-LLM012",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "activation energy of second decay process in R1rho",
+      "object": {
+        "text": "0.48 eV",
+        "value": 0.48,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "R1rho NMR",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The $R _ { 1 \\rho }$ magnetization transients of $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ are characterised by a second decay process that is thermally activated by 0.48 eV.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 336,
+        "line_end": 336,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S8-LLM014",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "calculated activation energy for doublet jump process",
+      "object": {
+        "text": "0.05 eV",
+        "value": 0.05,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "calculation",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "De Klerk et al."
+        ]
+      },
+      "evidence": {
+        "quote": "De Klerk et al. report an activation energy as low as 0.05 eV for the doublet jump process in $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { I } .$",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 351,
+        "line_end": 351,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S8-LLM015",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5X",
+        "material_formula_normalized": "Li6PS5X",
+        "material_state": "solid"
+      },
+      "predicate": "range of activation energies",
+      "object": {
+        "text": "ranging from 0.08 eV to values as high as 0.48 eV",
+        "value": null,
+        "lower": 0.08,
+        "upper": 0.48,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "This circumstance results in activation energies ranging from 0.08 eV to values as high as 0.48 eV.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 357,
+        "line_end": 357,
+        "section": "4 Summary and conclusion",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S8-LLM016",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Br",
+        "material_formula_normalized": "Li6PS5Br",
+        "material_state": "solid"
+      },
+      "predicate": "anion disorder verification",
+      "object": {
+        "text": "Anion disorder in Li6PS5Br and Li6PS5Cl, as verified by X-ray powder diffraction measurements",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "X-ray powder diffraction",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Anion disorder in $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 }$ Br and $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l } .$ , as verified by X-ray powder diffraction measurements",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 359,
+        "line_end": 359,
+        "section": "4 Summary and conclusion",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S8-LLM017",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Br",
+        "material_formula_normalized": "Li6PS5Br",
+        "material_state": "solid"
+      },
+      "predicate": "halogen anion site distribution",
+      "object": {
+        "text": "distributed over the crystallographic sites 4a and 4d",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The halogen anions are clearly distributed over the crystallographic sites 4a and 4d.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 359,
+        "line_end": 359,
+        "section": "4 Summary and conclusion",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S8-LLM018",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "cause of poor ionic conductivity",
+      "object": {
+        "text": "ordered anion sublattice, combined with the larger lattice constant, is responsible for this peculiarity",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "In the spirit of De Klerk and co-workers we think that the ordered anion sublattice, combined with the larger lattice constant, is responsible for this peculiarity.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 361,
+        "line_end": 361,
+        "section": "4 Summary and conclusion",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    }
+  ]
+}

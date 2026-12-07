@@ -1,0 +1,38 @@
+{
+  "paper_id": "R13_S8",
+  "created_at_utc": "2026-08-15T13:33:01.901395+00:00",
+  "endpoint": "https://<your-bailian-workspace>.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+  "model": "qwen3.7-plus",
+  "system_prompt_file": "prompts\\material_extraction_system_v2.txt",
+  "system_prompt_sha256": "d005cd9ffb930c3b87328b803f25e1cb0255999cb49e56a37fd74cc03f07108e",
+  "request_body_sha256": "797e4063e708f4e5aa2d52ae148ab291d17c007daedc6978cbd88e99a7b44b84",
+  "source_sha256": "27937c3fdceed4b9b1efcab8adaa5ef435a3ad66aba539b4a45a81b2764b4d6d",
+  "api_key_logged": false,
+  "status": "done",
+  "duration_seconds": 98.102,
+  "response_id": "chatcmpl-ae8ca8d6-c165-9e60-8021-f8f1b5ba2570",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 5299,
+    "total_tokens": 11016,
+    "completion_tokens": 5717,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 5299
+    }
+  },
+  "record_count": 17,
+  "rejected_record_count": 1,
+  "rejected_records": [
+    {
+      "model_record_index": 13,
+      "model_record_id": "LLM013",
+      "line_start": 336,
+      "line_end": 336,
+      "reason": "Evidence quote mismatch for R13_S8-LLM013 at lines 336-336"
+    }
+  ],
+  "line_number_map_path": "data\\extracted\\core_v1\\R13\\llm_v2\\segments\\S8\\line_number_map.json",
+  "schema_valid": true,
+  "all_quotes_verified": true
+}

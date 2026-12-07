@@ -1,0 +1,120 @@
+{
+  "paper_id": "R5",
+  "created_at_utc": "2026-08-14T13:00:13.814877+00:00",
+  "endpoint": "https://<your-bailian-workspace>.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+  "model": "qwen3.7-plus",
+  "system_prompt_file": "prompts\\material_extraction_system_v2.txt",
+  "system_prompt_sha256": "d005cd9ffb930c3b87328b803f25e1cb0255999cb49e56a37fd74cc03f07108e",
+  "request_body_sha256": "a764e1ff923096e60e2a5f021092fb457857afcb980f25f273c5eaa10d835337",
+  "source_sha256": "239211b6f77d7bc8359c3e45681d107f7a4442627f5ddba951756552f080fbaf",
+  "api_key_logged": false,
+  "status": "done",
+  "duration_seconds": 179.786,
+  "replay_error": "Evidence quote mismatch for R5-LLM009 at lines 91-91",
+  "record_count": 17,
+  "rejected_record_count": 14,
+  "rejected_records": [
+    {
+      "model_record_index": 9,
+      "model_record_id": "LLM009",
+      "line_start": 91,
+      "line_end": 91,
+      "reason": "Evidence quote mismatch for R5-LLM009 at lines 91-91"
+    },
+    {
+      "model_record_index": 10,
+      "model_record_id": "LLM010",
+      "line_start": 104,
+      "line_end": 104,
+      "reason": "Evidence quote mismatch for R5-LLM010 at lines 104-104"
+    },
+    {
+      "model_record_index": 11,
+      "model_record_id": "LLM011",
+      "line_start": 104,
+      "line_end": 104,
+      "reason": "Evidence quote mismatch for R5-LLM011 at lines 104-104"
+    },
+    {
+      "model_record_index": 13,
+      "model_record_id": "LLM013",
+      "line_start": 104,
+      "line_end": 104,
+      "reason": "Evidence quote mismatch for R5-LLM013 at lines 104-104"
+    },
+    {
+      "model_record_index": 17,
+      "model_record_id": "LLM017",
+      "line_start": 108,
+      "line_end": 108,
+      "reason": "Evidence quote mismatch for R5-LLM017 at lines 108-108"
+    },
+    {
+      "model_record_index": 18,
+      "model_record_id": "LLM018",
+      "line_start": 108,
+      "line_end": 108,
+      "reason": "Evidence quote mismatch for R5-LLM018 at lines 108-108"
+    },
+    {
+      "model_record_index": 19,
+      "model_record_id": "LLM019",
+      "line_start": 110,
+      "line_end": 110,
+      "reason": "Evidence quote mismatch for R5-LLM019 at lines 110-110"
+    },
+    {
+      "model_record_index": 20,
+      "model_record_id": "LLM020",
+      "line_start": 110,
+      "line_end": 110,
+      "reason": "Evidence quote mismatch for R5-LLM020 at lines 110-110"
+    },
+    {
+      "model_record_index": 21,
+      "model_record_id": "LLM021",
+      "line_start": 110,
+      "line_end": 110,
+      "reason": "Evidence quote mismatch for R5-LLM021 at lines 110-110"
+    },
+    {
+      "model_record_index": 22,
+      "model_record_id": "LLM022",
+      "line_start": 110,
+      "line_end": 110,
+      "reason": "Evidence quote mismatch for R5-LLM022 at lines 110-110"
+    },
+    {
+      "model_record_index": 23,
+      "model_record_id": "LLM023",
+      "line_start": 110,
+      "line_end": 110,
+      "reason": "Evidence quote mismatch for R5-LLM023 at lines 110-110"
+    },
+    {
+      "model_record_index": 24,
+      "model_record_id": "LLM024",
+      "line_start": 126,
+      "line_end": 126,
+      "reason": "Evidence quote mismatch for R5-LLM024 at lines 126-126"
+    },
+    {
+      "model_record_index": 25,
+      "model_record_id": "LLM025",
+      "line_start": 126,
+      "line_end": 126,
+      "reason": "Evidence quote mismatch for R5-LLM025 at lines 126-126"
+    },
+    {
+      "model_record_index": 26,
+      "model_record_id": "LLM026",
+      "line_start": 57,
+      "line_end": 57,
+      "reason": "Evidence quote mismatch for R5-LLM026 at lines 57-57"
+    }
+  ],
+  "schema_valid": true,
+  "all_quotes_verified": true,
+  "replayed_at_utc": "2026-08-14T13:08:23.339834+00:00",
+  "replay_reason": "LaTex-aware quote validator added; no API request was made"
+}

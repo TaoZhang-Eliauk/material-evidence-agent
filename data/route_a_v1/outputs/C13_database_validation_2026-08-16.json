@@ -1,0 +1,71 @@
+{
+  "candidate_id": "C13",
+  "records_screened": 6,
+  "eligible_same_system_records": 0,
+  "minimum_required_for_boundary_search": 3,
+  "boundary_search_started": false,
+  "decision": "Negative validation: do not estimate a pressure-loading-cutoff boundary; the screened database lacks three fully comparable records.",
+  "record_screen": [
+    {
+      "record_id": "C13-S01",
+      "eligible": false,
+      "missing_or_mismatched_fields": [
+        "exact_target_system",
+        "cathode_loading"
+      ],
+      "source_doi": "10.1002/aenm.202203861"
+    },
+    {
+      "record_id": "C13-S02",
+      "eligible": false,
+      "missing_or_mismatched_fields": [
+        "exact_target_system",
+        "cathode_loading"
+      ],
+      "source_doi": "10.1038/s41467-025-63959-1"
+    },
+    {
+      "record_id": "C13-S03",
+      "eligible": false,
+      "missing_or_mismatched_fields": [
+        "exact_target_system",
+        "chemical_interphase_indicator"
+      ],
+      "source_doi": "10.1038/s41467-025-64358-2"
+    },
+    {
+      "record_id": "C13-S04",
+      "eligible": false,
+      "missing_or_mismatched_fields": [
+        "exact_target_system",
+        "cycling_stack_pressure",
+        "upper_cutoff_voltage",
+        "chemical_interphase_indicator",
+        "pore_or_contact_indicator"
+      ],
+      "source_doi": "10.1021/acsaem.3c01894"
+    },
+    {
+      "record_id": "C13-S05",
+      "eligible": false,
+      "missing_or_mismatched_fields": [
+        "exact_target_system",
+        "cathode_loading",
+        "cycling_stack_pressure",
+        "upper_cutoff_voltage",
+        "pore_or_contact_indicator"
+      ],
+      "source_doi": "10.1021/acsami.4c19857"
+    },
+    {
+      "record_id": "C13-S06",
+      "eligible": false,
+      "missing_or_mismatched_fields": [
+        "exact_target_system",
+        "upper_cutoff_voltage",
+        "chemical_interphase_indicator"
+      ],
+      "source_doi": "10.1021/acsami.1c07952"
+    }
+  ]
+}

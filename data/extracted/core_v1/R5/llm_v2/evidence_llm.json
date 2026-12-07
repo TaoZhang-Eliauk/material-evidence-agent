@@ -1,0 +1,630 @@
+{
+  "document": {
+    "title": "Effect of Processing on Structure and Ionic Conductivity of Chlorine-Rich Lithium Argyrodites",
+    "doi": "10.1002/aesr.202200197",
+    "sciverse_unique_id": "",
+    "source_file": "data\\parsed\\mineru\\core_v1\\R5\\paper_full.md",
+    "source_sha256": "8614c3f2795760cd265a44457a661726f3d07cc22df357a7ad00314ba052b089"
+  },
+  "extraction": {
+    "extractor": "LLM structured extraction: qwen3.7-plus",
+    "created_at_utc": "2026-08-14T13:08:23.332523+00:00",
+    "scope": "Title through conclusions; references and administrative sections excluded",
+    "limitations": [
+      "Saved model output replayed after LaTeX-aware quote validation",
+      "MinerU chunk page ranges are recorded; exact per-record PDF page mapping remains approximate",
+      "No material-expert review has been completed",
+      "14 model records were rejected by evidence validation"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "R5-LLM001",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "synthesis_method",
+      "object": {
+        "text": "high-energy ball milling followed by annealing",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "high-energy ball milling",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "One is high-energy ball milling followed by annealing (denoted as BA samples)",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R5\\paper_full.md",
+        "line_start": 61,
+        "line_end": 61,
+        "section": "2. Results and Discussion",
+        "source_page_range": "1-9"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R5-LLM002",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "synthesis_method",
+      "object": {
+        "text": "fast dry mixing followed by annealing",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "fast dry mixing",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "another is fast dry mixing followed by annealing (denoted as DA samples)",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R5\\paper_full.md",
+        "line_start": 61,
+        "line_end": 61,
+        "section": "2. Results and Discussion",
+        "source_page_range": "1-9"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R5-LLM003",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "impurity_phase",
+      "object": {
+        "text": "small amount of Li2S and LiCl impurities also exist",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "ball-milling without annealing",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "As for the ball-milling sample without annealing, apart from the main peaks indexed to the Li5.5PS4.5Cl1.5 phase, small amount of Li2S and LiCl impurities also exist.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R5\\paper_full.md",
+        "line_start": 63,
+        "line_end": 63,
+        "section": "2. Results and Discussion",
+        "source_page_range": "1-9"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R5-LLM004",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "phase_evolution",
+      "object": {
+        "text": "a new Li15P4S16Cl3 impurity phase appears",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 623.15,
+        "method": "annealing",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "duration: 3 h"
+        ]
+      },
+      "evidence": {
+        "quote": "After annealing at 350 °C for 3 h... a new Li15P4S16Cl3 impurity phase appears.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R5\\paper_full.md",
+        "line_start": 63,
+        "line_end": 63,
+        "section": "2. Results and Discussion",
+        "source_page_range": "1-9"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R5-LLM005",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "phase_purity",
+      "object": {
+        "text": "a pure Li5.5PS4.5Cl1.5 is obtained",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 723.15,
+        "method": "annealing",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "duration: 3 h"
+        ]
+      },
+      "evidence": {
+        "quote": "When the annealing temperature increases to 450 °C, , the LiCl and Li15P4S16Cl3 impurities disappear and a pure Li5.5PS4.5Cl1.5 is obtained.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R5\\paper_full.md",
+        "line_start": 63,
+        "line_end": 63,
+        "section": "2. Results and Discussion",
+        "source_page_range": "1-9"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R5-LLM006",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "phase_formation_mechanism",
+      "object": {
+        "text": "it is possible that one phase is chloride-enriched lithium argyrodite and the other is chloride deficient",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 773.15,
+        "method": "annealing",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Further increasing the annealing temperature to 500 °C, , the LiCl impurity reappears and Li5.5PS4.5Cl1.5 with two different lithium argyrodite phases form. ... Thus, it is possible that one phase is chloride-enriched lithium argyrodite and the other is chloride deficient.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R5\\paper_full.md",
+        "line_start": 63,
+        "line_end": 63,
+        "section": "2. Results and Discussion",
+        "source_page_range": "1-9"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R5-LLM007",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "optimal_annealing_temperature",
+      "object": {
+        "text": "450 °C is the optimal annealing temperature for obtaining pure Li5.5PS4.5Cl1.5 phase",
+        "value": 723.15,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "°C",
+        "unit_normalized": "K"
+      },
+      "conditions": {
+        "temperature_K": 723.15,
+        "method": "annealing",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Thus, 450 °C is the optimal annealing temperature for obtaining pure Li5.5PS4.5Cl1.5 phase for both the BA-Li5.5PS4.5Cl1.5 and DA-Li5.5PS4.5Cl1.5 samples.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R5\\paper_full.md",
+        "line_start": 68,
+        "line_end": 68,
+        "section": "2. Results and Discussion",
+        "source_page_range": "1-9"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R5-LLM008",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.3PS4.3Cl1.7",
+        "material_formula_normalized": "Li5.3PS4.3Cl1.7",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "optimal_annealing_temperature",
+      "object": {
+        "text": "430 °C is the optimal annealing temperature for obtaining Li5.3PS4.3Cl1.7 phase",
+        "value": 703.15,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "°C",
+        "unit_normalized": "K"
+      },
+      "conditions": {
+        "temperature_K": 703.15,
+        "method": "annealing",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Therefore, 430 °C is the optimal annealing temperature for obtaining Li5.3PS4.3Cl1.7 phase for both the BA-Li5.3PS4.3Cl1.7 and DA-Li5.3PS4.3Cl1.7 samples.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R5\\paper_full.md",
+        "line_start": 91,
+        "line_end": 91,
+        "section": "2. Results and Discussion",
+        "source_page_range": "1-9"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R5-LLM012",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "conductivity_mechanism",
+      "object": {
+        "text": "the increase of ionic conductivity is due to the decrease of the Li15P4S16Cl3 , LiCl, and Li2S impurities",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "annealing",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "range: 350 to 450 °C"
+        ]
+      },
+      "evidence": {
+        "quote": "From 350 to 450 °C, , the increase of ionic conductivity is due to the decrease of the Li15P4S16Cl3 , LiCl, and Li2S impurities.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R5\\paper_full.md",
+        "line_start": 104,
+        "line_end": 104,
+        "section": "2. Results and Discussion",
+        "source_page_range": "1-9"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R5-LLM014",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "activation_energy",
+      "object": {
+        "text": "0.393 eV",
+        "value": 0.393,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "ball-milling without annealing",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "As for the ball-milled Li5.5PS4.5Cl1.5 sample without annealing, the activation energy is about 0.393 eV.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R5\\paper_full.md",
+        "line_start": 106,
+        "line_end": 106,
+        "section": "2. Results and Discussion",
+        "source_page_range": "1-9"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R5-LLM015",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "activation_energy",
+      "object": {
+        "text": "0.318 eV",
+        "value": 0.318,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": 723.15,
+        "method": "annealing",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "As temperature increases, the activation energy continues to decrease and reaches minimum of 0.318 eV at 450 °C .",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R5\\paper_full.md",
+        "line_start": 106,
+        "line_end": 106,
+        "section": "2. Results and Discussion",
+        "source_page_range": "1-9"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R5-LLM016",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "activation_energy",
+      "object": {
+        "text": "0.32 eV",
+        "value": 0.32,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": 723.15,
+        "method": "annealing",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "sample: DA"
+        ]
+      },
+      "evidence": {
+        "quote": "The DA-Li5.5PS4.5Cl1.5 electrolyte annealing at 450 ~ °C also shows lowest activation energy of 0.32 eV.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R5\\paper_full.md",
+        "line_start": 106,
+        "line_end": 106,
+        "section": "2. Results and Discussion",
+        "source_page_range": "1-9"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R5-LLM027",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "bulk_resistance_change",
+      "object": {
+        "text": "decreases slightly from 20 to 16.6 Ω",
+        "value": 16.6,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "Ω",
+        "unit_normalized": "Ohm"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "in situ impedance",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "cycles: 80"
+        ]
+      },
+      "evidence": {
+        "quote": "After 80 cycles, the value of R b decreases slightly from 20 to 16.6 Ω,",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R5\\paper_full.md",
+        "line_start": 151,
+        "line_end": 151,
+        "section": "2. Results and Discussion",
+        "source_page_range": "1-9"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R5-LLM028",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "resistance_change_mechanism",
+      "object": {
+        "text": "which is attributed to the densification of Li5.5PS4.5Cl1.5 during cycling",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "cycling",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "After 80 cycles, the value of R b decreases slightly from 20 to 16.6 Ω, which is attributed to the densification of Li5.5PS4.5Cl1.5 during cycling.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R5\\paper_full.md",
+        "line_start": 151,
+        "line_end": 151,
+        "section": "2. Results and Discussion",
+        "source_page_range": "1-9"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R5-LLM029",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "interfacial_resistance_change",
+      "object": {
+        "text": "increases a lot from 87.6 to 131.4 Ω",
+        "value": 131.4,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "Ω",
+        "unit_normalized": "Ohm"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "in situ impedance",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "interface: NCM/SE",
+          "cycles: 80"
+        ]
+      },
+      "evidence": {
+        "quote": "the value of R NCM/SE increases a lot from 87.6 to 131.4 Ω,",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R5\\paper_full.md",
+        "line_start": 151,
+        "line_end": 151,
+        "section": "2. Results and Discussion",
+        "source_page_range": "1-9"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R5-LLM030",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "synthesis_condition",
+      "object": {
+        "text": "ball milled ... at 520 rpm for 48 cycles of each 20 min milling and 10 min break",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "rpm",
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "ball milling",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "For the BA-Li5.5PS4.5Cl1.5 SEs, the precursor was ball milled using a planetary ball milling apparatus (Fritsch Pulverisette 7 Premium) at 520 rpm for 48 cycles of each 20 min milling and 10 min break.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R5\\paper_full.md",
+        "line_start": 161,
+        "line_end": 161,
+        "section": "4. Experimental Section",
+        "source_page_range": "1-9"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R5-LLM031",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.5PS4.5Cl1.5",
+        "material_formula_normalized": "Li5.5PS4.5Cl1.5",
+        "material_state": "solid electrolyte"
+      },
+      "predicate": "synthesis_condition",
+      "object": {
+        "text": "mixed using a pulverizer with a rotation speed of 18 000 rpm for 3 min",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "rpm",
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "fast dry mixing",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "For the DA-Li5.5PS4.5Cl1.5 and DA-Li5.3PS4.3Cl1.7 SEs, the precursor was mixed using a pulverizer with a rotation speed of 18 000 rpm for 3 min,",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R5\\paper_full.md",
+        "line_start": 163,
+        "line_end": 163,
+        "section": "4. Experimental Section",
+        "source_page_range": "1-9"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    }
+  ]
+}

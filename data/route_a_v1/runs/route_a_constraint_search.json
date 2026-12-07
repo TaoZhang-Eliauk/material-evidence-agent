@@ -1,0 +1,288 @@
+{
+  "created_at_utc": "2026-12-07T04:10:18.177187+00:00",
+  "catalog": "data/route_a_v1/candidate_catalog.json",
+  "candidate_seed_mode": "deterministic evidence-screening templates",
+  "llm_seed_call_executed": false,
+  "llm_seed_call_reason": "This deterministic gate does not call an LLM; candidates come from the curated catalog.",
+  "evaluations": [
+    {
+      "candidate_id": "C1",
+      "relation": "4c chloride occupancy has a non-monotonic conditional association with ionic conductivity in Li6PS5Cl.",
+      "evidence_count": 5,
+      "direct_precedent": true,
+      "searchable": false,
+      "status": "rejected",
+      "reasons": [
+        "direct precedent already identified",
+        "not eligible to enter optimization as a novel relation"
+      ],
+      "required_variables": [
+        "4c_Cl_occupancy",
+        "ionic_conductivity",
+        "temperature_K",
+        "sample_state"
+      ],
+      "evidence_ids": [
+        "R7-LLM006",
+        "R7-LLM010",
+        "R9_S3A-LLM017",
+        "R9_S3A-LLM018",
+        "R9_S3A-LLM019"
+      ]
+    },
+    {
+      "candidate_id": "C2",
+      "relation": "Annealing temperature, duration, and heating rate jointly determine Li6PS5Cl ionic conductivity.",
+      "evidence_count": 5,
+      "direct_precedent": true,
+      "searchable": false,
+      "status": "rejected",
+      "reasons": [
+        "direct precedent already identified",
+        "not eligible to enter optimization as a novel relation"
+      ],
+      "required_variables": [
+        "annealing_temperature_C",
+        "annealing_duration_h",
+        "heating_rate",
+        "ionic_conductivity"
+      ],
+      "evidence_ids": [
+        "R5-LLM007",
+        "R5-LLM008",
+        "R5-LLM012",
+        "R7-LLM001",
+        "R7-LLM002"
+      ]
+    },
+    {
+      "candidate_id": "C3",
+      "relation": "Pressing pressure improves apparent Li6PS5Cl conductivity primarily through grain-boundary contact.",
+      "evidence_count": 3,
+      "direct_precedent": true,
+      "searchable": false,
+      "status": "rejected",
+      "reasons": [
+        "direct precedent already identified",
+        "not eligible to enter optimization as a novel relation"
+      ],
+      "required_variables": [
+        "pressing_pressure_MPa",
+        "relative_density",
+        "grain_boundary_resistance",
+        "ionic_conductivity"
+      ],
+      "evidence_ids": [
+        "R5-LLM027",
+        "R5-LLM028",
+        "R5-LLM029"
+      ]
+    },
+    {
+      "candidate_id": "C4",
+      "relation": "Dry-room dew point and exposure time condition the conductivity retention of Li6PS5Cl.",
+      "evidence_count": 5,
+      "direct_precedent": true,
+      "searchable": false,
+      "status": "rejected",
+      "reasons": [
+        "direct precedent already identified",
+        "not eligible to enter optimization as a novel relation"
+      ],
+      "required_variables": [
+        "dew_point_C",
+        "exposure_time_h",
+        "ionic_conductivity_retention",
+        "surface_oxygen_species"
+      ],
+      "evidence_ids": [
+        "E3-LLM005",
+        "E3-LLM006",
+        "E3-LLM007",
+        "E3-LLM008",
+        "E3-LLM028"
+      ]
+    },
+    {
+      "candidate_id": "C5",
+      "relation": "For Li5.5PS4.5Cl1.5 disorder variants, the Arrhenius prefactor is a stronger discriminator of room-temperature dc conductivity than activation energy.",
+      "evidence_count": 5,
+      "direct_precedent": true,
+      "searchable": false,
+      "status": "rejected",
+      "reasons": [
+        "direct precedent already identified",
+        "not eligible to enter optimization as a novel relation"
+      ],
+      "required_variables": [
+        "disorder_state",
+        "activation_energy_eV",
+        "log_prefactor",
+        "dc_conductivity"
+      ],
+      "evidence_ids": [
+        "R14_S2-LLM002",
+        "R14_S2-LLM003",
+        "R14_S2-LLM004",
+        "R14_S2-LLM005",
+        "R14_S2-LLM011"
+      ]
+    },
+    {
+      "candidate_id": "C6",
+      "relation": "For Li5.5PS4.5Cl1.5, annealing-induced phase purification and processing-induced disorder/coherence changes compete to determine ionic conductivity.",
+      "evidence_count": 7,
+      "direct_precedent": true,
+      "searchable": false,
+      "status": "rejected",
+      "reasons": [
+        "direct precedent already identified",
+        "not eligible to enter optimization as a novel relation"
+      ],
+      "required_variables": [
+        "annealing_history",
+        "phase_purity",
+        "structural_coherence",
+        "local_disorder",
+        "log_prefactor",
+        "ionic_conductivity"
+      ],
+      "evidence_ids": [
+        "R5-LLM003",
+        "R5-LLM005",
+        "R5-LLM012",
+        "R5-LLM014",
+        "R5-LLM015",
+        "R14_S2-LLM011",
+        "R14_S2-LLM023"
+      ]
+    },
+    {
+      "candidate_id": "C7",
+      "relation": "Across Li-argyrodites, the EIS--NMR length-scale discrepancy can be jointly predicted by Haven ratio, Arrhenius prefactor, and disorder type.",
+      "evidence_count": 7,
+      "direct_precedent": true,
+      "searchable": false,
+      "status": "rejected",
+      "reasons": [
+        "direct precedent already identified",
+        "not eligible to enter optimization as a novel relation"
+      ],
+      "required_variables": [
+        "Haven_ratio",
+        "Arrhenius_prefactor",
+        "disorder_type",
+        "EIS_activation_energy",
+        "NMR_activation_energy"
+      ],
+      "evidence_ids": [
+        "R13_S4-LLM017",
+        "R13_S6-LLM014",
+        "R14_S2-LLM011",
+        "R14_S2-LLM012",
+        "R14_S2-LLM013",
+        "R14_S2-LLM015",
+        "R14_S2-LLM016"
+      ]
+    },
+    {
+      "candidate_id": "C12",
+      "relation": "For NMC|Li-argyrodite composite cathodes, the combination of stack pressure, cathode loading, and upper cut-off voltage conditions whether capacity fade is dominated by chemical interphase growth or mechanical contact loss.",
+      "evidence_count": 7,
+      "direct_precedent": true,
+      "searchable": false,
+      "status": "rejected",
+      "reasons": [
+        "direct precedent already identified",
+        "not eligible to enter optimization as a novel relation"
+      ],
+      "required_variables": [
+        "NMC_composition",
+        "LPSCl_composition",
+        "cathode_loading_mg_cm2",
+        "stack_pressure_MPa",
+        "upper_cutoff_voltage_V",
+        "temperature_C",
+        "SOC_at_EIS",
+        "cycle_number",
+        "interfacial_impedance",
+        "chemical_interphase_signal",
+        "crack_or_contact_signal",
+        "capacity_retention"
+      ],
+      "evidence_ids": [
+        "EXT-C12-2023-AEM-contact-loss",
+        "EXT-C12-2023-AEM-intertwined-chemical-mechanical",
+        "EXT-C12-2023-JES-mechanical-model",
+        "EXT-C12-2023-ESM-interface-vs-mechanics",
+        "EXT-C12-2025-CRPS-cutoff-voltage",
+        "EXT-C12-2026-AEL-chemical-imaging",
+        "EXT-C12-2026-AEM-moisture-cathode"
+      ]
+    },
+    {
+      "candidate_id": "C13",
+      "relation": "For uncoated single-crystal NMC622|Li6PS5Cl composite cathodes, a boundary in cathode loading, stack pressure, and upper cut-off voltage may determine whether capacity fade is dominated by chemical interphase growth or pore/contact loss.",
+      "evidence_count": 4,
+      "direct_precedent": false,
+      "searchable": false,
+      "status": "rejected",
+      "reasons": [
+        "not eligible to enter optimization as a novel relation"
+      ],
+      "required_variables": [
+        "single_crystal_NMC622",
+        "uncoated_cathode",
+        "Li6PS5Cl",
+        "cathode_loading_mg_cm2",
+        "stack_pressure_MPa",
+        "upper_cutoff_voltage_V",
+        "temperature_C",
+        "SOC_at_EIS",
+        "cycle_number",
+        "chemical_interphase_signal",
+        "pore_or_contact_signal",
+        "capacity_retention"
+      ],
+      "evidence_ids": [
+        "EXT-C13-2023-AEM-2203861",
+        "EXT-C13-2025-NatComm-63959-1",
+        "EXT-C13-2025-PMC12537972",
+        "EXT-C13-2023-ACSAEM-3c01894"
+      ]
+    },
+    {
+      "candidate_id": "C14",
+      "relation": "Under a fixed high-SOC calendar-aging protocol, NMC811 crystal morphology (single-crystal versus polycrystalline) may modify catholyte-dependent aging outcomes and their ranking, including LPSCl versus LIC-LPSCl.",
+      "evidence_count": 3,
+      "direct_precedent": false,
+      "searchable": true,
+      "status": "eligible_for_external_search",
+      "reasons": [],
+      "required_variables": [
+        "NMC811_morphology",
+        "LiNbO3_coating_specification",
+        "catholyte_type",
+        "high_SOC_hold_voltage",
+        "hold_time_h",
+        "temperature_C",
+        "stack_pressure_MPa",
+        "cathode_loading",
+        "leakage_current",
+        "CEI_impedance_growth",
+        "sulfur_phosphorus_interphase_signal",
+        "crack_or_contact_loss",
+        "capacity_retention"
+      ],
+      "evidence_ids": [
+        "EXT-C14-2025-MH-D4MH01211A",
+        "EXT-C14-2026-ESM-105009",
+        "EXT-C14-2025-MH-SI-S8"
+      ]
+    }
+  ],
+  "eligible_candidate_ids": [
+    "C14"
+  ],
+  "result_boundary": "Passing this gate only means no direct precedent was found and the candidate may enter external search or validation; it is not a confirmed discovery."
+}

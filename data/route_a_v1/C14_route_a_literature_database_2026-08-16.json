@@ -1,0 +1,51 @@
+{
+  "candidate_id": "C14",
+  "target_protocol": {
+    "cathode": "LiNbO3-coated NMC811, PC811 or SC811",
+    "catholytes": ["LPSCl", "LIC-LPSCl"],
+    "hold": "3.678 V vs Li_xIn for 180 h at room temperature",
+    "required_outputs": ["capacity_retention", "leakage_current", "CEI_chemistry", "contact_or_crack_metric"]
+  },
+  "literature_records": [
+    {
+      "record_id": "C14-L01",
+      "source_doi": "10.1039/D4MH01211A",
+      "morphology": "PC811",
+      "catholyte": "LPSCl",
+      "same_hold_protocol": true,
+      "all_required_outputs": true,
+      "capacity_retention_pct": 73.1,
+      "notes": "PC designation follows the article supplementary comparison, which calls SC811 a substitution for original PC811."
+    },
+    {
+      "record_id": "C14-L02",
+      "source_doi": "10.1039/D4MH01211A",
+      "morphology": "PC811",
+      "catholyte": "LIC-LPSCl",
+      "same_hold_protocol": true,
+      "all_required_outputs": true,
+      "capacity_retention_pct": 25.8,
+      "notes": "Same article and hold protocol as C14-L01."
+    },
+    {
+      "record_id": "C14-L03",
+      "source_doi": "10.1016/j.ensm.2026.105009",
+      "morphology": "SC811",
+      "catholyte": "LPSCl",
+      "same_hold_protocol": false,
+      "all_required_outputs": true,
+      "capacity_retention_pct": null,
+      "notes": "Calendar-aging and CEI evidence exist, but the published cell architecture/conditions differ from the target protocol."
+    },
+    {
+      "record_id": "C14-L04",
+      "source_doi": null,
+      "morphology": "SC811",
+      "catholyte": "LIC-LPSCl",
+      "same_hold_protocol": false,
+      "all_required_outputs": false,
+      "capacity_retention_pct": null,
+      "notes": "No matching high-SOC calendar-aging record was located in the bounded direct search."
+    }
+  ]
+}

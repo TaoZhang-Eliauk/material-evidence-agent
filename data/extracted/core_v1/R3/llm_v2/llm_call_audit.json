@@ -1,0 +1,21 @@
+{
+  "paper_id": "R3",
+  "created_at_utc": "2026-08-14T12:58:26.236256+00:00",
+  "endpoint": "https://<your-bailian-workspace>.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+  "model": "qwen3.7-plus",
+  "system_prompt_file": "prompts\\material_extraction_system_v2.txt",
+  "system_prompt_sha256": "d005cd9ffb930c3b87328b803f25e1cb0255999cb49e56a37fd74cc03f07108e",
+  "request_body_sha256": "3141276d16a6f937fd9d020738bfe25cc77e302d4b49d0186e841b5a1e00e33e",
+  "source_sha256": "c99b4010b31bde720cd2491efb2f72aab2378ed956dc42d3ad7727fcd12c62c7",
+  "api_key_logged": false,
+  "status": "done",
+  "duration_seconds": 107.533,
+  "replay_error": "Evidence quote mismatch for R3-LLM002 at lines 31-31",
+  "record_count": 20,
+  "schema_valid": true,
+  "all_quotes_verified": true,
+  "replayed_at_utc": "2026-08-14T13:08:23.278804+00:00",
+  "replay_reason": "LaTex-aware quote validator added; no API request was made",
+  "rejected_record_count": 0,
+  "rejected_records": []
+}

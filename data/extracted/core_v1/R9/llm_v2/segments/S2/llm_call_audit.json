@@ -1,0 +1,14 @@
+{
+  "paper_id": "R9_S2",
+  "created_at_utc": "2026-08-14T13:31:46.553797+00:00",
+  "endpoint": "https://<your-bailian-workspace>.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+  "model": "qwen3.7-plus",
+  "system_prompt_file": "prompts\\material_extraction_system_v2.txt",
+  "system_prompt_sha256": "d005cd9ffb930c3b87328b803f25e1cb0255999cb49e56a37fd74cc03f07108e",
+  "request_body_sha256": "e810e19cd189d70ca438cb972ad7fbaa298e0ce5476baaa30284135e2e67a974",
+  "source_sha256": "4b5a0be9466ec404ddd6487d2ed96b2d771bb0fecc60d27abe88b4cd45c9693a",
+  "api_key_logged": false,
+  "status": "failed",
+  "duration_seconds": 204.613,
+  "error": "Unterminated string starting at: line 1130 column 20 (char 36313)"
+}

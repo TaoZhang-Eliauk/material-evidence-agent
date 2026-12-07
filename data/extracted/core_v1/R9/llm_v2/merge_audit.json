@@ -1,0 +1,53 @@
+{
+  "paper_id": "R9",
+  "created_at_utc": "2026-08-15T13:35:15.381200+00:00",
+  "segments": [
+    {
+      "segment": "S1A",
+      "status": "done",
+      "record_count": 17,
+      "rejected_record_count": 0,
+      "audit_path": "data\\extracted\\core_v1\\R9\\llm_v2\\segments\\S1A\\llm_call_audit.json"
+    },
+    {
+      "segment": "S1B",
+      "status": "done",
+      "record_count": 16,
+      "rejected_record_count": 1,
+      "audit_path": "data\\extracted\\core_v1\\R9\\llm_v2\\segments\\S1B\\llm_call_audit.json"
+    },
+    {
+      "segment": "S2A",
+      "status": "done",
+      "record_count": 14,
+      "rejected_record_count": 4,
+      "audit_path": "data\\extracted\\core_v1\\R9\\llm_v2\\segments\\S2A\\llm_call_audit.json"
+    },
+    {
+      "segment": "S2B_local",
+      "status": "done",
+      "record_count": 19,
+      "rejected_record_count": 0,
+      "audit_path": "data\\extracted\\core_v1\\R9\\llm_v2\\segments\\S2B_local\\llm_call_audit.json"
+    },
+    {
+      "segment": "S3A",
+      "status": "done",
+      "record_count": 23,
+      "rejected_record_count": 0,
+      "audit_path": "data\\extracted\\core_v1\\R9\\llm_v2\\segments\\S3A\\llm_call_audit.json"
+    },
+    {
+      "segment": "S3B",
+      "status": "done",
+      "record_count": 13,
+      "rejected_record_count": 0,
+      "audit_path": "data\\extracted\\core_v1\\R9\\llm_v2\\segments\\S3B\\llm_call_audit.json"
+    }
+  ],
+  "records_before_deduplication": 102,
+  "records_after_deduplication": 102,
+  "rejected_record_count": 5,
+  "schema_valid": true,
+  "output_path": "data\\extracted\\core_v1\\R9\\llm_v2\\evidence_llm.json"
+}

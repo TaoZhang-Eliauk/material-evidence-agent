@@ -1,0 +1,16 @@
+[
+  {
+    "paper_id": "E4",
+    "created_at_utc": "2026-08-15T15:04:55.621475+00:00",
+    "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+    "model": "qwen3.7-plus",
+    "system_prompt_file": "prompts\\material_extraction_system_v2.txt",
+    "system_prompt_sha256": "d005cd9ffb930c3b87328b803f25e1cb0255999cb49e56a37fd74cc03f07108e",
+    "request_body_sha256": "8fc7649013030c88ddf7a9989c11dcee3d787c6a124d6778befede5adad9d45e",
+    "source_sha256": "bb83894046bd8ed9e9a6837a712ecf4b185e2cda429f945260c83d0b24fa0863",
+    "api_key_logged": false,
+    "status": "failed",
+    "duration_seconds": 138.633,
+    "error": "50.0 is greater than the maximum of 1\n\nFailed validating 'maximum' in schema['properties']['records']['items']['properties']['conditions']['properties']['anion_disorder_fraction']:\n    {'type': ['number', 'null'], 'minimum': 0, 'maximum': 1}\n\nOn instance['records'][14]['conditions']['anion_disorder_fraction']:\n    50.0"
+  }
+]

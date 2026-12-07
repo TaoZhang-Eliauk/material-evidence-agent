@@ -1,0 +1,14 @@
+{
+  "paper_id": "R9_S2B",
+  "created_at_utc": "2026-08-15T12:54:36.006245+00:00",
+  "endpoint": "https://<your-bailian-workspace>.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+  "model": "qwen3.7-plus",
+  "system_prompt_file": "prompts\\material_extraction_system_v2.txt",
+  "system_prompt_sha256": "d005cd9ffb930c3b87328b803f25e1cb0255999cb49e56a37fd74cc03f07108e",
+  "request_body_sha256": "c15b6b1266cf66c206f205b59f9ea302f723f433f605a729623630eae6eb7625",
+  "source_sha256": "a6e18043fe4f603f8cbab5b871a1a7bf048655e6942ddbd2f918144c58cfd1cd",
+  "api_key_logged": false,
+  "status": "failed",
+  "duration_seconds": 97.4,
+  "error": "No model records passed evidence validation"
+}

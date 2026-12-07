@@ -1,0 +1,701 @@
+{
+  "document": {
+    "title": "Li-Rich and Halide-Deficient Argyrodite Fast Ion Conductors",
+    "doi": "10.1021/acs.chemmater.2c02343",
+    "sciverse_unique_id": "",
+    "source_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+    "source_sha256": "6c859150833d281c4cc4e7b3c6992a3fd75d4c63564d4eb51df40b2103e9b327"
+  },
+  "extraction": {
+    "extractor": "LLM structured extraction: qwen3.7-plus",
+    "created_at_utc": "2026-08-15T13:04:37.648447+00:00",
+    "scope": "Title through conclusions; references and administrative sections excluded",
+    "limitations": [
+      "Model output accepted only after JSON Schema and exact-quote validation",
+      "MinerU chunk page ranges are recorded; exact per-record PDF page mapping remains approximate",
+      "No material-expert review has been completed",
+      "0 model records were rejected by evidence validation"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "R9_S2B_local-LLM001",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.75PS5.75Cl0.25",
+        "material_formula_normalized": "Li6.75PS5.75Cl0.25",
+        "material_state": "solid"
+      },
+      "predicate": "characterized_by",
+      "object": {
+        "text": "high resolution PND Rietveld refinements",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "PND",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Figure 3a-c shows representative Rietveld refinements against the PND patterns of $\\mathrm { L i …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 101,
+        "line_end": 101,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM002",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.75PS5.75Br0.25",
+        "material_formula_normalized": "Li6.75PS5.75Br0.25",
+        "material_state": "solid"
+      },
+      "predicate": "characterized_by",
+      "object": {
+        "text": "high resolution PND Rietveld refinements",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "PND",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Figure 3a-c shows representative Rietveld refinements against the PND patterns of ... Li6.75PS5.75Br0.25",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 101,
+        "line_end": 101,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM003",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "characterized_by",
+      "object": {
+        "text": "high resolution PND Rietveld refinements",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "PND",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Figure 3a-c shows representative Rietveld refinements against the PND patterns of ... $\\mathrm { L …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 101,
+        "line_end": 101,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM004",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "contains_impurity",
+      "object": {
+        "text": "2.26 wt% Li2S",
+        "value": 2.26,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "wt%",
+        "unit_normalized": "wt%"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "2.26 wt% Li2S in $\\mathrm { L i } _ { 6 . 4 } …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 111,
+        "line_end": 111,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM005",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+x(Cl/Br/I)1-x",
+        "material_formula_normalized": "Li6+xPS5+x(Cl/Br/I)1-x",
+        "material_state": "solid solution"
+      },
+      "predicate": "measured_property",
+      "object": {
+        "text": "lattice parameter vs refined halide content (xR) from powder neutron diffraction at 300 K",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": "powder neutron diffraction",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "(d) lattice parameter of the solid solution $\\mathrm { L i } _ { 6 …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 111,
+        "line_end": 111,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM006",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+x(Cl/Br)1-x",
+        "material_formula_normalized": "Li6+xPS5+x(Cl/Br)1-x",
+        "material_state": "solid"
+      },
+      "predicate": "structural_trend",
+      "object": {
+        "text": "Lowering the Cl- content causes the lattice parameter to increase",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Lowering the Cl- content causes the lattice parameter to increase",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 113,
+        "line_end": 113,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM007",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+x(Br/I)1-x",
+        "material_formula_normalized": "Li6+xPS5+x(Br/I)1-x",
+        "material_state": "solid"
+      },
+      "predicate": "structural_trend",
+      "object": {
+        "text": "lowering the Br-/I- content leads to a shrinkage in the lattice parameter as a result of the ionic radii difference between S2- (1.84 Å) and Cl- (1.81 Å) / Br- (1.96 Å) / I- (2.20 Å)",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "Å",
+        "unit_normalized": "Angstrom"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "Ionic radii: S2- 1.84 Å, Cl- 1.81 Å, Br- 1.96 Å, I- 2.20 Å"
+        ]
+      },
+      "evidence": {
+        "quote": "whereas lowering the Br-/I- content leads to a shrinkage in the lattice parameter as a …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 113,
+        "line_end": 115,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM008",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "crystal_structure",
+      "object": {
+        "text": "cubic space group F-43m",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "PND refinement",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "It adopts the same cubic space group F-43m as the parent argyrodite Li6PS5I.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 130,
+        "line_end": 130,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM009",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "lattice_parameter",
+      "object": {
+        "text": "10.0999(2) Å",
+        "value": 10.0999,
+        "lower": null,
+        "upper": null,
+        "uncertainty": 0.0002,
+        "unit_raw": "Å",
+        "unit_normalized": "Angstrom"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "PND refinement",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "giving rise to only a slightly smaller lattice parameter (10.0999(2) $\\mathring { \\mathrm { ~ …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 130,
+        "line_end": 130,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM010",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "lattice_parameter",
+      "object": {
+        "text": "10.14083(3) Å",
+        "value": 10.14083,
+        "lower": null,
+        "upper": null,
+        "uncertainty": 3e-05,
+        "unit_raw": "Å",
+        "unit_normalized": "Angstrom"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "vs 10.14083(3) $\\mathring { \\mathrm { ~ A ~ } } )$",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 130,
+        "line_end": 130,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM011",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "diffusion_parameter_change",
+      "object": {
+        "text": "Li-ion jump distance is therefore only 4% shorter, which is unlikely to significantly affect the prefactor",
+        "value": 4,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "%",
+        "unit_normalized": "percent"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The Li-ion jump distance ?? is therefore only 4% shorter, which is unlikely to significantly …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 130,
+        "line_end": 130,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM012",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "site_occupancy",
+      "object": {
+        "text": "no S2-/I site disorder on the 4c site (which is fully occupied by S2- as in the parent phase)",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "PND refinement",
+        "anion_disorder_fraction": 0,
+        "lithium_vacancies": null,
+        "other": [
+          "Site: 4c"
+        ]
+      },
+      "evidence": {
+        "quote": "There is no $\\mathbf { S } ^ { 2 - } / \\mathrm { …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 132,
+        "line_end": 132,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM013",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "site_occupancy",
+      "object": {
+        "text": "the 4a site is fully disordered with about 50/50 I-/S2- occupation",
+        "value": 0.5,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "fraction",
+        "unit_normalized": "fraction"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "PND refinement",
+        "anion_disorder_fraction": 0.5,
+        "lithium_vacancies": null,
+        "other": [
+          "Site: 4a",
+          "Species: I-, S2-"
+        ]
+      },
+      "evidence": {
+        "quote": "but the 4a site is fully disordered with about $5 0 / 5 0 ~ …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 132,
+        "line_end": 132,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM014",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "structural_explanation",
+      "object": {
+        "text": "The I- preferentially half-occupies 4a owing to the larger volume of this Wyckoff site (58 Å3; vs 39 Å3 for the 4c site)",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "Å3",
+        "unit_normalized": "cubic_angstrom"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "4a volume: 58 Å3",
+          "4c volume: 39 Å3"
+        ]
+      },
+      "evidence": {
+        "quote": "The I- preferentially half-occupies 4a owing to the larger volume of this Wyckoff site (58 …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 132,
+        "line_end": 132,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM015",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "mechanism_hypothesis",
+      "object": {
+        "text": "Disorder on the 4a site will lead to more homogeneous anion charge distribution... and thus may help induce long-range Li-ion migration",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Disorder on the 4a site will lead to more homogeneous anion charge distribution, and thus …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 132,
+        "line_end": 132,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM016",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "structural_hypothesis",
+      "object": {
+        "text": "the large difference in I-/S2- radius will either drive local segregation into 4a iodide-rich and sulfide rich nanodomains or it may lead to homogeneous distribution of the two anions",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "the large difference in $\\mathrm { I } ^ { } / \\mathrm { S …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 132,
+        "line_end": 132,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM017",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "diffusion_mechanism_hypothesis",
+      "object": {
+        "text": "Li ions could more easily diffuse between the 4a and 4c cages without changing the bonding environment",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "Condition: configurations where S2- occupies the 4a site"
+        ]
+      },
+      "evidence": {
+        "quote": "Thus, Li ions could more easily diffuse between the 4a and 4c cages without changing …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 132,
+        "line_end": 132,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM018",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li6.4PS5.4I0.6",
+        "material_state": "solid"
+      },
+      "predicate": "crystal_structure_sites",
+      "object": {
+        "text": "I-/S2- site disorder over 4a sites and three Li sites (Li1 (T5) and Li2 (T5a), turquoise, and Li3 (T2), dark green)",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "Rietveld refinement against neutron diffraction data",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Figure 4. (a) Crystal structure of $\\mathrm { L i } _ { 6 . …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 126,
+        "line_end": 126,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2B_local-LLM019",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li6+xPS5+xI1-x",
+        "material_state": "solid"
+      },
+      "predicate": "simulated_property",
+      "object": {
+        "text": "BVSE models of Li-ion migration barriers of Li6+xPS5+xI1-x (x = 0, 0.2, 0.4)",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "BVSE models",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "x = 0, 0.2, 0.4"
+        ]
+      },
+      "evidence": {
+        "quote": "(d) BVSE models of Li-ion migration barriers of $\\mathrm { L i } _ { …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 126,
+        "line_end": 126,
+        "section": "Structural changes and Arrhenius Prefactor 0 correlation",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "created_at_utc": "2026-08-14T13:27:26.332525+00:00",
+  "purpose": "Retry long or interrupted papers using smaller source segments",
+  "papers": [
+    {
+      "paper_id": "R9_S1",
+      "parent_paper_id": "R9",
+      "segment_index": 1,
+      "source_line_start": 5,
+      "source_line_end": 99,
+      "doi": "10.1021/acs.chemmater.2c02343",
+      "title": "Li-Rich and Halide-Deficient Argyrodite Fast Ion Conductors",
+      "markdown_path": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+      "markdown_sha256": "6c859150833d281c4cc4e7b3c6992a3fd75d4c63564d4eb51df40b2103e9b327",
+      "numbered_source_path": "data\\extracted\\core_v1\\R9\\llm_v2\\segments\\S1\\numbered_source.txt",
+      "selected_line_count": 95,
+      "source_characters": 26387
+    },
+    {
+      "paper_id": "R9_S2",
+      "parent_paper_id": "R9",
+      "segment_index": 2,
+      "source_line_start": 100,
+      "source_line_end": 161,
+      "doi": "10.1021/acs.chemmater.2c02343",
+      "title": "Li-Rich and Halide-Deficient Argyrodite Fast Ion Conductors",
+      "markdown_path": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+      "markdown_sha256": "6c859150833d281c4cc4e7b3c6992a3fd75d4c63564d4eb51df40b2103e9b327",
+      "numbered_source_path": "data\\extracted\\core_v1\\R9\\llm_v2\\segments\\S2\\numbered_source.txt",
+      "selected_line_count": 62,
+      "source_characters": 22247
+    },
+    {
+      "paper_id": "R14_S1",
+      "parent_paper_id": "R14",
+      "segment_index": 1,
+      "source_line_start": 3,
+      "source_line_end": 100,
+      "doi": "10.48550/arxiv.2503.13142",
+      "title": "Effects of Disorder on the Energy Landscape and Motional Mechanisms Involved in Lithium Ion Dynamics and Transport in Solid Electrolytes: Li5.5PS4.5Cl1.5 Argyrodite as a Case Study",
+      "markdown_path": "data\\parsed\\mineru\\core_v1\\R14\\paper_full.md",
+      "markdown_sha256": "b3b165b56f1f24c854cb095d1a45d4fdae19f850a5cbc96a1946ed76335360c9",
+      "numbered_source_path": "data\\extracted\\core_v1\\R14\\llm_v2\\segments\\S1\\numbered_source.txt",
+      "selected_line_count": 98,
+      "source_characters": 28107
+    },
+    {
+      "paper_id": "R14_S2",
+      "parent_paper_id": "R14",
+      "segment_index": 2,
+      "source_line_start": 101,
+      "source_line_end": 200,
+      "doi": "10.48550/arxiv.2503.13142",
+      "title": "Effects of Disorder on the Energy Landscape and Motional Mechanisms Involved in Lithium Ion Dynamics and Transport in Solid Electrolytes: Li5.5PS4.5Cl1.5 Argyrodite as a Case Study",
+      "markdown_path": "data\\parsed\\mineru\\core_v1\\R14\\paper_full.md",
+      "markdown_sha256": "b3b165b56f1f24c854cb095d1a45d4fdae19f850a5cbc96a1946ed76335360c9",
+      "numbered_source_path": "data\\extracted\\core_v1\\R14\\llm_v2\\segments\\S2\\numbered_source.txt",
+      "selected_line_count": 100,
+      "source_characters": 39543
+    }
+  ]
+}

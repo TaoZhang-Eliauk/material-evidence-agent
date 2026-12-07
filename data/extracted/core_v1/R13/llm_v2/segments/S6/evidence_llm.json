@@ -1,0 +1,341 @@
+{
+  "document": {
+    "title": "Substitutional Disorder: Structure and Ion Dynamics of the Argyrodites Li6PS5Cl, Li6PS5Br and Li6PS5I",
+    "doi": "10.1039/c9cp00664h",
+    "sciverse_unique_id": "",
+    "source_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+    "source_sha256": "edd262122642535b2c1d8fbb86aee2684f7e5efda29033f4de6830addfbb30c8"
+  },
+  "extraction": {
+    "extractor": "LLM structured extraction: qwen3.7-plus",
+    "created_at_utc": "2026-08-15T13:31:30.469923+00:00",
+    "scope": "Title through conclusions; references and administrative sections excluded",
+    "limitations": [
+      "Model output accepted only after JSON Schema and exact-quote validation",
+      "MinerU chunk page ranges are recorded; exact per-record PDF page mapping remains approximate",
+      "No material-expert review has been completed",
+      "23 model records were rejected by evidence validation"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "R13_S6-LLM001",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Br",
+        "material_formula_normalized": "Li6PS5Br",
+        "material_state": "solid"
+      },
+      "predicate": "has_peak_maxima_temperatures",
+      "object": {
+        "text": "peak maxima showing up at 286 K and 168 K, respectively",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "K",
+        "unit_normalized": "K"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "7Li NMR relaxation rates R1 and R1rho",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The fastest Li diffusion is found for Li6PS5Br with the peak maxima showing up at 286 K and 168 K, respectively.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 245,
+        "line_end": 245,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S6-LLM002",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6PS5Br",
+        "material_formula_normalized": "Li6PS5Br",
+        "material_state": "solid"
+      },
+      "predicate": "has_fastest_li_diffusion",
+      "object": {
+        "text": "The fastest Li diffusion is found for Li6PS5Br",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "7Li NMR",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The fastest Li diffusion is found for Li6PS5Br with the peak maxima showing up at 286 K and 168 K, respectively.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 245,
+        "line_end": 245,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S6-LLM005",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "has_dc_conductivity",
+      "object": {
+        "text": "low σDC conductivity of 10^-6 S cm^-1 at ambient temperature",
+        "value": 1e-06,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "S cm^-1",
+        "unit_normalized": "S/cm"
+      },
+      "conditions": {
+        "temperature_K": 298,
+        "method": "conductivity measurements",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "ambient temperature"
+        ]
+      },
+      "evidence": {
+        "quote": "The NMR rate peaks of Li PS I, remembering its low σDC conductivity of 10^-6 S cm^-1 at ambient temperature, are expected to show up at temperatures much higher than 320 K.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 265,
+        "line_end": 265,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S6-LLM007",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "has_activation_energy_intracage",
+      "object": {
+        "text": "According to NMR the barriers have to be characterised by an activation energy of 0.2 eV.",
+        "value": 0.2,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "NMR",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "According to NMR the barriers have to be characterised by an activation energy of 0.2 eV.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 265,
+        "line_end": 265,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S6-LLM011",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "has_activation_energy_low_temp_phase",
+      "object": {
+        "text": "The ion dynamics in the low-T (LT) phase is characterised by a much higher activation energy of 0.44 eV.",
+        "value": 0.44,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "low-T (LT) phase"
+        ]
+      },
+      "evidence": {
+        "quote": "The ion dynamics in the low-T (LT) phase is characterised by a much higher activation energy of 0.44 eV.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 271,
+        "line_end": 271,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S6-LLM012",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "has_unconnected_fast_diffusion_processes",
+      "object": {
+        "text": "the fast diffusion Li processes in the I compound are not interconnected to give rise to long-range, through-going ion transport.",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "To explain the evident differences between the results from conductivity measurements and nuclear spin relaxation in Li PS I we anticipate that the fast diffusion Li processes in the I compound are not interconnected to give rise to long-range, through-going ion transport.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 273,
+        "line_end": 273,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S6-LLM014",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Br, Li6PS5Cl, Li6PS5I",
+        "material_formula_normalized": "Li6PS5Br, Li6PS5Cl, Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "has_activation_energy_order",
+      "object": {
+        "text": "This design principle causes the overall activation energy to increase in the following order: Li6PS5Br < Li6PS5Cl < Li6PS5I",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "This design principle causes the overall activation energy to increase in the following order: Li6PS5Br < Li6PS5Cl < Li6PS5I",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 273,
+        "line_end": 273,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S6-LLM021",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Br",
+        "material_formula_normalized": "Li6PS5Br",
+        "material_state": "solid"
+      },
+      "predicate": "has_inflexion_point_temperature",
+      "object": {
+        "text": "The inflexion point of the motional narrowing curve of Li6PS5Br is located at T = 150 K",
+        "value": 150,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "K",
+        "unit_normalized": "K"
+      },
+      "conditions": {
+        "temperature_K": 150,
+        "method": "motional narrowing curve",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The inflexion point of the motional narrowing curve of Li6PS5Br is located at T = 150 K (Fig. 13a).",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 279,
+        "line_end": 279,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S6-LLM026",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "has_dipolar_and_quadrupolar_interactions",
+      "object": {
+        "text": "for Li6PS5Cl both dipolar and electric quadrupolar interactions play a role in determining the relaxation mechanism.",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "SLR NMR",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "showing that for Li6PS5Cl both dipolar and electric quadrupolar interactions play a role in determining the relaxation mechanism.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 269,
+        "line_end": 269,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    }
+  ]
+}

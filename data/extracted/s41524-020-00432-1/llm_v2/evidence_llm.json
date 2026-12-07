@@ -1,0 +1,552 @@
+{
+  "document": {
+    "title": "Diffusion of Lithium Ions in Lithium-Argyrodite Solid-State Electrolytes from Equilibrium and Nonequilibrium Molecular Dynamics Simulations",
+    "doi": "10.1038/s41524-020-00432-1",
+    "sciverse_unique_id": "",
+    "source_file": "data\\pdf\\pilot\\s41524-020-00432-1_arxiv.pdf",
+    "source_sha256": "4d49bf2a57abf0bd8022f5392049a5f3e3e02a35a1fe9620cb35b282ad3310f4"
+  },
+  "extraction": {
+    "extractor": "LLM structured extraction: qwen3.7-plus",
+    "created_at_utc": "2026-08-05T16:15:47.821275+00:00",
+    "scope": "Abstract, computational methods, results and conclusions from one pilot paper",
+    "limitations": [
+      "Model output is accepted only after JSON Schema and exact-quote validation",
+      "MinerU chunk page ranges are recorded; exact PDF page mapping is pending",
+      "External endpoint used: saved raw response replay; no new API call"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "LLM001",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "crystalline solid"
+      },
+      "predicate": "has crystal structure",
+      "object": {
+        "text": "cubic with space group F-43m (space group number 216)",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "energy minimization",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The Li6PS5Cl argyrodite structure is cubic with space group $F \\overline { { 4 } } 3 m$ (space group number 216).",
+        "markdown_file": "data\\parsed\\mineru\\s41524-020-00432-1\\paper_full.md",
+        "line_start": 45,
+        "line_end": 45,
+        "section": "2. Computational Methods",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "LLM002",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "crystalline solid"
+      },
+      "predicate": "has lattice parameters",
+      "object": {
+        "text": "10.08 Å × 10.08 Å × 10.08 Å",
+        "value": 10.08,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "Å",
+        "unit_normalized": "Angstrom"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "energy minimization",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "In this work the unit cell lattice parameters were determined by energy minimization and were $1 0 . 0 8 \\mathrm { ~ \\AA ~ } \\times 1 0 . 0 8 \\mathrm { ~ \\AA ~ } \\times 1 0 . 0 8 \\mathrm { ~ \\AA ~ }$ .",
+        "markdown_file": "data\\parsed\\mineru\\s41524-020-00432-1\\paper_full.md",
+        "line_start": 45,
+        "line_end": 45,
+        "section": "2. Computational Methods",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "LLM003",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "crystalline solid"
+      },
+      "predicate": "has site occupancy",
+      "object": {
+        "text": "Li ions occupy 48h Wyckoff positions, and S atoms are distributed in 4a and 4c-sites. ... The Cl ions are distributed in 4a-sites as well.",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "In this structure the Li ions occupy 48h Wyckoff positions, and S atoms are distributed in 4a and 4c-sites. ... The Cl ions are distributed in 4a-sites as well.",
+        "markdown_file": "data\\parsed\\mineru\\s41524-020-00432-1\\paper_full.md",
+        "line_start": 45,
+        "line_end": 45,
+        "section": "2. Computational Methods",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "LLM004",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5PS4Cl2",
+        "material_formula_normalized": "Li5PS4Cl2",
+        "material_state": "solid"
+      },
+      "predicate": "is modeled by substitution",
+      "object": {
+        "text": "S2 sulfur ions were replaced by chloride ions, and to keep the structure charge balanced, one of the Li ions surrounding each S2 was removed from the structure",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "computational modeling",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "To model the $\\mathrm { L i } _ { 5 } \\mathrm { P S } _ { 4 } \\mathrm { C l } _ { 2 }$ structure, the S2 sulfur ions were replaced by chloride ions, and to keep the structure charge balanced, one of the Li ions surrounding each S2 was removed from the structure.",
+        "markdown_file": "data\\parsed\\mineru\\s41524-020-00432-1\\paper_full.md",
+        "line_start": 47,
+        "line_end": 47,
+        "section": "2. Computational Methods",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "LLM005",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5PS4Cl2",
+        "material_formula_normalized": "Li5PS4Cl2",
+        "material_state": "solid"
+      },
+      "predicate": "has ionic conductivity",
+      "object": {
+        "text": "0.35 ± 0.05 S cm^-1",
+        "value": 0.35,
+        "lower": 0.3,
+        "upper": 0.4,
+        "uncertainty": 0.05,
+        "unit_raw": "S cm^-1",
+        "unit_normalized": "S/cm"
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": "EMD simulations based on MSD calculations",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Based on the MSD calculations, $\\mathrm { L i } _ { 5 } \\mathrm { P S } _ { 4 } \\mathrm { C l } _ { 2 }$ has an ionic conductivity of $0 . 3 5 \\pm 0 . 0 5 \\mathrm { ~ S ~ c m ^ { - 1 } }$ at 300 K.",
+        "markdown_file": "data\\parsed\\mineru\\s41524-020-00432-1\\paper_full.md",
+        "line_start": 173,
+        "line_end": 173,
+        "section": "3.1. Ionic Conductivity of $\\mathbf { L i 5 P S 4 C l } _ { 2 }$",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "LLM006",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li5PS4Cl2",
+        "material_formula_normalized": "Li5PS4Cl2",
+        "material_state": "solid"
+      },
+      "predicate": "shows agreement between diffusion coefficients",
+      "object": {
+        "text": "self and collective diffusion coefficients will agree",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 800,
+        "method": "comparison of MSD and center of mass MSD",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "It is clear that the MSD calculated in both ways agree to within the limits of error for this material and therefore the self and collective diffusion coefficients will agree.",
+        "markdown_file": "data\\parsed\\mineru\\s41524-020-00432-1\\paper_full.md",
+        "line_start": 195,
+        "line_end": 195,
+        "section": "3.2. Collective diffusion coefficient of $\\mathbf { L i 5 P S 4 C l } _ { 2 }$",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "LLM007",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li5PS4Cl2",
+        "material_formula_normalized": "Li5PS4Cl2",
+        "material_state": "solid"
+      },
+      "predicate": "exhibits independent ion behavior",
+      "object": {
+        "text": "independent behavior of single Li ions in Li5PS4Cl2 during the diffusion process",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 800,
+        "method": "MSD analysis",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The agreement is consistent with independent behavior of single Li ions in $\\mathrm { L i } _ { 5 } \\mathrm { P S } _ { 4 } \\mathrm { C l } _ { 2 }$ during the diffusion process and therefore gives us confidence that for this system the conductivity can be calculated using the self-diffusion coefficient.",
+        "markdown_file": "data\\parsed\\mineru\\s41524-020-00432-1\\paper_full.md",
+        "line_start": 195,
+        "line_end": 195,
+        "section": "3.2. Collective diffusion coefficient of $\\mathbf { L i 5 P S 4 C l } _ { 2 }$",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "LLM008",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "pure crystalline solid"
+      },
+      "predicate": "has predicted ionic conductivity range",
+      "object": {
+        "text": "10^-5 - 10^-4 S cm^-1",
+        "value": null,
+        "lower": 1e-05,
+        "upper": 0.0001,
+        "uncertainty": null,
+        "unit_raw": "S cm^-1",
+        "unit_normalized": "S/cm"
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": "NEMD simulations extrapolated from 600 K and 800 K assuming Arrhenius behavior",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "As can be seen from figure 7, the conductivity of the pure $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ is predicted to be $1 0 ^ { - 5 } -$ $1 0 ^ { - 4 } ~ \\mathrm { S ~ c m ^ { - 1 } }$ .",
+        "markdown_file": "data\\parsed\\mineru\\s41524-020-00432-1\\paper_full.md",
+        "line_start": 208,
+        "line_end": 208,
+        "section": "3.3.1. Pure $\\mathbf { L i 6 P S 5 C l }$",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "LLM009",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "pure crystalline solid"
+      },
+      "predicate": "shows lack of ion jumps in EMD",
+      "object": {
+        "text": "no jumps between cages were observed in 10 independent trajectories of 100 ps at 300 and 450 K and very few jumps were observed for some of the trajectories at 600 K",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "EMD simulations",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "temperature_K: [300, 450, 600]"
+        ]
+      },
+      "evidence": {
+        "quote": "Using EMD simulations of $\\mathrm { L i _ { 6 } P S _ { 5 } C l _ { \\ell } }$ , no jumps between cages were observed in 10 independent trajectories of 100 ps at 300 and 450 K and very few jumps were observed for some of the trajectories at 600 K.",
+        "markdown_file": "data\\parsed\\mineru\\s41524-020-00432-1\\paper_full.md",
+        "line_start": 208,
+        "line_end": 208,
+        "section": "3.3.1. Pure $\\mathbf { L i 6 P S 5 C l }$",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "LLM010",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "S-Cl disordered solid"
+      },
+      "predicate": "has site exchange disorder",
+      "object": {
+        "text": "25% of the Cl ions that are occupying 4a sites in Li6PS5Cl are exchanged with S2 ions which are occupying 4c sites",
+        "value": 0.25,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "fraction",
+        "unit_normalized": "dimensionless"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "computational modeling",
+        "anion_disorder_fraction": 0.25,
+        "lithium_vacancies": null,
+        "other": [
+          "Cl ions at 4a sites exchanged with S2 ions at 4c sites"
+        ]
+      },
+      "evidence": {
+        "quote": "In the structure, 25% of the Cl ions that are occupying 4a sites in $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ are exchanged with S2 ions which are occupying 4c sites.",
+        "markdown_file": "data\\parsed\\mineru\\s41524-020-00432-1\\paper_full.md",
+        "line_start": 224,
+        "line_end": 224,
+        "section": "3.3.2. S-Cl disorder in Li6PS5Cl",
+        "source_page_range": "21-32"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "LLM011",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "S-Cl disordered solid"
+      },
+      "predicate": "has higher conductivity than pure structure",
+      "object": {
+        "text": "approximately two orders of magnitude higher than the pure structure",
+        "value": 2,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "orders of magnitude",
+        "unit_normalized": "orders of magnitude"
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": "extrapolation from NEMD/EMD at 600 K and 800 K",
+        "anion_disorder_fraction": 0.25,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "According to our results, the conductivity of the disordered structure is approximately two orders of magnitude higher than the pure structure.",
+        "markdown_file": "data\\parsed\\mineru\\s41524-020-00432-1\\paper_full.md",
+        "line_start": 224,
+        "line_end": 224,
+        "section": "3.3.2. S-Cl disorder in Li6PS5Cl",
+        "source_page_range": "21-32"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "LLM012",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "S-Cl disordered solid"
+      },
+      "predicate": "exhibits diffusion channel",
+      "object": {
+        "text": "in the disordered structure a channel between the cages is evident ... This indicates that in the direction of the new channel, the barrier energy for Li ion diffusion to the other cages is much smaller than it was in the pure structure",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 600,
+        "method": "EMD simulations of diffusion pathways",
+        "anion_disorder_fraction": 0.25,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "However, in the disordered structure a channel between the cages is evident in the right half of the structure (where the ions are swapped) in figures 8 (c) and (d). This indicates that in the direction of the new channel, the barrier energy for Li ion diffusion to the other cages is much smaller than it was in the pure structure and Li ions move in the disordered part of the structure relatively easily.",
+        "markdown_file": "data\\parsed\\mineru\\s41524-020-00432-1\\paper_full.md",
+        "line_start": 226,
+        "line_end": 226,
+        "section": "3.3.2. S-Cl disorder in Li6PS5Cl",
+        "source_page_range": "21-32"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "LLM013",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li5.75PS4.75Cl1.25",
+        "material_formula_normalized": "Li5.75PS4.75Cl1.25",
+        "material_state": "solid with Li vacancies and S-Cl disorder"
+      },
+      "predicate": "has ionic conductivity",
+      "object": {
+        "text": "0.09 ± 0.03 S cm^-1",
+        "value": 0.09,
+        "lower": 0.06,
+        "upper": 0.12,
+        "uncertainty": 0.03,
+        "unit_raw": "S cm^-1",
+        "unit_normalized": "S/cm"
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": "calculation",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": "present",
+        "other": [
+          "structure formed by removing two Li ions and replacing two S2 ions with Cl ions in Li6PS5Cl supercell"
+        ]
+      },
+      "evidence": {
+        "quote": "The ionic conductivity of this structure at 300 K was calculated to be $0 . 0 9 \\pm$ $0 . 0 3 \\mathrm { S c m ^ { - 1 } }$",
+        "markdown_file": "data\\parsed\\mineru\\s41524-020-00432-1\\paper_full.md",
+        "line_start": 235,
+        "line_end": 235,
+        "section": "3.3.3. Effect of Li vacancies in S-Cl disordered Li6PS5Cl",
+        "source_page_range": "21-32"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "LLM014",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "experimental sample"
+      },
+      "predicate": "may have higher conductivity due to",
+      "object": {
+        "text": "combinations of Li ion vacancies and Cl-S ion disorder or maybe higher concentration of halogen (Cl) after annealing",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "It can be concluded that the higher experimentally reported conductivity of $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ could be due to combinations of Li ion vacancies and Cl-S ion disorder or maybe higher concentration of halogen (Cl) after annealing.",
+        "markdown_file": "data\\parsed\\mineru\\s41524-020-00432-1\\paper_full.md",
+        "line_start": 251,
+        "line_end": 251,
+        "section": "4. Conclusions",
+        "source_page_range": "21-32"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "LLM015",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "diffusivity variations explained by",
+      "object": {
+        "text": "small degrees of disorder and vacancies can result in orders of magnitude differences in diffusivities of Li ions",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "orders of magnitude",
+        "unit_normalized": "orders of magnitude"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "It is demonstrated that small degrees of disorder and vacancies can result in orders of magnitude differences in diffusivities of Li ions in $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ , and these factors are likely to contribute to inconsistencies observed in experimentally reported values.",
+        "markdown_file": "data\\parsed\\mineru\\s41524-020-00432-1\\paper_full.md",
+        "line_start": 21,
+        "line_end": 21,
+        "section": "Abstract",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    }
+  ]
+}

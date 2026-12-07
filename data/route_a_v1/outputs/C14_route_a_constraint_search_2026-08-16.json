@@ -1,0 +1,50 @@
+{
+  "candidate_id": "C14",
+  "literature_cells_found": 3,
+  "matched_complete_cells": 2,
+  "all_four_cells_comparable": false,
+  "ranked_information_gaps": [
+    {
+      "cell": "SC811 x LIC-LPSCl",
+      "evidence_score_out_of_4": 0,
+      "missing": [
+        "any direct record",
+        "matched high-SOC hold protocol",
+        "complete chemical and mechanical outputs"
+      ],
+      "priority": 4
+    },
+    {
+      "cell": "SC811 x LPSCl",
+      "evidence_score_out_of_4": 2,
+      "missing": [
+        "matched high-SOC hold protocol"
+      ],
+      "priority": 2
+    },
+    {
+      "cell": "PC811 x LPSCl",
+      "evidence_score_out_of_4": 4,
+      "missing": [],
+      "priority": 0
+    },
+    {
+      "cell": "PC811 x LIC-LPSCl",
+      "evidence_score_out_of_4": 4,
+      "missing": [],
+      "priority": 0
+    }
+  ],
+  "route_a_decision": "Use a pre-registered new 2x2 experiment; do not pool results across the existing papers.",
+  "minimum_new_validation_batch": {
+    "groups": [
+      "PC811 x LPSCl",
+      "PC811 x LIC-LPSCl",
+      "SC811 x LPSCl",
+      "SC811 x LIC-LPSCl"
+    ],
+    "replicates_per_group": 3,
+    "total_cells": 12,
+    "primary_interaction": "(SC811-PC811 at LPSCl) - (SC811-PC811 at LIC-LPSCl)"
+  }
+}

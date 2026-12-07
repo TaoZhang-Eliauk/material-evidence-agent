@@ -1,0 +1,57 @@
+{
+  "candidate_id": "C12",
+  "input_workbook": "data/route_a_v1/outputs/C12_evidence_table_2026-08-16.xlsx",
+  "total_records": 5,
+  "eligible_records": 0,
+  "same_system_groups_with_at_least_3_records": {},
+  "gate_passed": false,
+  "decision": "Do not infer a switching boundary: the current database has no same-system group with three fully specified comparable records.",
+  "record_assessments": [
+    {
+      "record_id": "C12-001",
+      "same_system_key": "LiNi0.83Co0.11Mn0.06O2 | Li6PS5Cl",
+      "eligible": false,
+      "missing_required_fields": [
+        "cathode_loading_mg_cm2"
+      ]
+    },
+    {
+      "record_id": "C12-002",
+      "same_system_key": "LiNi0.6Mn0.2Co0.2O2 (single crystal) | Li6PS5Cl",
+      "eligible": false,
+      "missing_required_fields": [
+        "cathode_loading_mg_cm2"
+      ]
+    },
+    {
+      "record_id": "C12-003",
+      "same_system_key": "LiNi0.8Mn0.1Co0.1O2 | Li6PS5Cl",
+      "eligible": false,
+      "missing_required_fields": [
+        "cathode_loading_mg_cm2",
+        "stack_pressure_MPa",
+        "upper_cutoff_V_vs_InLi"
+      ]
+    },
+    {
+      "record_id": "C12-004",
+      "same_system_key": "NMC (composition not extracted) | Li-argyrodite",
+      "eligible": false,
+      "missing_required_fields": [
+        "cathode_loading_mg_cm2",
+        "stack_pressure_MPa",
+        "upper_cutoff_V_vs_InLi"
+      ]
+    },
+    {
+      "record_id": "C12-005",
+      "same_system_key": "LiNi0.8Mn0.1Co0.1O2 | Li6PS5Cl",
+      "eligible": false,
+      "missing_required_fields": [
+        "cathode_loading_mg_cm2",
+        "upper_cutoff_V_vs_InLi",
+        "chemical_interphase_evidence"
+      ]
+    }
+  ]
+}

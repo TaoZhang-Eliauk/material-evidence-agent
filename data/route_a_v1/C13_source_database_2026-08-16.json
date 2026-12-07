@@ -1,0 +1,102 @@
+{
+  "candidate_id": "C13",
+  "purpose": "Directed public-literature database screen for the conditional C13 question. Values are only populated when present in the source or previously verified extraction.",
+  "inclusion_rule": {
+    "exact_target_system": "uncoated single-crystal NMC622 cathode with Li6PS5Cl at the positive-electrode interface",
+    "required_numeric_fields": ["cathode_loading", "cycling_stack_pressure", "upper_cutoff_voltage"],
+    "required_mechanism_fields": ["chemical_interphase_indicator", "pore_or_contact_indicator"],
+    "minimum_records_for_boundary_search": 3
+  },
+  "records": [
+    {
+      "record_id": "C13-S01",
+      "source_doi": "10.1002/aenm.202203861",
+      "source_url": "https://doi.org/10.1002/aenm.202203861",
+      "system_summary": "NMC622|Li6PS5Cl with LiDFBOP-derived CEI compared against bare material",
+      "exact_target_system": false,
+      "uncoated": false,
+      "single_crystal_nmc622": null,
+      "cathode_loading": null,
+      "cycling_stack_pressure": 0.75,
+      "upper_cutoff_voltage": 4.12,
+      "chemical_interphase_indicator": true,
+      "pore_or_contact_indicator": true,
+      "exclusion_reason": "Coating-mediated comparison; loading absent; not a pressure-loading-cutoff matrix."
+    },
+    {
+      "record_id": "C13-S02",
+      "source_doi": "10.1038/s41467-025-63959-1",
+      "source_url": "https://www.nature.com/articles/s41467-025-63959-1",
+      "system_summary": "Single-crystal NMC622|Li6PS5Cl; bare versus LiDFP-coated cathode",
+      "exact_target_system": false,
+      "uncoated": false,
+      "single_crystal_nmc622": true,
+      "cathode_loading": null,
+      "cycling_stack_pressure": 13,
+      "upper_cutoff_voltage": 3.88,
+      "chemical_interphase_indicator": true,
+      "pore_or_contact_indicator": true,
+      "exclusion_reason": "Coating is the studied comparison variable and areal loading was not reported in the extracted methods; no condition matrix."
+    },
+    {
+      "record_id": "C13-S03",
+      "source_doi": "10.1038/s41467-025-64358-2",
+      "source_url": "https://www.nature.com/articles/s41467-025-64358-2",
+      "system_summary": "NMC positive electrode in Li|LPSC|LIC|positive-electrode architecture at low stack pressure",
+      "exact_target_system": false,
+      "uncoated": null,
+      "single_crystal_nmc622": false,
+      "cathode_loading": 5,
+      "cycling_stack_pressure": 1,
+      "upper_cutoff_voltage": 4.3,
+      "chemical_interphase_indicator": false,
+      "pore_or_contact_indicator": true,
+      "exclusion_reason": "Positive-electrode interface includes LIC and the principal failure mechanism is Li-side voiding, not LPSCl cathode interphase chemistry."
+    },
+    {
+      "record_id": "C13-S04",
+      "source_doi": "10.1021/acsaem.3c01894",
+      "source_url": "https://doi.org/10.1021/acsaem.3c01894",
+      "system_summary": "NMC622|Li6PS5Cl with approximately 1.6 mAh cm^-2 loading and varied assembly pressing",
+      "exact_target_system": false,
+      "uncoated": true,
+      "single_crystal_nmc622": false,
+      "cathode_loading": 1.6,
+      "cycling_stack_pressure": null,
+      "upper_cutoff_voltage": null,
+      "chemical_interphase_indicator": false,
+      "pore_or_contact_indicator": false,
+      "exclusion_reason": "Assembly-pressure/interface study, not simultaneous chemical-and-mechanical cycling evidence or a condition-boundary study."
+    },
+    {
+      "record_id": "C13-S05",
+      "source_doi": "10.1021/acsami.4c19857",
+      "source_url": "https://doi.org/10.1021/acsami.4c19857",
+      "system_summary": "NMC622/Li6PS5Cl interphase chemical spectroscopy",
+      "exact_target_system": false,
+      "uncoated": null,
+      "single_crystal_nmc622": null,
+      "cathode_loading": null,
+      "cycling_stack_pressure": null,
+      "upper_cutoff_voltage": null,
+      "chemical_interphase_indicator": true,
+      "pore_or_contact_indicator": false,
+      "exclusion_reason": "Chemical-interphase anchor only; no reported mechanics/condition matrix in the screened metadata."
+    },
+    {
+      "record_id": "C13-S06",
+      "source_doi": "10.1021/acsami.1c07952",
+      "source_url": "https://doi.org/10.1021/acsami.1c07952",
+      "system_summary": "Single-crystal NMC83|Li6PS5Cl high-loading cathode under asymmetric low cycling pressure",
+      "exact_target_system": false,
+      "uncoated": true,
+      "single_crystal_nmc622": false,
+      "cathode_loading": 8.7,
+      "cycling_stack_pressure": 0.2,
+      "upper_cutoff_voltage": null,
+      "chemical_interphase_indicator": false,
+      "pore_or_contact_indicator": true,
+      "exclusion_reason": "Wrong NMC composition and no simultaneous chemical-interphase measure in the screened source."
+    }
+  ]
+}

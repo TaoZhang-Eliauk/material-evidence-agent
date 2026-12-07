@@ -1,0 +1,102 @@
+{
+  "baseline_file": "data\\extracted\\s41524-020-00432-1\\evidence_baseline.json",
+  "candidate_file": "data\\extracted\\s41524-020-00432-1\\llm_v1\\evidence_llm.json",
+  "summary": {
+    "baseline_count": 6,
+    "candidate_count": 10,
+    "matched_count": 1,
+    "mismatch_count": 4,
+    "missed_count": 1,
+    "additional_candidate_count": 5,
+    "numeric_error_count": 1,
+    "claim_class_error_count": 3,
+    "citation_error_count": 0
+  },
+  "comparisons": [
+    {
+      "baseline_record_id": "F001",
+      "candidate_record_id": "LLM003",
+      "status": "mismatch",
+      "claim_class_match": false,
+      "numeric_match": true,
+      "quote_verified": true
+    },
+    {
+      "baseline_record_id": "F002",
+      "candidate_record_id": "LLM004",
+      "status": "mismatch",
+      "claim_class_match": false,
+      "numeric_match": true,
+      "quote_verified": true
+    },
+    {
+      "baseline_record_id": "F003",
+      "candidate_record_id": "",
+      "status": "missed",
+      "claim_class_match": false,
+      "numeric_match": false,
+      "quote_verified": false
+    },
+    {
+      "baseline_record_id": "I001",
+      "candidate_record_id": "LLM005",
+      "status": "mismatch",
+      "claim_class_match": true,
+      "numeric_match": false,
+      "quote_verified": true
+    },
+    {
+      "baseline_record_id": "F004",
+      "candidate_record_id": "LLM006",
+      "status": "mismatch",
+      "claim_class_match": false,
+      "numeric_match": true,
+      "quote_verified": true
+    },
+    {
+      "baseline_record_id": "H001",
+      "candidate_record_id": "LLM007",
+      "status": "matched",
+      "claim_class_match": true,
+      "numeric_match": true,
+      "quote_verified": true
+    }
+  ],
+  "additional_candidates": [
+    {
+      "record_id": "LLM001",
+      "claim_class": "literature_fact",
+      "material_formula": "Li6PS5Cl",
+      "predicate": "has crystal structure",
+      "review_status": "additional_candidate_pending_review"
+    },
+    {
+      "record_id": "LLM002",
+      "claim_class": "literature_fact",
+      "material_formula": "Li6PS5Cl",
+      "predicate": "has lattice parameter",
+      "review_status": "additional_candidate_pending_review"
+    },
+    {
+      "record_id": "LLM008",
+      "claim_class": "author_hypothesis",
+      "material_formula": "Li6PS5Cl",
+      "predicate": "explanation for higher experimental conductivity",
+      "review_status": "additional_candidate_pending_review"
+    },
+    {
+      "record_id": "LLM009",
+      "claim_class": "literature_fact",
+      "material_formula": "Li6PS5Cl",
+      "predicate": "has site occupancy",
+      "review_status": "additional_candidate_pending_review"
+    },
+    {
+      "record_id": "LLM010",
+      "claim_class": "author_interpretation",
+      "material_formula": "Li5PS4Cl2",
+      "predicate": "has diffusion mechanism characteristic",
+      "review_status": "additional_candidate_pending_review"
+    }
+  ]
+}

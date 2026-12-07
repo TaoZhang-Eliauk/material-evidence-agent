@@ -1,0 +1,30 @@
+# Editor settings
+.idea/
+.vscode/
+
+# Python / Node environments
+.venv*/
+__pycache__/
+*.pyc
+node_modules/
+
+# Secrets and local config
+.env
+config/bailian_host.txt
+
+# Copyrighted or redistributable-restricted inputs: re-download with the scripts
+data/pdf/
+data/raw/
+data/parsed/mineru/core_v1/
+data/parsed/mineru/expanded_v1/
+data/extracted/core_v1/**/numbered_source.txt
+data/extracted/expanded_v1/**/numbered_source.txt
+data/route_a_v1/source_pdfs/
+
+# Scratch
+tmp/
+*.log
+
+# Outputs of `python scripts/run.py demo`
+data/extracted/s41524-020-00432-1/demo_replay/
+data/evaluation/s41524-020-00432-1/comparison_demo_replay.*

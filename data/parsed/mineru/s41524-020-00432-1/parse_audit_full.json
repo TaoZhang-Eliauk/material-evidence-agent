@@ -1,0 +1,46 @@
+{
+  "source_path": "data\\pdf\\pilot\\s41524-020-00432-1_arxiv.pdf",
+  "source_sha256": "4d49bf2a57abf0bd8022f5392049a5f3e3e02a35a1fe9620cb35b282ad3310f4",
+  "source_size_bytes": 796550,
+  "source_page_count": 32,
+  "parser": "MinerU Open SDK",
+  "parser_version": "0.2.5",
+  "mode": "flash_chunked",
+  "external_api_dependency": true,
+  "token_required": false,
+  "single_call_page_limit": 20,
+  "parameters": {
+    "language": "en",
+    "is_ocr": false,
+    "enable_formula": true,
+    "enable_table": false
+  },
+  "started_at_utc": "2026-08-05T15:24:39.799032+00:00",
+  "completed_at_utc": "2026-08-05T15:25:26.667237+00:00",
+  "duration_seconds": 46.868,
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "page_range": "1-20",
+      "task_id": "1b197653-5674-4d53-b881-266a65aacddc03",
+      "state": "done",
+      "error_code": "",
+      "error_message": null,
+      "duration_seconds": 31.615,
+      "markdown_characters": 41220
+    },
+    {
+      "chunk_index": 2,
+      "page_range": "21-32",
+      "task_id": "8f9ef810-8558-40af-8711-ac5b4470bdd503",
+      "state": "done",
+      "error_code": "",
+      "error_message": null,
+      "duration_seconds": 15.25,
+      "markdown_characters": 22257
+    }
+  ],
+  "result_state": "done",
+  "markdown_path": "data\\parsed\\mineru\\s41524-020-00432-1\\paper_full.md",
+  "markdown_characters": 63540
+}

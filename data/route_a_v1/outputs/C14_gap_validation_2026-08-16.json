@@ -1,0 +1,35 @@
+{
+  "candidate_id": "C14",
+  "sources_screened": 3,
+  "direct_precedents_found": 0,
+  "gap_retained": true,
+  "decision": "Retain C14 as a conditional, testable research gap: the evidence supports each axis separately but no screened source contains their full interaction matrix.",
+  "source_assessment": [
+    {
+      "record_id": "C14-E01",
+      "is_direct_precedent": false,
+      "missing_direct_precedent_elements": [
+        "morphology_axis"
+      ],
+      "doi": "10.1039/D4MH01211A"
+    },
+    {
+      "record_id": "C14-E02",
+      "is_direct_precedent": false,
+      "missing_direct_precedent_elements": [
+        "catholyte_axis"
+      ],
+      "doi": "10.1016/j.ensm.2026.105009"
+    },
+    {
+      "record_id": "C14-E03",
+      "is_direct_precedent": false,
+      "missing_direct_precedent_elements": [
+        "catholyte_axis",
+        "chemical_output",
+        "mechanical_output"
+      ],
+      "doi": "10.1039/D4MH01211A-SI"
+    }
+  ]
+}

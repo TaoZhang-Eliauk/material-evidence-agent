@@ -1,0 +1,658 @@
+{
+  "document": {
+    "title": "Substitutional Disorder: Structure and Ion Dynamics of the Argyrodites Li6PS5Cl, Li6PS5Br and Li6PS5I",
+    "doi": "10.1039/c9cp00664h",
+    "sciverse_unique_id": "",
+    "source_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+    "source_sha256": "edd262122642535b2c1d8fbb86aee2684f7e5efda29033f4de6830addfbb30c8"
+  },
+  "extraction": {
+    "extractor": "LLM structured extraction: qwen3.7-plus",
+    "created_at_utc": "2026-08-15T13:26:43.147940+00:00",
+    "scope": "Title through conclusions; references and administrative sections excluded",
+    "limitations": [
+      "Model output accepted only after JSON Schema and exact-quote validation",
+      "MinerU chunk page ranges are recorded; exact per-record PDF page mapping remains approximate",
+      "No material-expert review has been completed",
+      "1 model records were rejected by evidence validation"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "R13_S4-LLM001",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "has_capacitance_bulk",
+      "object": {
+        "text": "C1 = 4.1 pF",
+        "value": 4.1,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "pF",
+        "unit_normalized": "pF"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "DC plateau at high frequencies",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "While the first DC plateau at high frequencies is characterised by $C _ { 1 } = 4 . 1 \\ \\mathrm { p F } ,$ ... the plateau associated with $C _ { 1 }$ in the pF range represents the bulk response",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 165,
+        "line_end": 165,
+        "section": "3.3 Ion dynamics as seen by conductivity spectroscopy",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S4-LLM002",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "has_capacitance_grain_boundary",
+      "object": {
+        "text": "C2 = 1.2 nF",
+        "value": 1.2,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "nF",
+        "unit_normalized": "nF"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "DC plateau at lower frequencies",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "for the one at lower n we found $C _ { 2 } = 1 . 2$ nF. ... the response at lower frequencies is governed by grain boundary contributions for which capacitances typically in the nF regime are expected.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 165,
+        "line_end": 165,
+        "section": "3.3 Ion dynamics as seen by conductivity spectroscopy",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S4-LLM003",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "has_capacitance_bulk_calculated",
+      "object": {
+        "text": "C1 = 4.4 pF",
+        "value": 4.4,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "pF",
+        "unit_normalized": "pF"
+      },
+      "conditions": {
+        "temperature_K": 173,
+        "method": "Nyquist plot intercept calculation",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "At 173 K ... we obtain $C _ { 1 } = 4 . 4 ~ \\mathrm { p F }$",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 165,
+        "line_end": 165,
+        "section": "3.3 Ion dynamics as seen by conductivity spectroscopy",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S4-LLM004",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "has_capacitance_grain_boundary_calculated",
+      "object": {
+        "text": "C2 = 6.8 nF",
+        "value": 6.8,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "nF",
+        "unit_normalized": "nF"
+      },
+      "conditions": {
+        "temperature_K": 173,
+        "method": "Nyquist plot intercept calculation",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "At 173 K ... we obtain ... $C _ { 2 } = 6 . 8 ~ \\mathrm { n F }$",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 165,
+        "line_end": 165,
+        "section": "3.3 Ion dynamics as seen by conductivity spectroscopy",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S4-LLM005",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "has_tan_delta_maxima_frequency_grain_boundary",
+      "object": {
+        "text": "15.36 Hz",
+        "value": 15.36,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "Hz",
+        "unit_normalized": "Hz"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "loss factor tan delta vs frequency",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The maxima in tan $\\delta ,$ showing up at 15.36 Hz (g.b.)",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 167,
+        "line_end": 167,
+        "section": "3.3 Ion dynamics as seen by conductivity spectroscopy",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S4-LLM006",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "has_tan_delta_maxima_frequency_bulk",
+      "object": {
+        "text": "4.21 kHz",
+        "value": 4210,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "kHz",
+        "unit_normalized": "Hz"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "loss factor tan delta vs frequency",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The maxima in tan $\\delta ,$ showing up at ... 4.21 kHz (bulk)",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 167,
+        "line_end": 167,
+        "section": "3.3 Ion dynamics as seen by conductivity spectroscopy",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S4-LLM007",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "interpretation_charge_carrier_concentration_temperature_dependence",
+      "object": {
+        "text": "charge carrier concentration increases with temperature",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "comparison of activation energies Ea,M'' and Ea,DC",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "Ea,M'' < Ea,DC"
+        ]
+      },
+      "evidence": {
+        "quote": "for the compounds rich in I, especially if we consider $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { I }$ , the observation $E _ { \\mathrm { a } , M ^ { \\prime \\prime } } ~ < ~ E _ { \\mathrm { a } , \\mathrm { D C } }$ suggests that the charge carrier concentration increases with temperature.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 179,
+        "line_end": 179,
+        "section": "3.3 Ion dynamics as seen by conductivity spectroscopy",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S4-LLM008",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "has_activation_energy_difference_DC_minus_Modulus",
+      "object": {
+        "text": "0.121 eV",
+        "value": 0.121,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "difference between Ea,DC and Ea,M''",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "For $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { I }$ the difference $E _ { \\mathrm { a , D C } } \\ - \\ E _ { \\mathrm { a } , M ^ { \\prime \\prime } }$ turned out to be relatively high, viz. 0.121 eV",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 179,
+        "line_end": 179,
+        "section": "3.3 Ion dynamics as seen by conductivity spectroscopy",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S4-LLM009",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Br",
+        "material_formula_normalized": "Li6PS5Br",
+        "material_state": "solid"
+      },
+      "predicate": "has_activation_energy_short_range_motion",
+      "object": {
+        "text": "0.15 eV",
+        "value": 0.15,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "complex resistivity low-T flank analysis",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The latter motions are characterised by values as low as 0.15 eV, which are also seen for Li PS Cl and $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { B r } _ { 0 . 5 } \\mathrm { I } _ { 0 . 5 }$",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 189,
+        "line_end": 189,
+        "section": "3.3 Ion dynamics as seen by conductivity spectroscopy",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S4-LLM010",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "has_activation_energy_short_range_motion",
+      "object": {
+        "text": "0.15 eV",
+        "value": 0.15,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "complex resistivity low-T flank analysis",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The latter motions are characterised by values as low as 0.15 eV, which are also seen for Li PS Cl",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 189,
+        "line_end": 189,
+        "section": "3.3 Ion dynamics as seen by conductivity spectroscopy",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S4-LLM012",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "has_activation_energy_bulk_conductivity",
+      "object": {
+        "text": "0.305 eV",
+        "value": 0.305,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "bulk conductivity analysis",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "$E _ { \\mathrm { a } , \\rho }$ of Li6PS5Cl is only slightly higher than $E _ { \\sigma , \\mathrm { b u l k } } = 0 . 3 0 5$ eV",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 189,
+        "line_end": 189,
+        "section": "3.3 Ion dynamics as seen by conductivity spectroscopy",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S4-LLM013",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "has_activation_energy_resistivity",
+      "object": {
+        "text": "0.32 eV",
+        "value": 0.32,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "complex resistivity analysis",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "the activation energies $E _ { \\mathrm { a } , \\rho }$ of the two compounds are very similar (0.32 eV vs. 0.35 eV).",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 191,
+        "line_end": 191,
+        "section": "3.3 Ion dynamics as seen by conductivity spectroscopy",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S4-LLM014",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "has_activation_energy_resistivity",
+      "object": {
+        "text": "0.35 eV",
+        "value": 0.35,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "complex resistivity analysis",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "the activation energies $E _ { \\mathrm { a } , \\rho }$ of the two compounds are very similar (0.32 eV vs. 0.35 eV).",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 191,
+        "line_end": 191,
+        "section": "3.3 Ion dynamics as seen by conductivity spectroscopy",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S4-LLM015",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "has_resistivity_peak_temperature",
+      "object": {
+        "text": "385 K",
+        "value": 385,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "K",
+        "unit_normalized": "K"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "complex resistivity peak position",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "the peak $\\rho ^ { \\prime } ( \\omega )$ of $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { I }$ is clearly shifted toward higher T and shows up at 385 $\\operatorname { K } ;$",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 191,
+        "line_end": 191,
+        "section": "3.3 Ion dynamics as seen by conductivity spectroscopy",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S4-LLM016",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "interpretation_structure_order",
+      "object": {
+        "text": "points to an ordered structure",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "peak shape analysis (beta approx 1.95)",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "beta approx 1.95"
+        ]
+      },
+      "evidence": {
+        "quote": "As compared to the peak of Li6PS5Cl the peak of the I compound is symmetric in shape $( \\beta \\approx 1 . 9 5 )$ and points to an ordered structure.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 191,
+        "line_end": 191,
+        "section": "3.3 Ion dynamics as seen by conductivity spectroscopy",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S4-LLM017",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "hypothesis_anion_site_disorder_effect",
+      "object": {
+        "text": "anion site disorder in Li6PS5Cl is responsible for this behaviour",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "lower conductivity and slower bulk electrical relaxation in Li6PS5I compared to Li6PS5Cl"
+        ]
+      },
+      "evidence": {
+        "quote": "Most likely, the anion site disorder in Li6PS5Cl is responsible for this behaviour.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 193,
+        "line_end": 193,
+        "section": "3.3 Ion dynamics as seen by conductivity spectroscopy",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S4-LLM018",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "has_prefactor_reduction_relative_to_Li6PS5Cl",
+      "object": {
+        "text": "two orders of magnitude",
+        "value": 2,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "orders of magnitude",
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "prefactor extraction from resistivity peaks",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "they clearly reveal lower pre-factors for $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { I }$ by approximately two orders of magnitude.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 193,
+        "line_end": 193,
+        "section": "3.3 Ion dynamics as seen by conductivity spectroscopy",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S4-LLM019",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "has_activation_energy_local_jump_process",
+      "object": {
+        "text": "0.115 eV",
+        "value": 0.115,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "asymmetric peak analysis (Fig 10b caption)",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "local jump processes characterised by activation energies as low as 0.115 eV $( \\mathsf { L i } _ { 6 } \\mathsf { P S } _ { 5 } \\mathsf { C l } )$",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 202,
+        "line_end": 202,
+        "section": "3.3 Ion dynamics as seen by conductivity spectroscopy",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    }
+  ]
+}

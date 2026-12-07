@@ -1,0 +1,741 @@
+{
+  "document": {
+    "title": "Mechanistic Origin of Superionic Lithium Diffusion in Anion-Disordered Li6PS5X Argyrodites",
+    "doi": "10.26434/chemrxiv.12349703",
+    "sciverse_unique_id": "",
+    "source_file": "data\\parsed\\mineru\\core_v1\\R3\\paper_full.md",
+    "source_sha256": "fe8c66e108001bbb20135fd05283e13d6030e978a07acf29f0c4d9ab2fea8d94"
+  },
+  "extraction": {
+    "extractor": "LLM structured extraction: qwen3.7-plus",
+    "created_at_utc": "2026-08-14T13:08:23.272783+00:00",
+    "scope": "Title through conclusions; references and administrative sections excluded",
+    "limitations": [
+      "Saved model output replayed after LaTeX-aware quote validation",
+      "MinerU chunk page ranges are recorded; exact per-record PDF page mapping remains approximate",
+      "No material-expert review has been completed",
+      "0 model records were rejected by evidence validation"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "R3-LLM001",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "has_room_temperature_ionic_conductivity",
+      "object": {
+        "text": "high room-temperature ionic conductivities",
+        "value": 0.001,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "S cm^-1",
+        "unit_normalized": "S/cm"
+      },
+      "conditions": {
+        "temperature_K": 298,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "While Li6PS5Cl and Li6PS5Br exhibit high room-temperature ionic conductivities (σRT ≈ 10^-3 S cm^-1)",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R3\\paper_full.md",
+        "line_start": 31,
+        "line_end": 31,
+        "section": "I. INTRODUCTION",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R3-LLM002",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "has_room_temperature_ionic_conductivity",
+      "object": {
+        "text": "considerably less conductive",
+        "value": 1e-06,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "S cm^-1",
+        "unit_normalized": "S/cm"
+      },
+      "conditions": {
+        "temperature_K": 298,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Li6PS5I is considerably less conductive (σRT ≈ 10^-6 S cm^-1)",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R3\\paper_full.md",
+        "line_start": 31,
+        "line_end": 31,
+        "section": "I. INTRODUCTION",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R3-LLM003",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "has_anion_ordering",
+      "object": {
+        "text": "the anions are fully ordered, and S and I atoms each fully occupy crystallographically distinct 4c and 4a Wyckoff positions, respectively",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": 0.0,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "In Li6PS5I the anions are fully ordered, and S and I atoms each fully occupy crystallographically distinct 4c and 4a Wyckoff positions, respectively.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R3\\paper_full.md",
+        "line_start": 33,
+        "line_end": 33,
+        "section": "I. INTRODUCTION",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R3-LLM004",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "has_anion_disorder",
+      "object": {
+        "text": "the S and Cl ... atoms are substitutionally disordered",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "In Li6PS5Cl and Li6PS5Br the S and Cl, or S and Br, atoms are substitutionally disordered",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R3\\paper_full.md",
+        "line_start": 33,
+        "line_end": 33,
+        "section": "I. INTRODUCTION",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R3-LLM005",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "has_crystal_structure",
+      "object": {
+        "text": "typically adopt a cationdisordered cubic aristotype in the F ¯43m space group",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The Li6PS5X argyrodites typically adopt a cationdisordered cubic aristotype in the F ¯43m space group",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R3\\paper_full.md",
+        "line_start": 46,
+        "line_end": 46,
+        "section": "II. STRUCTURAL CONSIDERATIONS",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R3-LLM006",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "has_site_occupancy",
+      "object": {
+        "text": "I atoms fully occupying the 4a sites and S atoms fully occupying the 4c sites",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": 0.0,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "In Li6PS5I the anions are ordered, with I atoms fully occupying the 4a sites and S atoms fully occupying the 4c sites.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R3\\paper_full.md",
+        "line_start": 46,
+        "line_end": 46,
+        "section": "II. STRUCTURAL CONSIDERATIONS",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R3-LLM007",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "has_site_occupancy",
+      "object": {
+        "text": "the Cl/Br and S atoms are disordered, with both anions distributed over the 4a and the 4c sites",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "In Li6PS5Cl and Li6PS6Br the Cl/Br and S atoms are disordered, with both anions distributed over the 4a and the 4c sites.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R3\\paper_full.md",
+        "line_start": 46,
+        "line_end": 46,
+        "section": "II. STRUCTURAL CONSIDERATIONS",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R3-LLM008",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "simulation_model"
+      },
+      "predicate": "simulated_with_method",
+      "object": {
+        "text": "ab initio molecular dynamics simulations using VASP",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 500,
+        "method": "AIMD",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "PBEsol functional",
+          "PAW method",
+          "2 fs time-step",
+          "70 ps production run"
+        ]
+      },
+      "evidence": {
+        "quote": "To simulate lithium dynamics in Li6PS5I and Li6PS5Cl , we have performed a series of ab initio molecular dynamics simulations using VASP ... All MD simulations were performed at 500 K, and used a time-step of 2 fs. ... For each simulation, the production runs were 70 ps.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R3\\paper_full.md",
+        "line_start": 60,
+        "line_end": 62,
+        "section": "III. METHODS",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R3-LLM009",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "simulation_model"
+      },
+      "predicate": "simulated_with_condition",
+      "object": {
+        "text": "50 % site-inversion, with a random S / X configuration, approximating the experimentally reported disordered Li6PS5Cl structure",
+        "value": 0.5,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "%",
+        "unit_normalized": "fraction"
+      },
+      "conditions": {
+        "temperature_K": 500,
+        "method": "AIMD",
+        "anion_disorder_fraction": 0.5,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "For both Li6PS5I and Li6PS5Cl we have considered three different S/X configurations: ... 50 % site-inversion, with a random S / X configuration, approximating the experimentally reported disordered Li6PS5Cl structure",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R3\\paper_full.md",
+        "line_start": 62,
+        "line_end": 62,
+        "section": "III. METHODS",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R3-LLM010",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "simulation_model"
+      },
+      "predicate": "has_diffusion_coefficient",
+      "object": {
+        "text": "effective lithium diffusion coefficient of zero",
+        "value": 0.0,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 500,
+        "method": "AIMD",
+        "anion_disorder_fraction": 0.0,
+        "lithium_vacancies": null,
+        "other": [
+          "0% site inversion"
+        ]
+      },
+      "evidence": {
+        "quote": "For both X = I and X = Cl, for the anion-ordered systems (0 % and 100 % site inversion) the MSD initially increases, before plateauing at longer times, giving an effective lithium diffusion coefficient of zero.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R3\\paper_full.md",
+        "line_start": 72,
+        "line_end": 72,
+        "section": "IV. RESULTS",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R3-LLM011",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "simulation_model"
+      },
+      "predicate": "has_diffusion_behavior",
+      "object": {
+        "text": "MSDs continually increase at long times, corresponding to non-zero diffusion coefficients and long-ranged lithium diffusion",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 500,
+        "method": "AIMD",
+        "anion_disorder_fraction": 0.5,
+        "lithium_vacancies": null,
+        "other": [
+          "50% site inversion"
+        ]
+      },
+      "evidence": {
+        "quote": "The MSDs of the anion-disordered systems (50 % site inversion) show qualitatively different behaviour: these MSDs continually increase at long times, corresponding to non-zero diffusion coefficients and long-ranged lithium diffusion.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R3\\paper_full.md",
+        "line_start": 72,
+        "line_end": 72,
+        "section": "IV. RESULTS",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R3-LLM012",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "simulation_model"
+      },
+      "predicate": "has_lithium_site_occupation",
+      "object": {
+        "text": "only 2.5 % of Li occupies type 2 sites",
+        "value": 0.025,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "%",
+        "unit_normalized": "fraction"
+      },
+      "conditions": {
+        "temperature_K": 500,
+        "method": "AIMD",
+        "anion_disorder_fraction": 0.0,
+        "lithium_vacancies": null,
+        "other": [
+          "0% site inversion"
+        ]
+      },
+      "evidence": {
+        "quote": "For this system our simulations predict only 2.5 % of Li occupies type 2 sites",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R3\\paper_full.md",
+        "line_start": 90,
+        "line_end": 90,
+        "section": "IV. RESULTS",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R3-LLM013",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "simulation_model"
+      },
+      "predicate": "has_lithium_site_occupation",
+      "object": {
+        "text": "predict 31 % of lithium occupies type 2 sites",
+        "value": 0.31,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "%",
+        "unit_normalized": "fraction"
+      },
+      "conditions": {
+        "temperature_K": 500,
+        "method": "AIMD",
+        "anion_disorder_fraction": 0.5,
+        "lithium_vacancies": null,
+        "other": [
+          "50% site inversion"
+        ]
+      },
+      "evidence": {
+        "quote": "For this system we predict 31 % of lithium occupies type 2 sites",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R3\\paper_full.md",
+        "line_start": 90,
+        "line_end": 90,
+        "section": "IV. RESULTS",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R3-LLM014",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "experimental_sample"
+      },
+      "predicate": "has_lithium_site_occupation",
+      "object": {
+        "text": "find ∼16 % of lithium ions occupy type 2 sites in Li6PS5Cl at temperatures between 150 K and 350 K",
+        "value": 0.16,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "%",
+        "unit_normalized": "fraction"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "neutron diffraction",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "150-350 K"
+        ]
+      },
+      "evidence": {
+        "quote": "we find ∼16 % of lithium ions occupy type 2 sites in Li6PS5Cl at temperatures between 150 K and 350 K.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R3\\paper_full.md",
+        "line_start": 90,
+        "line_end": 90,
+        "section": "IV. RESULTS",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R3-LLM015",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6PS5X",
+        "material_formula_normalized": "Li6PS5X",
+        "material_state": "solid"
+      },
+      "predicate": "explains_diffusion_mechanism",
+      "object": {
+        "text": "mechanistic link between substitutional anion disorder and lithium disorder, which enables fast lithium diffusion",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Analysis of the lithium substructure and dynamics in terms of the lithium coordination around each sulfur site shows a mechanistic link between substitutional anion disorder and lithium disorder, which enables fast lithium diffusion.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R3\\paper_full.md",
+        "line_start": 23,
+        "line_end": 23,
+        "section": "Mechanistic Origin of Superionic Lithium Diffusion in Anion-Disordered $\\mathrm { L i _ { 6 } P S _ { 5 } } X$ Argyrodites",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R3-LLM016",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6PS5X",
+        "material_formula_normalized": "Li6PS5X",
+        "material_state": "solid"
+      },
+      "predicate": "explains_low_conductivity_in_ordered_systems",
+      "object": {
+        "text": "Long-ranged lithium diffusion disrupts this SLi6 pseudo-ordering, and is therefore disfavoured",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": 0.0,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "In anion-ordered systems the Li-ions are pseudo-ordered, with preferential 6-fold coordination of sulfur sites. Long-ranged lithium diffusion disrupts this SLi6 pseudo-ordering, and is therefore disfavoured.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R3\\paper_full.md",
+        "line_start": 23,
+        "line_end": 23,
+        "section": "Mechanistic Origin of Superionic Lithium Diffusion in Anion-Disordered $\\mathrm { L i _ { 6 } P S _ { 5 } } X$ Argyrodites",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R3-LLM017",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6PS5X",
+        "material_formula_normalized": "Li6PS5X",
+        "material_state": "solid"
+      },
+      "predicate": "explains_high_conductivity_in_disordered_systems",
+      "object": {
+        "text": "Lithium positions become disordered, giving a range of S–Li coordination environments. Long-ranged Li diffusion is now possible with no net change in S–Li coordination numbers. This gives rise to superionic lithium transport in the anion-disordered systems, which is effected by a concerted string-like diffusion mechanism.",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Lithium positions become disordered, giving a range of S–Li coordination environments. Long-ranged Li diffusion is now possible with no net change in S–Li coordination numbers. This gives rise to superionic lithium transport in the anion-disordered systems, which is effected by a concerted string-like diffusion mechanism.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R3\\paper_full.md",
+        "line_start": 23,
+        "line_end": 23,
+        "section": "Mechanistic Origin of Superionic Lithium Diffusion in Anion-Disordered $\\mathrm { L i _ { 6 } P S _ { 5 } } X$ Argyrodites",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R3-LLM018",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5X",
+        "material_formula_normalized": "Li6PS5X",
+        "material_state": "solid"
+      },
+      "predicate": "has_coordination_number",
+      "object": {
+        "text": "average of n = 6 lithium ions around the 4c or 4a S atoms",
+        "value": 6.0,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "AIMD",
+        "anion_disorder_fraction": 0.0,
+        "lithium_vacancies": null,
+        "other": [
+          "anion-ordered systems"
+        ]
+      },
+      "evidence": {
+        "quote": "For all the anion-ordered systems (0 % and 100 % siteinversion) we find an average of n = 6 lithium ions around the 4c or 4a S atoms, respectively",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R3\\paper_full.md",
+        "line_start": 127,
+        "line_end": 127,
+        "section": "IV. RESULTS",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R3-LLM019",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5X",
+        "material_formula_normalized": "Li6PS5X",
+        "material_state": "solid"
+      },
+      "predicate": "has_coordination_number",
+      "object": {
+        "text": "average of n > 6 Li ions associated with each S atom",
+        "value": null,
+        "lower": 6.0,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "AIMD",
+        "anion_disorder_fraction": 0.5,
+        "lithium_vacancies": null,
+        "other": [
+          "50% site-inverted systems"
+        ]
+      },
+      "evidence": {
+        "quote": "For the 50 % systems, we find an average of n > 6 Li ions associated with each S atom",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R3\\paper_full.md",
+        "line_start": 127,
+        "line_end": 127,
+        "section": "IV. RESULTS",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R3-LLM020",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6PS5X",
+        "material_formula_normalized": "Li6PS5X",
+        "material_state": "solid"
+      },
+      "predicate": "proposes_design_strategy",
+      "object": {
+        "text": "substitutional lattice disorder; either due to mixed anions, or to partial substitution of P with elements such as Ge, might have a similar positive effect in x(Li) != 6 systems",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "This suggests that substitutional lattice disorder; either due to mixed anions, or to partial substitution of P with elements such as Ge, might have a similar positive effect in x(Li) 6= 6 systems.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R3\\paper_full.md",
+        "line_start": 215,
+        "line_end": 215,
+        "section": "V. SUMMARY AND DISCUSSION",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    }
+  ]
+}

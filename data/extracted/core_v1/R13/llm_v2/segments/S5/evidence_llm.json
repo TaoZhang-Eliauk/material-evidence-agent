@@ -1,0 +1,777 @@
+{
+  "document": {
+    "title": "Substitutional Disorder: Structure and Ion Dynamics of the Argyrodites Li6PS5Cl, Li6PS5Br and Li6PS5I",
+    "doi": "10.1039/c9cp00664h",
+    "sciverse_unique_id": "",
+    "source_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+    "source_sha256": "edd262122642535b2c1d8fbb86aee2684f7e5efda29033f4de6830addfbb30c8"
+  },
+  "extraction": {
+    "extractor": "LLM structured extraction: qwen3.7-plus",
+    "created_at_utc": "2026-08-15T13:28:37.395771+00:00",
+    "scope": "Title through conclusions; references and administrative sections excluded",
+    "limitations": [
+      "Model output accepted only after JSON Schema and exact-quote validation",
+      "MinerU chunk page ranges are recorded; exact per-record PDF page mapping remains approximate",
+      "No material-expert review has been completed",
+      "0 model records were rejected by evidence validation"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "R13_S5-LLM001",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5X",
+        "material_formula_normalized": "Li6PS5X",
+        "material_state": "solid"
+      },
+      "predicate": "has_Larmor_frequency",
+      "object": {
+        "text": "116 MHz",
+        "value": 116,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "MHz",
+        "unit_normalized": "MHz"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "7 Li NMR relaxometry",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "X = Cl, Br, and I"
+        ]
+      },
+      "evidence": {
+        "quote": "The rates have been recorded at a Larmor frequency of $\\omega _ { 0 } / 2 \\pi = 1 1 6$ MHz",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 208,
+        "line_end": 208,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S5-LLM002",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5X",
+        "material_formula_normalized": "Li6PS5X",
+        "material_state": "solid"
+      },
+      "predicate": "has_locking_frequency",
+      "object": {
+        "text": "20 kHz",
+        "value": 20,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "kHz",
+        "unit_normalized": "kHz"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "7 Li NMR relaxometry",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "X = Cl, Br, and I"
+        ]
+      },
+      "evidence": {
+        "quote": "for the locking frequency we used a magnetic $B _ { 1 }$ field corresponding to $\\omega _ { 1 } / 2 \\pi = 2 0 ~ \\mathrm { k H z }$",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 208,
+        "line_end": 208,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S5-LLM003",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6PS5X",
+        "material_formula_normalized": "Li6PS5X",
+        "material_state": "solid"
+      },
+      "predicate": "relaxation_mechanism_at_low_T",
+      "object": {
+        "text": "longitudinal relaxation is primarily induced by lattice vibrations or coupling of the Li spins (I = 3/2) with paramagnetic impurities",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 160,
+        "method": "7 Li NMR relaxometry",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "T < 160 K"
+        ]
+      },
+      "evidence": {
+        "quote": "At very low temperatures $\\left( T < 1 6 0 ~ \\mathrm { K } \\right)$ ... longitudinal relaxation is primarily induced by lattice vibrations or coupling of the Li spins (I = 3/2) with paramagnetic impurities.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 208,
+        "line_end": 208,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S5-LLM004",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6PS5X",
+        "material_formula_normalized": "Li6PS5X",
+        "material_state": "solid"
+      },
+      "predicate": "relaxation_mechanism_at_high_T",
+      "object": {
+        "text": "spin–lattice relaxation to be increasingly induced by Li self-diffusion",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "7 Li NMR relaxometry",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "higher T"
+        ]
+      },
+      "evidence": {
+        "quote": "At higher T we expect spin–lattice relaxation to be increasingly induced by Li self-diffusion.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 210,
+        "line_end": 210,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S5-LLM005",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Br",
+        "material_formula_normalized": "Li6PS5Br",
+        "material_state": "solid"
+      },
+      "predicate": "has_R1_peak_temperature",
+      "object": {
+        "text": "286 K",
+        "value": 286,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "K",
+        "unit_normalized": "K"
+      },
+      "conditions": {
+        "temperature_K": 286,
+        "method": "7 Li NMR relaxometry",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "We notice that the rate peak of $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { B r }$ shows up at $T _ { \\mathrm { m a x } } =$ 286 K.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 222,
+        "line_end": 222,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S5-LLM006",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Br",
+        "material_formula_normalized": "Li6PS5Br",
+        "material_state": "solid"
+      },
+      "predicate": "has_activation_energy_NMR",
+      "object": {
+        "text": "0.213 eV",
+        "value": 0.213,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "BPP-type fit of R1 peak",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Here, the analysis of the rate peak of $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 }$ Br with eqn (4) yields an activation energy $E _ { \\mathrm { a , N M R } } \\mathrm { o f } 0 . 2 1 3 \\mathrm { e V }$",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 230,
+        "line_end": 230,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S5-LLM007",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Br",
+        "material_formula_normalized": "Li6PS5Br",
+        "material_state": "solid"
+      },
+      "predicate": "has_beta_parameter",
+      "object": {
+        "text": "1.5",
+        "value": 1.5,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "BPP-type fit of R1 peak",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "b turned out to be $\\beta \\approx 1 . 5$",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 230,
+        "line_end": 230,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S5-LLM008",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Br",
+        "material_formula_normalized": "Li6PS5Br",
+        "material_state": "solid"
+      },
+      "predicate": "has_activation_energy_low_T_flank",
+      "object": {
+        "text": "0.10 eV",
+        "value": 0.1,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "Analysis of low-T flank of R1 peak",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The activation energy of the low-T flank is given by 0.10 eV",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 230,
+        "line_end": 230,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S5-LLM009",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6PS5Br",
+        "material_formula_normalized": "Li6PS5Br",
+        "material_state": "solid"
+      },
+      "predicate": "proposed_mechanism_for_low_T_relaxation",
+      "object": {
+        "text": "Localised intracage jump processes involving the 48h and 24g sites in $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 }$ Br could be mainly responsible for spin–lattice relaxation in this region",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "NMR interpretation",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "sites: 48h and 24g"
+        ]
+      },
+      "evidence": {
+        "quote": "Localised intracage jump processes involving the 48h and 24g sites in $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 }$ Br could be mainly responsible for spin–lattice relaxation in this region",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 230,
+        "line_end": 230,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S5-LLM010",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "has_activation_energy_high",
+      "object": {
+        "text": "0.32 eV",
+        "value": 0.32,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "NMR analysis",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "for $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { C l }$ higher activation energies $\\left( E _ { \\mathrm { a , h i g h } } = 0 . 3 2 ~ \\mathrm { e V }",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 236,
+        "line_end": 236,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S5-LLM011",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "has_activation_energy_low",
+      "object": {
+        "text": "0.17 eV",
+        "value": 0.17,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "NMR analysis",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "$E _ { \\mathrm { a , l o w } } = 0 . 1 7 ~ \\mathrm { e V } \\right)$ than those seen for the Br analogue were found.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 236,
+        "line_end": 236,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S5-LLM012",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "has_activation_energy_R1rho_limit",
+      "object": {
+        "text": "0.248 eV",
+        "value": 0.248,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "R1rho NMR in the limit tau_c omega_1 << 1",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "it is higher than expected from $R _ { 1 \\rho }$ NMR in the limit $\\tau _ { \\mathrm { c } } \\omega _ { 1 } \\ll 1 \\left( 0 . 2 4 8 \\mathrm { e V } \\right)$",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 236,
+        "line_end": 236,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S5-LLM013",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Br",
+        "material_formula_normalized": "Li6PS5Br",
+        "material_state": "solid"
+      },
+      "predicate": "has_R1rho_activation_energies",
+      "object": {
+        "text": "0.201 eV, 0.083 eV",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "R1rho peak analysis",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The activation energies of the peak of $\\mathrm { L i } _ { 6 } \\mathrm { P S } _ { 5 } \\mathrm { B r }$ (0.201 eV, 0.083 eV) match with those reported earlier",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 238,
+        "line_end": 238,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S5-LLM014",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6PS5Br",
+        "material_formula_normalized": "Li6PS5Br",
+        "material_state": "solid"
+      },
+      "predicate": "explanation_for_conflicting_results",
+      "object": {
+        "text": "most likely, the difference has to be looked for in the preparation conditions such as milling steps and annealing procedures",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "Comparison with Yu et al.",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "most likely, the difference has to be looked for in the preparation conditions such as milling steps and annealing procedures.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 238,
+        "line_end": 238,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S5-LLM015",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "undergoes_phase_transition",
+      "object": {
+        "text": "reversibly transforms into its low-T phase",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 160,
+        "method": "NMR observation",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "at $1 6 0 \\ K \\mathsf { L i } _ { 6 } \\mathsf { P S } _ { 5 } \\mathsf { l }$ reversibly transforms into its low-T phase.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 220,
+        "line_end": 220,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S5-LLM016",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "has_R1rho_activation_energy",
+      "object": {
+        "text": "0.44 eV",
+        "value": 0.44,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": 160,
+        "method": "R1rho decay analysis",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "the $R _ { 1 \\rho }$ rates sharply decay with an activation energy of 0.44 eV.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 220,
+        "line_end": 220,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S5-LLM017",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6PS5X",
+        "material_formula_normalized": "Li6PS5X",
+        "material_state": "solid"
+      },
+      "predicate": "diffusion_order",
+      "object": {
+        "text": "Li diffusion, as seen by NMR, is increasing in the following order: Li6PS5I < Li6PS5Br < Li6PS5Cl",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "NMR relaxation peak position",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "X = Cl, Br, I"
+        ]
+      },
+      "evidence": {
+        "quote": "Therefore, Li diffusion, as seen by NMR, is increasing in the following order: $\\mathsf { L i } _ { 6 } \\mathsf { P S } _ { 5 } \\mathsf { I } < \\mathsf { L i } _ { 6 } \\mathsf { P S } _ { 5 }$ Br o $\\mathsf { L i } _ { 6 } \\mathsf { P S } _ { 5 } \\mathsf { C l }$",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 220,
+        "line_end": 220,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S5-LLM018",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "has_effective_locking_frequency_factor",
+      "object": {
+        "text": "1.68",
+        "value": 1.68,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "Global fit procedure",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "omega_eff = 1.68 * omega_1"
+        ]
+      },
+      "evidence": {
+        "quote": "For $\\mathrm { \\bar { L i } _ { 6 } P S _ { 5 } \\bar { C l } }$ several runs of the global fit procedure yields $\\omega _ { \\mathrm { e f f } } = 1 . 6 8 \\ \\times$ o1",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 234,
+        "line_end": 234,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S5-LLM019",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Br",
+        "material_formula_normalized": "Li6PS5Br",
+        "material_state": "solid"
+      },
+      "predicate": "has_effective_locking_frequency_factor",
+      "object": {
+        "text": "1.41",
+        "value": 1.41,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "Global fit procedure",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "omega_eff = 1.41 * omega_1"
+        ]
+      },
+      "evidence": {
+        "quote": "for Li6PS5Br $\\omega _ { \\mathrm { e f f } }$ is given by $\\omega _ { \\mathrm { e f f } } = 1 . 4 1 \\times \\omega _ { 1 } .$",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 234,
+        "line_end": 234,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S5-LLM020",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li6PS5I",
+        "material_state": "solid"
+      },
+      "predicate": "structural_correlation",
+      "object": {
+        "text": "The symmetric rate peak (beta approx 2) agrees with the ordered anion sublattice as suggested by XRPD",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "NMR and XRPD comparison",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "beta approx 2"
+        ]
+      },
+      "evidence": {
+        "quote": "The symmetric rate peak $\\left( \\beta \\approx 2 \\right)$ agrees with the ordered anion sublattice as suggested by XRPD, see above.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 234,
+        "line_end": 234,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S5-LLM021",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5X",
+        "material_formula_normalized": "Li6PS5X",
+        "material_state": "solid"
+      },
+      "predicate": "has_time_scale_sensitivity",
+      "object": {
+        "text": "more than three orders of magnitude",
+        "value": 3,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "orders of magnitude",
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "SLR NMR experiments (R1 and R1rho)",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "omega_0 and omega_1 differ"
+        ]
+      },
+      "evidence": {
+        "quote": "As $\\omega _ { 0 }$ and $\\omega _ { 1 }$ differ by more than three orders of magnitude, the SLR NMR experiments, when taken together, are able to sense motional processes covering a large time scale.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 210,
+        "line_end": 210,
+        "section": "3.4 7 Li NMR relaxometry to probe the bulk ion dynamics",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    }
+  ]
+}

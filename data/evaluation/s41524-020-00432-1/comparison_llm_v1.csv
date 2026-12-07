@@ -1,0 +1,7 @@
+﻿baseline_record_id,candidate_record_id,status,claim_class_match,numeric_match,quote_verified
+F001,LLM003,mismatch,False,True,True
+F002,LLM004,mismatch,False,True,True
+F003,,missed,False,False,False
+I001,LLM005,mismatch,True,False,True
+F004,LLM006,mismatch,False,True,True
+H001,LLM007,matched,True,True,True

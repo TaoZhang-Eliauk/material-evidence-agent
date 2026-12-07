@@ -1,0 +1,66 @@
+{
+  "baseline_file": "data\\extracted\\s41524-020-00432-1\\evidence_baseline.json",
+  "candidate_file": "data\\extracted\\s41524-020-00432-1\\evidence_baseline.json",
+  "summary": {
+    "baseline_count": 6,
+    "candidate_count": 6,
+    "matched_count": 6,
+    "mismatch_count": 0,
+    "missed_count": 0,
+    "additional_candidate_count": 0,
+    "numeric_error_count": 0,
+    "claim_class_error_count": 0,
+    "citation_error_count": 0
+  },
+  "comparisons": [
+    {
+      "baseline_record_id": "F001",
+      "candidate_record_id": "F001",
+      "status": "matched",
+      "claim_class_match": true,
+      "numeric_match": true,
+      "quote_verified": true
+    },
+    {
+      "baseline_record_id": "F002",
+      "candidate_record_id": "F002",
+      "status": "matched",
+      "claim_class_match": true,
+      "numeric_match": true,
+      "quote_verified": true
+    },
+    {
+      "baseline_record_id": "F003",
+      "candidate_record_id": "F003",
+      "status": "matched",
+      "claim_class_match": true,
+      "numeric_match": true,
+      "quote_verified": true
+    },
+    {
+      "baseline_record_id": "I001",
+      "candidate_record_id": "I001",
+      "status": "matched",
+      "claim_class_match": true,
+      "numeric_match": true,
+      "quote_verified": true
+    },
+    {
+      "baseline_record_id": "F004",
+      "candidate_record_id": "F004",
+      "status": "matched",
+      "claim_class_match": true,
+      "numeric_match": true,
+      "quote_verified": true
+    },
+    {
+      "baseline_record_id": "H001",
+      "candidate_record_id": "H001",
+      "status": "matched",
+      "claim_class_match": true,
+      "numeric_match": true,
+      "quote_verified": true
+    }
+  ],
+  "additional_candidates": []
+}

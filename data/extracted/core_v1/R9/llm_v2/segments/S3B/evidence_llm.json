@@ -1,0 +1,487 @@
+{
+  "document": {
+    "title": "Li-Rich and Halide-Deficient Argyrodite Fast Ion Conductors",
+    "doi": "10.1021/acs.chemmater.2c02343",
+    "sciverse_unique_id": "",
+    "source_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+    "source_sha256": "6c859150833d281c4cc4e7b3c6992a3fd75d4c63564d4eb51df40b2103e9b327"
+  },
+  "extraction": {
+    "extractor": "LLM structured extraction: qwen3.7-plus",
+    "created_at_utc": "2026-08-15T12:59:58.189340+00:00",
+    "scope": "Title through conclusions; references and administrative sections excluded",
+    "limitations": [
+      "Model output accepted only after JSON Schema and exact-quote validation",
+      "MinerU chunk page ranges are recorded; exact per-record PDF page mapping remains approximate",
+      "No material-expert review has been completed",
+      "0 model records were rejected by evidence validation"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "R9_S3B-LLM001",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li_{6+x}PS_{5+x}(Cl/Br/I)_{1-x}",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}(Cl/Br/I)_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "composition_range",
+      "object": {
+        "text": "0 ≤ x ≤ 0.85",
+        "value": null,
+        "lower": 0,
+        "upper": 0.85,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "This new family of halide-deficient and Li-rich argyrodites $\\mathrm { L i } _ { …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM002",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li_{6+x}PS_{5+x}(Cl/Br/I)_{1-x}",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}(Cl/Br/I)_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "interpretation_of_conductivity_mechanism",
+      "object": {
+        "text": "it is not always the case that lower activation energy leads to higher ionic conductivity",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "High resolution neutron powder diffraction studies combined with electrochemical impedance measurements",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "High resolution neutron powder diffraction studies combined with electrochemical impedance measurements reveals the underlying contributions …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM003",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "conductivity_increase_magnitude",
+      "object": {
+        "text": "nearly 2 orders of magnitude",
+        "value": 2,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "orders of magnitude",
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "compared to the parent stoichiometric phase"
+        ]
+      },
+      "evidence": {
+        "quote": "A significant increase in Li-ion conductivity of nearly 2 orders of magnitude in I-argyrodites was …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM004",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "site_disorder_observation",
+      "object": {
+        "text": "no $S ^ { 2 - } / \\Gamma$ site disorder was exhibited on the 4c site",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": 0,
+        "lithium_vacancies": null,
+        "other": [
+          "site: 4c"
+        ]
+      },
+      "evidence": {
+        "quote": "While no $S ^ { 2 - } / \\Gamma$ site disorder was exhibited on …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM005",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "site_disorder_observation",
+      "object": {
+        "text": "full $S ^ { 2 - } / \\mathrm { I } ^ { - }$ site disorder over the 4a site",
+        "value": 1,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "fraction",
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": 1,
+        "lithium_vacancies": null,
+        "other": [
+          "site: 4a"
+        ]
+      },
+      "evidence": {
+        "quote": "we observe full $S ^ { 2 - } / \\mathrm { I } ^ …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM006",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "structural_feature",
+      "object": {
+        "text": "formation of a disordered Li-ion sublattice",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "and formation of a disordered Li-ion sublattice.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM007",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "proposed_mechanism_for_conductivity",
+      "object": {
+        "text": "Li-ions populate high-energy Li3(48h) sites - activates concerted ion migration and lead to an increased Li-ion carrier concentration and hence ionic conductivity",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "site: Li3(48h)"
+        ]
+      },
+      "evidence": {
+        "quote": "We propose that the latter - where Li-ions populate high-energy Li3(48h) sites - activates concerted …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM008",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "hypothesized_effect_on_diffusion",
+      "object": {
+        "text": "increased $S ^ { 2 - } / \\mathrm { I } ^ { - }$ site disorder over the 4a site also likely enhances Li-ion diffusion",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The increased $S ^ { 2 - } / \\mathrm { I } ^ { …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM009",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Cl-argyrodites",
+        "material_formula_normalized": "Cl-argyrodites",
+        "material_state": "solid"
+      },
+      "predicate": "conductivity_trend",
+      "object": {
+        "text": "ionic conductivity decreases slightly with lowering the Cl-content",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "For Cl-argyrodites, the ionic conductivity decreases slightly with lowering the Cl-content",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM010",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Br-argyrodites",
+        "material_formula_normalized": "Br-argyrodites",
+        "material_state": "solid"
+      },
+      "predicate": "conductivity_trend",
+      "object": {
+        "text": "ionic conductivity for the Br-argyrodites remains almost constant with varying Brcontent",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "whereas the ionic conductivity for the Br-argyrodites remains almost constant with varying Brcontent.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM011",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Cl/Br-argyrodites",
+        "material_formula_normalized": "Cl/Br-argyrodites",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity_lower_bound",
+      "object": {
+        "text": "> 1 mS∙cm-1",
+        "value": 1,
+        "lower": 1,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS∙cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "sulfur/halogen site disorder is low"
+        ]
+      },
+      "evidence": {
+        "quote": "Overall, in Cl/Br-argyrodites, even though the sulfur/halogen site disorder is low, all materials still exhibit …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM012",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li_6SbS_5I",
+        "material_formula_normalized": "Li_6SbS_5I",
+        "material_state": "solid"
+      },
+      "predicate": "proposed_strategy_for_improvement",
+      "object": {
+        "text": "anion substitution could be applied to other I-argyrodites including $\\mathrm { L i _ { 6 } S b S _ { 5 } I \\left( L i _ { 6 + x } S b S _ { 5 + x } I _ { 1 - x } \\ o r \\mathrm { L i _ { 6 + x + y } M ^ { 4 + } } _ { y } S b _ { 1 - y } S _ { 5 + x } I _ { 1 - x } \\right) }$ to further improve ionic conductivity",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Rather than only altering the cation substitution, anion substitution could be applied to other I-argyrodites …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S3B-LLM013",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Cl/Br-argyrodites",
+        "material_formula_normalized": "Cl/Br-argyrodites",
+        "material_state": "solid"
+      },
+      "predicate": "proposed_strategy_for_improvement",
+      "object": {
+        "text": "further increasing sulfur/halogen site disorder, potentially together with increasing Li-ion carrier concentration, could be applied to further increase the ionic conductivity of the halide-rich systems",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "As for Cl/Br-argyrodites, further increasing sulfur/halogen site disorder, potentially together with increasing Li-ion carrier concentration, …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 160,
+        "line_end": 160,
+        "section": "Conclusions",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    }
+  ]
+}

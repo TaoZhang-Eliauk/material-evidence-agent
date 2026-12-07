@@ -1,0 +1,20 @@
+{
+  "created_at_utc": "2026-08-15T13:01:45.710627+00:00",
+  "purpose": "Retry R9 lines 99-132 with local line labels and an explicit reversible map",
+  "papers": [
+    {
+      "paper_id": "R9_S2B_local",
+      "parent_paper_id": "R9",
+      "source_line_start": 99,
+      "source_line_end": 132,
+      "doi": "10.1021/acs.chemmater.2c02343",
+      "title": "Li-Rich and Halide-Deficient Argyrodite Fast Ion Conductors",
+      "markdown_path": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+      "markdown_sha256": "6c859150833d281c4cc4e7b3c6992a3fd75d4c63564d4eb51df40b2103e9b327",
+      "numbered_source_path": "data\\extracted\\core_v1\\R9\\llm_v2\\segments\\S2B_local\\numbered_source.txt",
+      "line_number_map_path": "data\\extracted\\core_v1\\R9\\llm_v2\\segments\\S2B_local\\line_number_map.json",
+      "selected_line_count": 34,
+      "source_characters": 7604
+    }
+  ]
+}

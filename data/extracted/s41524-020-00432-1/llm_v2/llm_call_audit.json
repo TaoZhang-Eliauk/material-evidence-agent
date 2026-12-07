@@ -1,0 +1,22 @@
+{
+  "created_at_utc": "2026-08-05T16:15:47.821275+00:00",
+  "endpoint": "saved raw response replay; no new API call",
+  "model": "qwen3.7-plus",
+  "response_id": "chatcmpl-5d5e88c9-a9dc-9f4d-a8fd-c71c26d6d446",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 13995,
+    "total_tokens": 19247,
+    "completion_tokens": 5252,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 13995
+    }
+  },
+  "record_count": 15,
+  "schema_valid": true,
+  "all_quotes_verified": true,
+  "quote_policy": "contiguous exact quote or ordered exact spans joined by ellipsis",
+  "api_key_logged": false,
+  "replayed_from_saved_response": true
+}

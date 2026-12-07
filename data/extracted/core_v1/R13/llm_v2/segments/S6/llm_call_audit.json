@@ -1,0 +1,192 @@
+{
+  "paper_id": "R13_S6",
+  "created_at_utc": "2026-08-15T13:28:37.409008+00:00",
+  "endpoint": "https://<your-bailian-workspace>.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+  "model": "qwen3.7-plus",
+  "system_prompt_file": "prompts\\material_extraction_system_v2.txt",
+  "system_prompt_sha256": "d005cd9ffb930c3b87328b803f25e1cb0255999cb49e56a37fd74cc03f07108e",
+  "request_body_sha256": "9cf44f5de115b1e1ad45d5705496380f472a36d1c8e2037ee7286ed7d3ef03e6",
+  "source_sha256": "83a42aafb7297737f5b2c8923933b011440d18f751fc27fad4606d89f9f842a1",
+  "api_key_logged": false,
+  "status": "done",
+  "duration_seconds": 173.02,
+  "response_id": "chatcmpl-d348c717-bb7b-9d4e-a643-9c54f0f43d63",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 6214,
+    "total_tokens": 16332,
+    "completion_tokens": 10118,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 6214
+    }
+  },
+  "record_count": 9,
+  "rejected_record_count": 23,
+  "rejected_records": [
+    {
+      "model_record_index": 3,
+      "model_record_id": "LLM003",
+      "line_start": 261,
+      "line_end": 261,
+      "reason": "Evidence quote mismatch for R13_S6-LLM003 at lines 261-261"
+    },
+    {
+      "model_record_index": 4,
+      "model_record_id": "LLM004",
+      "line_start": 261,
+      "line_end": 261,
+      "reason": "Evidence quote mismatch for R13_S6-LLM004 at lines 261-261"
+    },
+    {
+      "model_record_index": 6,
+      "model_record_id": "LLM006",
+      "line_start": 265,
+      "line_end": 265,
+      "reason": "Evidence quote mismatch for R13_S6-LLM006 at lines 265-265"
+    },
+    {
+      "model_record_index": 8,
+      "model_record_id": "LLM008",
+      "line_start": 267,
+      "line_end": 267,
+      "reason": "Evidence quote mismatch for R13_S6-LLM008 at lines 267-267"
+    },
+    {
+      "model_record_index": 9,
+      "model_record_id": "LLM009",
+      "line_start": 267,
+      "line_end": 267,
+      "reason": "Evidence quote mismatch for R13_S6-LLM009 at lines 267-267"
+    },
+    {
+      "model_record_index": 10,
+      "model_record_id": "LLM010",
+      "line_start": 271,
+      "line_end": 271,
+      "reason": "Evidence quote mismatch for R13_S6-LLM010 at lines 271-271"
+    },
+    {
+      "model_record_index": 13,
+      "model_record_id": "LLM013",
+      "line_start": 273,
+      "line_end": 273,
+      "reason": "Evidence quote mismatch for R13_S6-LLM013 at lines 273-273"
+    },
+    {
+      "model_record_index": 15,
+      "model_record_id": "LLM015",
+      "line_start": 277,
+      "line_end": 277,
+      "reason": "Evidence quote mismatch for R13_S6-LLM015 at lines 277-277"
+    },
+    {
+      "model_record_index": 16,
+      "model_record_id": "LLM016",
+      "line_start": 277,
+      "line_end": 277,
+      "reason": "Evidence quote mismatch for R13_S6-LLM016 at lines 277-277"
+    },
+    {
+      "model_record_index": 17,
+      "model_record_id": "LLM017",
+      "line_start": 277,
+      "line_end": 277,
+      "reason": "Evidence quote mismatch for R13_S6-LLM017 at lines 277-277"
+    },
+    {
+      "model_record_index": 18,
+      "model_record_id": "LLM018",
+      "line_start": 277,
+      "line_end": 277,
+      "reason": "Evidence quote mismatch for R13_S6-LLM018 at lines 277-277"
+    },
+    {
+      "model_record_index": 19,
+      "model_record_id": "LLM019",
+      "line_start": 279,
+      "line_end": 279,
+      "reason": "Evidence quote mismatch for R13_S6-LLM019 at lines 279-279"
+    },
+    {
+      "model_record_index": 20,
+      "model_record_id": "LLM020",
+      "line_start": 279,
+      "line_end": 279,
+      "reason": "Evidence quote mismatch for R13_S6-LLM020 at lines 279-279"
+    },
+    {
+      "model_record_index": 22,
+      "model_record_id": "LLM022",
+      "line_start": 279,
+      "line_end": 279,
+      "reason": "Evidence quote mismatch for R13_S6-LLM022 at lines 279-279"
+    },
+    {
+      "model_record_index": 23,
+      "model_record_id": "LLM023",
+      "line_start": 279,
+      "line_end": 279,
+      "reason": "Evidence quote mismatch for R13_S6-LLM023 at lines 279-279"
+    },
+    {
+      "model_record_index": 24,
+      "model_record_id": "LLM024",
+      "line_start": 257,
+      "line_end": 257,
+      "reason": "Evidence quote mismatch for R13_S6-LLM024 at lines 257-257"
+    },
+    {
+      "model_record_index": 25,
+      "model_record_id": "LLM025",
+      "line_start": 257,
+      "line_end": 257,
+      "reason": "Evidence quote mismatch for R13_S6-LLM025 at lines 257-257"
+    },
+    {
+      "model_record_index": 27,
+      "model_record_id": "LLM027",
+      "line_start": 269,
+      "line_end": 269,
+      "reason": "Evidence quote mismatch for R13_S6-LLM027 at lines 269-269"
+    },
+    {
+      "model_record_index": 28,
+      "model_record_id": "LLM028",
+      "line_start": 277,
+      "line_end": 277,
+      "reason": "Evidence quote mismatch for R13_S6-LLM028 at lines 277-277"
+    },
+    {
+      "model_record_index": 29,
+      "model_record_id": "LLM029",
+      "line_start": 249,
+      "line_end": 249,
+      "reason": "Evidence quote mismatch for R13_S6-LLM029 at lines 249-249"
+    },
+    {
+      "model_record_index": 30,
+      "model_record_id": "LLM030",
+      "line_start": 249,
+      "line_end": 249,
+      "reason": "Evidence quote mismatch for R13_S6-LLM030 at lines 249-249"
+    },
+    {
+      "model_record_index": 31,
+      "model_record_id": "LLM031",
+      "line_start": 249,
+      "line_end": 249,
+      "reason": "Evidence quote mismatch for R13_S6-LLM031 at lines 249-249"
+    },
+    {
+      "model_record_index": 32,
+      "model_record_id": "LLM032",
+      "line_start": 249,
+      "line_end": 249,
+      "reason": "Evidence quote mismatch for R13_S6-LLM032 at lines 249-249"
+    }
+  ],
+  "line_number_map_path": "data\\extracted\\core_v1\\R13\\llm_v2\\segments\\S6\\line_number_map.json",
+  "schema_valid": true,
+  "all_quotes_verified": true
+}

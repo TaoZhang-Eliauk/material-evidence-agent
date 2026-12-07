@@ -1,0 +1,600 @@
+{
+  "document": {
+    "title": "Li-Rich and Halide-Deficient Argyrodite Fast Ion Conductors",
+    "doi": "10.1021/acs.chemmater.2c02343",
+    "sciverse_unique_id": "",
+    "source_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+    "source_sha256": "6c859150833d281c4cc4e7b3c6992a3fd75d4c63564d4eb51df40b2103e9b327"
+  },
+  "extraction": {
+    "extractor": "LLM structured extraction: qwen3.7-plus",
+    "created_at_utc": "2026-08-15T12:52:59.054880+00:00",
+    "scope": "Title through conclusions; references and administrative sections excluded",
+    "limitations": [
+      "Model output accepted only after JSON Schema and exact-quote validation",
+      "MinerU chunk page ranges are recorded; exact per-record PDF page mapping remains approximate",
+      "No material-expert review has been completed",
+      "1 model records were rejected by evidence validation"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "R9_S1B-LLM002",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "polycrystalline"
+      },
+      "predicate": "synthesis_range_and_purity",
+      "object": {
+        "text": "provides almost phase-pure polycrystalline materials in the given solid solution range except for a very minor Li2S impurity",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "targeted synthesis",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "0 <= x <= 0.4"
+        ]
+      },
+      "evidence": {
+        "quote": "Our X-ray diffraction study shows that the targeted synthesis of a series of halide-deficient and …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 51,
+        "line_end": 51,
+        "section": "Structural Evolution in the Series $\\mathbf { L i } _ { 6 + \\mathrm { x } } \\mathbf { P S } _ { 5 + \\mathrm { x } } ( \\mathbf { C l } / \\mathbf { B r } / \\mathbf { I } ) _ { 1 - \\mathrm { x } } \\left( \\mathbf { 0 } \\leq \\mathrm { x } \\leq \\mathbf { 0 } . 8 5 \\right)$",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM003",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+x(Cl/Br/I)1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}(Cl/Br/I)_{1-x}",
+        "material_state": "crystal"
+      },
+      "predicate": "crystal_structure",
+      "object": {
+        "text": "All argyrodites were indexed in the same cubic space group (F-43m)",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "X-ray diffraction",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "All argyrodites were indexed in the same cubic space group (F-43m).",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 51,
+        "line_end": 51,
+        "section": "Structural Evolution in the Series $\\mathbf { L i } _ { 6 + \\mathrm { x } } \\mathbf { P S } _ { 5 + \\mathrm { x } } ( \\mathbf { C l } / \\mathbf { B r } / \\mathbf { I } ) _ { 1 - \\mathrm { x } } \\left( \\mathbf { 0 } \\leq \\mathrm { x } \\leq \\mathbf { 0 } . 8 5 \\right)$",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM004",
+      "claim_class": "author_hypothesis",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "crystal"
+      },
+      "predicate": "structural_stability_explanation",
+      "object": {
+        "text": "For the iodidephases, a higher halide content ... is needed compared to chloride and bromide, which could arise because the smaller unit cell with lower I-content could not accommodate the larger Ianion on 4a site",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "For the iodidephases, a higher halide content $( \\mathrm { L i } _ { …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 51,
+        "line_end": 51,
+        "section": "Structural Evolution in the Series $\\mathbf { L i } _ { 6 + \\mathrm { x } } \\mathbf { P S } _ { 5 + \\mathrm { x } } ( \\mathbf { C l } / \\mathbf { B r } / \\mathbf { I } ) _ { 1 - \\mathrm { x } } \\left( \\mathbf { 0 } \\leq \\mathrm { x } \\leq \\mathbf { 0 } . 8 5 \\right)$",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM005",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "polycrystalline"
+      },
+      "predicate": "synthesis_condition_requirement",
+      "object": {
+        "text": "The I-phases also require high-energy ball milling to pre-mix the precursors; otherwise, synthesis leads to phase separation and lower sample purity",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "high-energy ball milling",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The I-phases also require high-energy ball milling to pre-mix the precursors; otherwise, synthesis leads to …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 51,
+        "line_end": 51,
+        "section": "Structural Evolution in the Series $\\mathbf { L i } _ { 6 + \\mathrm { x } } \\mathbf { P S } _ { 5 + \\mathrm { x } } ( \\mathbf { C l } / \\mathbf { B r } / \\mathbf { I } ) _ { 1 - \\mathrm { x } } \\left( \\mathbf { 0 } \\leq \\mathrm { x } \\leq \\mathbf { 0 } . 8 5 \\right)$",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM006",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li_6PS_5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "4.5 mS∙cm-1",
+        "value": 4.5,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS∙cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": 298.15,
+        "method": "EIS",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "room temperature"
+        ]
+      },
+      "evidence": {
+        "quote": "The ionic conductivity decreases from 4.5 mS∙cm-1 (Li6PS5Cl) to 1.3 mS∙cm-1 $( \\mathrm { L …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM007",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.75PS5.75Cl0.25",
+        "material_formula_normalized": "Li_{6.75}PS_{5.75}Cl_{0.25}",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "1.3 mS∙cm-1",
+        "value": 1.3,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS∙cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": 298.15,
+        "method": "EIS",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "room temperature"
+        ]
+      },
+      "evidence": {
+        "quote": "The ionic conductivity decreases from 4.5 mS∙cm-1 (Li6PS5Cl) to 1.3 mS∙cm-1 $( \\mathrm { L …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM008",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li_6PS_5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy",
+      "object": {
+        "text": "0.37 eV",
+        "value": 0.37,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "Arrhenius plots",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "as the activation energy increases from 0.37 eV to 0.46 eV (Figure 2b).",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM009",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.75PS5.75Cl0.25",
+        "material_formula_normalized": "Li_{6.75}PS_{5.75}Cl_{0.25}",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy",
+      "object": {
+        "text": "0.46 eV",
+        "value": 0.46,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "Arrhenius plots",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "as the activation energy increases from 0.37 eV to 0.46 eV (Figure 2b).",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM010",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Br",
+        "material_formula_normalized": "Li_6PS_5Br",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "2.1 mS·cm-1",
+        "value": 2.1,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS·cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": 298.15,
+        "method": "EIS",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "room temperature"
+        ]
+      },
+      "evidence": {
+        "quote": "while the ionic conductivity remains almost constant from $\\mathrm { L i } _ { …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM011",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.5PS5.5Br0.5",
+        "material_formula_normalized": "Li_{6.5}PS_{5.5}Br_{0.5}",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "2.6 mS·cm-1",
+        "value": 2.6,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS·cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": 298.15,
+        "method": "EIS",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "room temperature"
+        ]
+      },
+      "evidence": {
+        "quote": "while the ionic conductivity remains almost constant from $\\mathrm { L i } _ { …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM012",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.75PS5.75Br0.25",
+        "material_formula_normalized": "Li_{6.75}PS_{5.75}Br_{0.25}",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "1.4 mS∙cm-1",
+        "value": 1.4,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS∙cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": 298.15,
+        "method": "EIS",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "room temperature"
+        ]
+      },
+      "evidence": {
+        "quote": "and then decreases to 1.4 mS∙cm-1 (Li6.75PS5.75Br0.25)",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM013",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Br",
+        "material_formula_normalized": "Li_6PS_5Br",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy",
+      "object": {
+        "text": "0.31 eV",
+        "value": 0.31,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "Arrhenius plots",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "the corresponding activation energy steadily increases from 0.31 eV to 0.44 eV over this range …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM014",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.75PS5.75Br0.25",
+        "material_formula_normalized": "Li_{6.75}PS_{5.75}Br_{0.25}",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy",
+      "object": {
+        "text": "0.44 eV",
+        "value": 0.44,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "Arrhenius plots",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "the corresponding activation energy steadily increases from 0.31 eV to 0.44 eV over this range …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM015",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5I",
+        "material_formula_normalized": "Li_6PS_5I",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "0.0033 mS∙cm-1",
+        "value": 0.0033,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS∙cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": 298.15,
+        "method": "EIS",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "room temperature"
+        ]
+      },
+      "evidence": {
+        "quote": "Most importantly, the values of $\\sigma _ { \\mathrm { i } }$ for $\\mathrm …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM016",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.4PS5.4I0.6",
+        "material_formula_normalized": "Li_{6.4}PS_{5.4}I_{0.6}",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "0.13 mS·cm-1",
+        "value": 0.13,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS·cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": 298.15,
+        "method": "EIS",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "room temperature"
+        ]
+      },
+      "evidence": {
+        "quote": "Most importantly, the values of $\\sigma _ { \\mathrm { i } }$ for $\\mathrm …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S1B-LLM017",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy_range",
+      "object": {
+        "text": "0.38 eV - 0.40 eV",
+        "value": null,
+        "lower": 0.38,
+        "upper": 0.4,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "Arrhenius plots",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "0 <= x <= 0.4"
+        ]
+      },
+      "evidence": {
+        "quote": "while the activation energy remains almost constant (0.38 eV - 0.40 eV; Figure 2f).",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 65,
+        "line_end": 65,
+        "section": "Ionic Conductivity and Li-Ion Transport",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    }
+  ]
+}

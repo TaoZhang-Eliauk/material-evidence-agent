@@ -1,0 +1,59 @@
+{
+  "paper_id": "R13_S2",
+  "created_at_utc": "2026-08-15T13:20:55.838753+00:00",
+  "endpoint": "https://<your-bailian-workspace>.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+  "model": "qwen3.7-plus",
+  "system_prompt_file": "prompts\\material_extraction_system_v2.txt",
+  "system_prompt_sha256": "d005cd9ffb930c3b87328b803f25e1cb0255999cb49e56a37fd74cc03f07108e",
+  "request_body_sha256": "ff6dde086b48e84ce27b39c921c2e81f7353d631790711ddaa315fe2f38c29ac",
+  "source_sha256": "9011dda84901ccfa95e0399de4d145c647fac8cfb94cbb3ea819bdbe89bcd674",
+  "api_key_logged": false,
+  "status": "done",
+  "duration_seconds": 120.438,
+  "response_id": "chatcmpl-51cd2815-aea9-939e-b79d-ee2e2112da9e",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 7518,
+    "total_tokens": 14537,
+    "completion_tokens": 7019,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 7518
+    }
+  },
+  "record_count": 16,
+  "rejected_record_count": 4,
+  "rejected_records": [
+    {
+      "model_record_index": 1,
+      "model_record_id": "LLM001",
+      "line_start": 70,
+      "line_end": 70,
+      "reason": "Evidence quote mismatch for R13_S2-LLM001 at lines 70-70"
+    },
+    {
+      "model_record_index": 12,
+      "model_record_id": "LLM012",
+      "line_start": 112,
+      "line_end": 112,
+      "reason": "Evidence quote mismatch for R13_S2-LLM012 at lines 112-112"
+    },
+    {
+      "model_record_index": 13,
+      "model_record_id": "LLM013",
+      "line_start": 112,
+      "line_end": 112,
+      "reason": "Evidence quote mismatch for R13_S2-LLM013 at lines 112-112"
+    },
+    {
+      "model_record_index": 14,
+      "model_record_id": "LLM014",
+      "line_start": 97,
+      "line_end": 97,
+      "reason": "Evidence quote mismatch for R13_S2-LLM014 at lines 97-97"
+    }
+  ],
+  "line_number_map_path": "data\\extracted\\core_v1\\R13\\llm_v2\\segments\\S2\\line_number_map.json",
+  "schema_valid": true,
+  "all_quotes_verified": true
+}

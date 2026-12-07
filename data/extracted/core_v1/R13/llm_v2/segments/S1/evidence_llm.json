@@ -1,0 +1,240 @@
+{
+  "document": {
+    "title": "Substitutional Disorder: Structure and Ion Dynamics of the Argyrodites Li6PS5Cl, Li6PS5Br and Li6PS5I",
+    "doi": "10.1039/c9cp00664h",
+    "sciverse_unique_id": "",
+    "source_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+    "source_sha256": "edd262122642535b2c1d8fbb86aee2684f7e5efda29033f4de6830addfbb30c8"
+  },
+  "extraction": {
+    "extractor": "LLM structured extraction: qwen3.7-plus",
+    "created_at_utc": "2026-08-15T13:20:55.822610+00:00",
+    "scope": "Title through conclusions; references and administrative sections excluded",
+    "limitations": [
+      "Model output accepted only after JSON Schema and exact-quote validation",
+      "MinerU chunk page ranges are recorded; exact per-record PDF page mapping remains approximate",
+      "No material-expert review has been completed",
+      "6 model records were rejected by evidence validation"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "R13_S1-LLM003",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5X",
+        "material_formula_normalized": "Li6PS5X",
+        "material_state": "solid"
+      },
+      "predicate": "has_activation_energy_range",
+      "object": {
+        "text": "take values from 0.11 eV to 0.57 eV",
+        "value": null,
+        "lower": 0.11,
+        "upper": 0.57,
+        "uncertainty": null,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The corresponding activation energies reported, either experimentally probed or calculated, take values from 0.11 eV to 0.57 eV.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 37,
+        "line_end": 37,
+        "section": "1 Introduction",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S1-LLM006",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5X",
+        "material_formula_normalized": "Li6PS5X",
+        "material_state": "solid"
+      },
+      "predicate": "has_crystal_structure_description",
+      "object": {
+        "text": "cubic lattice is formed with PS4^3- tetrahedra and Li ions being arranged octahedrally",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "perfect ordered structure"
+        ]
+      },
+      "evidence": {
+        "quote": "In a perfect ordered structure, a cubic lattice is formed with PS4^3- tetrahedra and Li ions being arranged octahedrally.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 43,
+        "line_end": 43,
+        "section": "1 Introduction",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S1-LLM008",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5Cl",
+        "material_formula_normalized": "Li6PS5Cl",
+        "material_state": "solid"
+      },
+      "predicate": "contains_impurity",
+      "object": {
+        "text": "ca. 3.3 wt% Li3PO4 is seen",
+        "value": 3.3,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "wt%",
+        "unit_normalized": "wt%"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "X-ray powder diffraction",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Only for Li6PS5Cl ca. 3.3 wt% Li3PO4 is seen, see the arrows",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 64,
+        "line_end": 64,
+        "section": "2.3 Impedance spectroscopy",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S1-LLM009",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5X",
+        "material_formula_normalized": "Li6PS5X",
+        "material_state": "solid"
+      },
+      "predicate": "has_synthesis_condition",
+      "object": {
+        "text": "reaction was carried out at 823 K (heating rate: 5 K min-1 , duration 7 days; cooling rate 10 K min-1 )",
+        "value": 823,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "K",
+        "unit_normalized": "K"
+      },
+      "conditions": {
+        "temperature_K": 823,
+        "method": "solid state reaction",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "duration 7 days",
+          "heating rate 5 K min-1",
+          "cooling rate 10 K min-1"
+        ]
+      },
+      "evidence": {
+        "quote": "The reaction was carried out at 823 K (heating rate: 5 K min-1 , duration 7 days; cooling rate 10 K min-1 ).",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 51,
+        "line_end": 51,
+        "section": "2.1 Sample preparation through a solid state reaction",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S1-LLM010",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5X",
+        "material_formula_normalized": "Li6PS5X",
+        "material_state": "solid"
+      },
+      "predicate": "has_lattice_parameter_trend",
+      "object": {
+        "text": "The lattice parameter increases continuously with the radius of X.",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "Rietveld refinements",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The lattice parameter increases continuously with the radius of X.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 64,
+        "line_end": 64,
+        "section": "2.3 Impedance spectroscopy",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R13_S1-LLM012",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6PS5X",
+        "material_formula_normalized": "Li6PS5X",
+        "material_state": "solid"
+      },
+      "predicate": "has_impurity_limit",
+      "object": {
+        "text": "amount of LiX does not exceed 1.5 wt%",
+        "value": 1.5,
+        "lower": null,
+        "upper": 1.5,
+        "uncertainty": null,
+        "unit_raw": "wt%",
+        "unit_normalized": "wt%"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "X-ray powder diffraction",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "in most cases"
+        ]
+      },
+      "evidence": {
+        "quote": "the amount of LiX does not exceed 1.5 wt%.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+        "line_start": 64,
+        "line_end": 64,
+        "section": "2.3 Impedance spectroscopy",
+        "source_page_range": "1-19"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    }
+  ]
+}

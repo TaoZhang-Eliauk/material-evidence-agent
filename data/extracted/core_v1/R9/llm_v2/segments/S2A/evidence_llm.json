@@ -1,0 +1,522 @@
+{
+  "document": {
+    "title": "Li-Rich and Halide-Deficient Argyrodite Fast Ion Conductors",
+    "doi": "10.1021/acs.chemmater.2c02343",
+    "sciverse_unique_id": "",
+    "source_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+    "source_sha256": "6c859150833d281c4cc4e7b3c6992a3fd75d4c63564d4eb51df40b2103e9b327"
+  },
+  "extraction": {
+    "extractor": "LLM structured extraction: qwen3.7-plus",
+    "created_at_utc": "2026-08-15T12:54:36.001418+00:00",
+    "scope": "Title through conclusions; references and administrative sections excluded",
+    "limitations": [
+      "Model output accepted only after JSON Schema and exact-quote validation",
+      "MinerU chunk page ranges are recorded; exact per-record PDF page mapping remains approximate",
+      "No material-expert review has been completed",
+      "4 model records were rejected by evidence validation"
+    ]
+  },
+  "records": [
+    {
+      "record_id": "R9_S2A-LLM001",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xCl1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}Cl_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity_trend_vs_activation_energy",
+      "object": {
+        "text": "increasing the Li-ion diffusion activation energy will decrease the Li-ion conductivity",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "Typically, increasing the Li-ion diffusion activation energy will decrease the Li-ion conductivity, in line with …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 69,
+        "line_end": 69,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM002",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xBr1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}Br_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy_and_conductivity_trend",
+      "object": {
+        "text": "while the activation energy goes up as the halide content is lowered, the corresponding Li-ion conductivity follows no trend",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The Br-argyrodites do not adopt this behavior, however: while the activation energy goes up as …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 69,
+        "line_end": 69,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM005",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.85PS5.85Br0.15",
+        "material_formula_normalized": "Li_{6.85}PS_{5.85}Br_{0.15}",
+        "material_state": "solid"
+      },
+      "predicate": "ionic_conductivity",
+      "object": {
+        "text": "0.62 mS∙cm-1",
+        "value": 0.62,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "mS∙cm-1",
+        "unit_normalized": "mS/cm"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "at the margin of the cubic-orthorhombic phase transition"
+        ]
+      },
+      "evidence": {
+        "quote": "and 0.62 mS∙cm-1 and 0.47(1) eV respectively.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 93,
+        "line_end": 93,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM006",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.85PS5.85Br0.15",
+        "material_formula_normalized": "Li_{6.85}PS_{5.85}Br_{0.15}",
+        "material_state": "solid"
+      },
+      "predicate": "activation_energy",
+      "object": {
+        "text": "0.47(1) eV",
+        "value": 0.47,
+        "lower": null,
+        "upper": null,
+        "uncertainty": 0.01,
+        "unit_raw": "eV",
+        "unit_normalized": "eV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "at the margin of the cubic-orthorhombic phase transition"
+        ]
+      },
+      "evidence": {
+        "quote": "and 0.62 mS∙cm-1 and 0.47(1) eV respectively.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 93,
+        "line_end": 93,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM008",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+x(Cl/Br/I)1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}(Cl/Br/I)_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "role_of_prefactor",
+      "object": {
+        "text": "the prefactor (σ0) in the Arrhenius equation must play a major role",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "This demonstrates that the prefactor (0) in the Arrhenius equation ... must play a major …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 95,
+        "line_end": 95,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM009",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6.5PS5.75(Cl/Br/I)0.25",
+        "material_formula_normalized": "Li_{6.5}PS_{5.75}(Cl/Br/I)_{0.25}",
+        "material_state": "solid"
+      },
+      "predicate": "prefactor_trend",
+      "object": {
+        "text": "The σ0 of all three halides increases with lower halide content up to the composition Li6.5PS5.75(Cl/Br/I)0.25",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The σ0 of all three halides increases with lower halide content up to the composition …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 95,
+        "line_end": 95,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM010",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xCl1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}Cl_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "prefactor_change_magnitude",
+      "object": {
+        "text": "changes by less than an order of magnitude",
+        "value": 1,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "order of magnitude",
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "The 0 value of the Clargyrodites changes by less than an order of magnitude",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 95,
+        "line_end": 95,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM011",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xBr1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}Br_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "prefactor_change_magnitude",
+      "object": {
+        "text": "grows by almost 2 orders of magnitude",
+        "value": 2,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "orders of magnitude",
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "For both Br/I-argyrodites, 0 grows by almost 2 orders of magnitude.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 95,
+        "line_end": 95,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM012",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "prefactor_change_magnitude",
+      "object": {
+        "text": "grows by almost 2 orders of magnitude",
+        "value": 2,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "orders of magnitude",
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "For both Br/I-argyrodites, 0 grows by almost 2 orders of magnitude.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 95,
+        "line_end": 95,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM014",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xBr1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}Br_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "meyer_neldel_energy",
+      "object": {
+        "text": "29.09 meV",
+        "value": 29.09,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "meV",
+        "unit_normalized": "meV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "reciprocal of the slope of ln σ0 vs Ea",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "29.09 meV for Br-argyrodites",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 97,
+        "line_end": 97,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM015",
+      "claim_class": "literature_fact",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "meyer_neldel_energy",
+      "object": {
+        "text": "7.59 meV",
+        "value": 7.59,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": "meV",
+        "unit_normalized": "meV"
+      },
+      "conditions": {
+        "temperature_K": null,
+        "method": "reciprocal of the slope of ln σ0 vs Ea",
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": []
+      },
+      "evidence": {
+        "quote": "and 7.59 meV for I-argyrodites",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 97,
+        "line_end": 97,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM016",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xCl1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}Cl_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "conductor_type_classification",
+      "object": {
+        "text": "Cl-argyrodites can be designated as type 1 conductors",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "Δ0 is larger than kB T"
+        ]
+      },
+      "evidence": {
+        "quote": "Considering kB T = 26 ... at room temperature (300 K), Cl-argyrodites can be designated …［节选，完整原文见论文对应行号］",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 97,
+        "line_end": 97,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM017",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xBr1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}Br_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "conductor_type_classification",
+      "object": {
+        "text": "Br-argyrodites as type 3",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "Δ0 is close to kB T"
+        ]
+      },
+      "evidence": {
+        "quote": "Br-argyrodites as type 3",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 97,
+        "line_end": 97,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    },
+    {
+      "record_id": "R9_S2A-LLM018",
+      "claim_class": "author_interpretation",
+      "subject": {
+        "material_formula_raw": "Li6+xPS5+xI1-x",
+        "material_formula_normalized": "Li_{6+x}PS_{5+x}I_{1-x}",
+        "material_state": "solid"
+      },
+      "predicate": "conductor_type_classification",
+      "object": {
+        "text": "I-argyrodites as type 2",
+        "value": null,
+        "lower": null,
+        "upper": null,
+        "uncertainty": null,
+        "unit_raw": null,
+        "unit_normalized": null
+      },
+      "conditions": {
+        "temperature_K": 300,
+        "method": null,
+        "anion_disorder_fraction": null,
+        "lithium_vacancies": null,
+        "other": [
+          "Δ0 is smaller than kB T"
+        ]
+      },
+      "evidence": {
+        "quote": "and I-argyrodites as type 2.",
+        "markdown_file": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+        "line_start": 97,
+        "line_end": 97,
+        "section": "Arrhenius Prefactor 0 and the Meyer-Neldel Rule",
+        "source_page_range": "1-20"
+      },
+      "verification_status": "llm_extracted_quote_verified"
+    }
+  ]
+}

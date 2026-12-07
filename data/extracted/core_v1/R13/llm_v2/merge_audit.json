@@ -1,0 +1,67 @@
+{
+  "paper_id": "R13",
+  "created_at_utc": "2026-08-15T13:35:15.845873+00:00",
+  "segments": [
+    {
+      "segment": "S1",
+      "status": "done",
+      "record_count": 6,
+      "rejected_record_count": 6,
+      "audit_path": "data\\extracted\\core_v1\\R13\\llm_v2\\segments\\S1\\llm_call_audit.json"
+    },
+    {
+      "segment": "S2",
+      "status": "done",
+      "record_count": 16,
+      "rejected_record_count": 4,
+      "audit_path": "data\\extracted\\core_v1\\R13\\llm_v2\\segments\\S2\\llm_call_audit.json"
+    },
+    {
+      "segment": "S3",
+      "status": "done",
+      "record_count": 14,
+      "rejected_record_count": 10,
+      "audit_path": "data\\extracted\\core_v1\\R13\\llm_v2\\segments\\S3\\llm_call_audit.json"
+    },
+    {
+      "segment": "S4",
+      "status": "done",
+      "record_count": 18,
+      "rejected_record_count": 1,
+      "audit_path": "data\\extracted\\core_v1\\R13\\llm_v2\\segments\\S4\\llm_call_audit.json"
+    },
+    {
+      "segment": "S5",
+      "status": "done",
+      "record_count": 21,
+      "rejected_record_count": 0,
+      "audit_path": "data\\extracted\\core_v1\\R13\\llm_v2\\segments\\S5\\llm_call_audit.json"
+    },
+    {
+      "segment": "S6",
+      "status": "done",
+      "record_count": 9,
+      "rejected_record_count": 23,
+      "audit_path": "data\\extracted\\core_v1\\R13\\llm_v2\\segments\\S6\\llm_call_audit.json"
+    },
+    {
+      "segment": "S7",
+      "status": "done",
+      "record_count": 7,
+      "rejected_record_count": 10,
+      "audit_path": "data\\extracted\\core_v1\\R13\\llm_v2\\segments\\S7\\llm_call_audit.json"
+    },
+    {
+      "segment": "S8",
+      "status": "done",
+      "record_count": 17,
+      "rejected_record_count": 1,
+      "audit_path": "data\\extracted\\core_v1\\R13\\llm_v2\\segments\\S8\\llm_call_audit.json"
+    }
+  ],
+  "records_before_deduplication": 108,
+  "records_after_deduplication": 108,
+  "rejected_record_count": 55,
+  "schema_valid": true,
+  "output_path": "data\\extracted\\core_v1\\R13\\llm_v2\\evidence_llm.json"
+}

@@ -1,0 +1,87 @@
+{
+  "created_at_utc": "2026-08-15T13:17:53.071504+00:00",
+  "prompt_path": "prompts\\material_extraction_system_v2.txt",
+  "paper_count": 6,
+  "total_source_characters": 402205,
+  "total_estimated_tokens_at_4_chars": 100554,
+  "papers": [
+    {
+      "paper_id": "R3",
+      "doi": "10.26434/chemrxiv.12349703",
+      "title": "Mechanistic Origin of Superionic Lithium Diffusion in Anion-Disordered Li6PS5X Argyrodites",
+      "markdown_path": "data\\parsed\\mineru\\core_v1\\R3\\paper_full.md",
+      "markdown_sha256": "fe8c66e108001bbb20135fd05283e13d6030e978a07acf29f0c4d9ab2fea8d94",
+      "numbered_source_path": "data\\extracted\\core_v1\\R3\\llm_v2\\numbered_source.txt",
+      "selected_line_start": 17,
+      "selected_line_end": 230,
+      "selected_line_count": 214,
+      "source_characters": 69262,
+      "estimated_tokens_at_4_chars": 17316
+    },
+    {
+      "paper_id": "R5",
+      "doi": "10.1002/aesr.202200197",
+      "title": "Effect of Processing on Structure and Ionic Conductivity of Chlorine-Rich Lithium Argyrodites",
+      "markdown_path": "data\\parsed\\mineru\\core_v1\\R5\\paper_full.md",
+      "markdown_sha256": "8614c3f2795760cd265a44457a661726f3d07cc22df357a7ad00314ba052b089",
+      "numbered_source_path": "data\\extracted\\core_v1\\R5\\llm_v2\\numbered_source.txt",
+      "selected_line_start": 37,
+      "selected_line_end": 172,
+      "selected_line_count": 136,
+      "source_characters": 47497,
+      "estimated_tokens_at_4_chars": 11875
+    },
+    {
+      "paper_id": "R7",
+      "doi": "10.1021/acsami.8b07476",
+      "title": "Facile Synthesis toward the Optimal Structure-Conductivity Characteristics of the Argyrodite Li6PS5Cl Solid-State Electrolyte",
+      "markdown_path": "data\\parsed\\mineru\\core_v1\\R7\\paper_full.md",
+      "markdown_sha256": "7ba678d5c65654d21ba4835824d90d71d7223eaa3d30afffc14b74f7c083d846",
+      "numbered_source_path": "data\\extracted\\core_v1\\R7\\llm_v2\\numbered_source.txt",
+      "selected_line_start": 3,
+      "selected_line_end": 133,
+      "selected_line_count": 131,
+      "source_characters": 54491,
+      "estimated_tokens_at_4_chars": 13623
+    },
+    {
+      "paper_id": "R9",
+      "doi": "10.1021/acs.chemmater.2c02343",
+      "title": "Li-Rich and Halide-Deficient Argyrodite Fast Ion Conductors",
+      "markdown_path": "data\\parsed\\mineru\\core_v1\\R9\\paper_full.md",
+      "markdown_sha256": "6c859150833d281c4cc4e7b3c6992a3fd75d4c63564d4eb51df40b2103e9b327",
+      "numbered_source_path": "data\\extracted\\core_v1\\R9\\llm_v2\\numbered_source.txt",
+      "selected_line_start": 5,
+      "selected_line_end": 161,
+      "selected_line_count": 157,
+      "source_characters": 48634,
+      "estimated_tokens_at_4_chars": 12159
+    },
+    {
+      "paper_id": "R13",
+      "doi": "10.1039/c9cp00664h",
+      "title": "Substitutional Disorder: Structure and Ion Dynamics of the Argyrodites Li6PS5Cl, Li6PS5Br and Li6PS5I",
+      "markdown_path": "data\\parsed\\mineru\\core_v1\\R13\\paper_full.md",
+      "markdown_sha256": "edd262122642535b2c1d8fbb86aee2684f7e5efda29033f4de6830addfbb30c8",
+      "numbered_source_path": "data\\extracted\\core_v1\\R13\\llm_v2\\numbered_source.txt",
+      "selected_line_start": 13,
+      "selected_line_end": 366,
+      "selected_line_count": 354,
+      "source_characters": 114671,
+      "estimated_tokens_at_4_chars": 28668
+    },
+    {
+      "paper_id": "R14",
+      "doi": "10.48550/arxiv.2503.13142",
+      "title": "Effects of Disorder on the Energy Landscape and Motional Mechanisms Involved in Lithium Ion Dynamics and Transport in Solid Electrolytes: Li5.5PS4.5Cl1.5 Argyrodite as a Case Study",
+      "markdown_path": "data\\parsed\\mineru\\core_v1\\R14\\paper_full.md",
+      "markdown_sha256": "b3b165b56f1f24c854cb095d1a45d4fdae19f850a5cbc96a1946ed76335360c9",
+      "numbered_source_path": "data\\extracted\\core_v1\\R14\\llm_v2\\numbered_source.txt",
+      "selected_line_start": 3,
+      "selected_line_end": 200,
+      "selected_line_count": 198,
+      "source_characters": 67650,
+      "estimated_tokens_at_4_chars": 16913
+    }
+  ]
+}
